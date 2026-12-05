@@ -11,4 +11,5 @@ gateway:meta/llama-4-maverick
 # Direct vendor keys, if present
 openai:gpt-4.1-mini
 openai:gpt-4o-search-preview
-anthropic:claude-sonnet-4-5
+anthropic:claude-sonnet-5-5
+anthropic:claude-sonnet-5-5+search

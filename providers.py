@@ -74,8 +74,8 @@ class Client:
         self.provider, self.model, self.search = split_spec(spec)
         if not self.model:
             raise SystemExit(f"model spec must be PROVIDER:MODEL_ID, got {spec!r}")
-        if self.search and self.provider not in ("gemini", "mock"):
-            raise SystemExit("+search grounding is only wired for gemini:")
+        if self.search and self.provider not in ("gemini", "anthropic", "mock"):
+            raise SystemExit("+search grounding is only wired for gemini: and anthropic:")
         self.spec, self.max_tokens, self.temperature = spec, max_tokens, temperature
         self.extra = extra or {}
         self.http = httpx.AsyncClient(timeout=httpx.Timeout(timeout, connect=30), transport=transport)
@@ -139,11 +139,23 @@ class Client:
             if self.temperature is not None:
                 body["temperature"] = self.temperature
             body.update(self.extra)
+            if self.search:  # Anthropic server-side web search (AI-search realism, like Gemini grounding)
+                body["tools"] = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 3}]
             hdr = {"x-api-key": self.key, "anthropic-version": "2023-06-01"}
             j = await self._post("https://api.anthropic.com/v1/messages", hdr, body)
-            text = "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text")
+            for _ in range(3):  # server tools may pause a long turn; resume it with the partial content
+                if j.get("stop_reason") != "pause_turn":
+                    break
+                body["messages"] = body["messages"] + [{"role": "assistant", "content": j["content"]}]
+                j = await self._post("https://api.anthropic.com/v1/messages", hdr, body)
+            blocks = j.get("content", [])
+            text = "".join(b.get("text", "") for b in blocks if b.get("type") == "text")
+            urls = [r.get("url") for b in blocks if b.get("type") == "web_search_tool_result"
+                    and isinstance(b.get("content"), list) for r in b["content"] if r.get("url")]
+            urls += [c.get("url") for b in blocks if b.get("type") == "text" for c in (b.get("citations") or [])
+                     if c.get("url")]
             return text, {"stop": j.get("stop_reason"), "usage": j.get("usage"), "model_version": j.get("model"),
-                          "grounding_urls": []}
+                          "grounding_urls": list(dict.fromkeys(urls))}
         if p == "gemini":
             contents = [{"role": "model" if m["role"] == "assistant" else "user", "parts": [{"text": m["content"]}]}
                         for m in messages]
