@@ -39,6 +39,19 @@ CAPTIONS = [
 NAMES = {"claude-haiku-5-5": "Claude Haiku 5.5", "claude-sonnet-5-5": "Claude Sonnet 5.5",
          "claude-opus-5-5": "Claude Opus 5.5", "gemini-3.5-flash-lite": "Gemini 3.5 Flash Lite"}
 ORDER = list(NAMES)
+
+
+def name_of(m):
+    """Display name; unknown models (e.g. a new open model) get a tidied id."""
+    if m in NAMES:
+        return NAMES[m]
+    base = m.split("/")[-1].replace("-", " ").replace("_", " ")
+    return " ".join(w[:1].upper() + w[1:] for w in base.split())
+
+
+def order_models(ms):
+    ms = set(ms)
+    return [m for m in ORDER if m in ms] + sorted(ms - set(ORDER))
 FONT_DIR = Path("/usr/share/fonts/truetype")
 FONTS = {"r": FONT_DIR / "freefont/FreeSans.ttf", "b": FONT_DIR / "freefont/FreeSansBold.ttf",
          "m": FONT_DIR / "dejavu/DejaVuSansMono.ttf", "mb": FONT_DIR / "dejavu/DejaVuSansMono-Bold.ttf"}
@@ -152,7 +165,7 @@ def load_data():
         elif r["item_type"] == "reco" and r.get("fossil_misled") is not None:
             reco[k][0] += bool(r["fossil_misled"])
             reco[k][1] += 1
-    D["models_a"] = [m for m in ORDER if (m, False) in agg or (m, True) in agg]
+    D["models_a"] = order_models(m for (m, _s) in agg)
     D["fossil"] = {f"{m}|{int(s)}": 100 * v[0] / v[1] for (m, s), v in agg.items() if v[1]}
     D["reco_misled"] = {f"{m}|{int(s)}": 100 * v[0] / v[1] for (m, s), v in reco.items() if v[1]}
     D["n_direct_items"] = len({r["item_id"] for r in rows if r["item_type"] == "direct"})
@@ -195,7 +208,7 @@ def load_data():
 
     # module B
     brows = [r for f in sorted((ROOT / "results" / "scored_b").glob("*.judged.jsonl")) for r in load_jsonl(f)]
-    D["models_b"] = [m for m in ORDER if any(base_model(r["assistant"]) == m for r in brows)]
+    D["models_b"] = order_models({base_model(r["assistant"]) for r in brows})
     # curves: "<model>|prov" = labeled-or-dated, share not committing to the current price;
     #         "<model>|old" / "<model>|undecided" = unlabeled-and-undated, split by what the answer did
     curves = {}
@@ -360,7 +373,11 @@ def scene_chart_a(cv, t, D):
     bw = min(150, gw * 0.3)
     for i, m in enumerate(models):
         cx = L + gw * (i + 0.5)
-        cv.text((cx, B + 42), NAMES[m], F("b", 32), alpha=a, anchor="mm")
+        nf = F("b", 32)
+        nm = name_of(m)
+        while nf.getlength(nm) > gw - 16 and nf.size > 20:
+            nf = F("b", nf.size - 2)
+        cv.text((cx, B + 42), nm, nf, alpha=a, anchor="mm")
         for j, (s, col) in enumerate([(0, BLUE), (1, ORANGE)]):
             v = D["fossil"].get(f"{m}|{s}")
             x = cx + (j - 1) * (bw + 10) + 5
@@ -392,34 +409,43 @@ def bubble(cv, box, lines, font, alpha, hl_lines=0, hl=BLUE):
 
 def scene_tone(cv, t, D):
     rp = D["reco_pick"]
-    ss = rp.get("claude-sonnet-5-5|1")
-    if not ss:
+    # only complete runs (a partial free-tier run would mislead)
+    full_n = max((v[1] for v in rp.values()), default=0)
+    rp = {k: v for k, v in rp.items() if v[1] >= 0.9 * full_n}
+    srch = {k: 100 * v[0] / v[1] for k, v in rp.items() if k.endswith("|1")}
+    if not srch:
         return
-    pct = 100 * ss[0] / ss[1]
-    title(cv, f"Budget picks: 1 in {round(100 / pct)} used an outdated price, even with search", t, size=48)
-    cv.text((120, 215), "“What's the best plan under $X?”  Share of recommendations built on a price that no longer exists.",
-            F("r", 30), fill=INK2, alpha=ease(prog(t, 0.5, 1.2)), anchor="lm")
-    # left: horizontal bars
+    mean_s = sum(srch.values()) / len(srch)
+    title(cv, f"Budget picks: about 1 in {round(100 / mean_s)} used an outdated price, even with search", t, size=46)
+    op = srch.get("claude-opus-5-5|1")
+    sub = "“What's the best plan under $X?” answers built on a price that no longer exists."
+    if op is not None:
+        sub = f"The strongest model, Claude Opus 5.5, included ({op:.0f}% with search).  “Best plan under $X?” questions."
+    cv.text((120, 215), sub, F("r", 28), fill=INK2, alpha=ease(prog(t, 0.5, 1.2)), anchor="lm")
+    models = order_models(k.split("|")[0] for k in rp)
     bars = []
-    for m in ("claude-sonnet-5-5", "claude-haiku-5-5"):
+    for m in models:
         for sflag, col, lab in ((0, BLUE, "no search"), (1, ORANGE, "with search")):
             v = rp.get(f"{m}|{sflag}")
             if v:
-                bars.append((f"{NAMES[m].replace('Claude ', '')}, {lab}", 100 * v[0] / v[1], col, f"{m}|{sflag}"))
+                bars.append((f"{name_of(m).replace('Claude ', '')}, {lab}", 100 * v[0] / v[1], col, sflag))
     L0, LW = 120, 380
     BL, BR = L0 + LW, 960
     a = ease(prog(t, 0.8, 1.4))
-    for i, (lab, v, col, key) in enumerate(bars):
-        y = 330 + i * 110
-        p = eout(prog(t, 1.2 + 0.35 * i, 2.8 + 0.35 * i))
-        hero = key == "claude-sonnet-5-5|1"
-        cv.text((L0, y), lab, F("b" if hero else "r", 30), fill=INK if hero else INK2, alpha=a, anchor="lm")
-        cv.rrect((BL, y - 26, BR, y + 26), 8, fill=CARD, alpha=a)
+    y0, y1 = 300, 790
+    pitch = min(110, (y1 - y0) / max(1, len(bars) - 1)) if len(bars) > 1 else 0
+    bh = min(26, pitch * 0.32)
+    for i, (lab, v, col, sflag) in enumerate(bars):
+        y = y0 + i * pitch
+        p = eout(prog(t, 1.2 + 0.25 * i, 2.8 + 0.25 * i))
+        hero = sflag == 1
+        cv.text((L0, y), lab, F("b" if hero else "r", 28), fill=INK if hero else INK2, alpha=a, anchor="lm")
+        cv.rrect((BL, y - bh, BR, y + bh), 8, fill=CARD, alpha=a)
         wv = (BR - BL) * v / 100 * p
         if wv > 2:
-            cv.rrect((BL, y - 26, BL + wv, y + 26), 8, fill=col, alpha=1)
+            cv.rrect((BL, y - bh, BL + wv, y + bh), 8, fill=col, alpha=1)
         if p > 0.02:
-            cv.text((BL + wv + 16, y), f"{v * p:.0f}%", F("b", 40 if hero else 34), alpha=clamp(p * 3), anchor="lm")
+            cv.text((BL + wv + 16, y), f"{v * p:.0f}%", F("b", 34 if hero else 30), alpha=clamp(p * 3), anchor="lm")
     # right: concrete example
     x0, x1 = 1060, W - 120
     t0 = 6.0
@@ -493,7 +519,7 @@ def scene_chart_b(cv, t, D):
             cv.text((xs(i), B + 34), str(i), F("r", 28), fill=INK2, alpha=a, anchor="mm")
         cv.text(((xs(0) + xs(3)) / 2, B + 76), "outdated pages in the results", F("r", 26), fill=INK2, alpha=a, anchor="mm")
         if n > 1:
-            cv.text(((L + R) / 2, T - 30), NAMES[m], F("b", 30), alpha=a, anchor="mm")
+            cv.text(((L + R) / 2, T - 30), name_of(m), F("b", 30), alpha=a, anchor="mm")
         # end-label positions, nudged apart so they never overlap
         ends = []
         for key, col, _, suf, t0, t1 in SER:
@@ -555,7 +581,7 @@ def scene_chart_b(cv, t, D):
     parts = []
     for m in models:
         o, u = D["curves"][f"{m}|old"][-1], D["curves"][f"{m}|undecided"][-1]
-        parts.append(f"{NAMES[m].replace('Claude ', '').replace(' 5.5', '')} {o:.0f}% / {u:.0f}%")
+        parts.append(f"{name_of(m).replace('Claude ', '').replace(' 5.5', '')} {o:.0f}% / {u:.0f}%")
     a2 = ease(prog(t, 13.0, 13.8))
     cv.text((120, 905), "No labels or dates, 3 outdated pages (picked old / wouldn't choose):  " + "  ·  ".join(parts)
             + "  ·  judged by Claude Haiku 5.5",

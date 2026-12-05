@@ -13,7 +13,7 @@ Fossil Prices is an eval for exactly this. We built a price table for twenty sub
 First, the real-world test: real questions, and the model does its own web search. Without search, every model quotes a dead price twenty-seven to forty percent of the time, mostly too low. With search, direct price questions are basically fixed: three percent for Haiku, one percent for Sonnet.
 
 **[0:50 – 1:08] Budget picks**
-Budget questions are different. Even with search, one in four of Sonnet's picks used an outdated price. Most were Apple TV at twelve ninety-nine, now fourteen ninety-nine, cited from third-party roundups. And Sonnet sounds sure: with search, it never said it couldn't confirm.
+Budget questions are different. Even with web search, about one in four budget picks used an outdated price, and that includes the strongest model, Opus. For Sonnet, most were Apple TV at twelve ninety-nine, now fourteen ninety-nine, cited from third-party roundups. And Sonnet sounds sure: with search, it never said it couldn't confirm.
 
 **[1:08 – 1:35] Main chart: the stress test**
 Now a stress test. We control the search results: the official price page, plus zero to three outdated pages. When pages are labeled or dated, every model almost always picks the official price. Strip the labels and dates, and Haiku gets lost: with three outdated pages, about half its answers won't choose, and one in eight picks the old price. Sonnet slips less. Opus was almost never fooled. So labels and dates protect the smaller models.
