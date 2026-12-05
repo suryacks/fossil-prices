@@ -86,7 +86,7 @@ def main():
         prods = [have[key(p)] for p in pilot_products if key(p) in have]
         prods += [s for s in sorted(have.values()) if s not in prods][: max(0, 8 - len(prods))]
         items = [i for i in R.select(items, "direct", prods) if i.get("phrasing") == "q1"]
-        b_items = [i for i in b_items if i["slug"] in prods and i["authority"] == "labeled"]
+        b_items = conflict.select_default([i for i in b_items if i["slug"] in prods], max_plans_per_product=2)
         a.trials = 1 if a.trials == 3 else a.trials
         models = a.models.split(",") if a.models else (["mock:shopper", "mock:shopper+search"] if a.mock
                                                       else ["gemini:auto", "gemini:auto+search"])
