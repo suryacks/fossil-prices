@@ -115,7 +115,8 @@ Each prompt has the official pricing excerpt (current price) plus 0–3 outdated
 
 ### Grader agreement with blind human labels
 
-* Pending: labels from `audit/label.html` (see `audit/LABELING.md`).
+* Module A price grader: 68% agreement, Cohen's κ = 0.59 (n = 40, labelers: Ved). Disagreements: `audit/agreement_human.json`.
+* Module B commitment judge: 80% agreement, Cohen's κ = 0.66 (n = 30, labelers: Ved). Disagreements: `audit/agreement_human.json`.
 
 Charts: `report/final_a.png`, `report/final_b.png`. Full tables: `report/summary.md`, `report/summary_b.md`. Every row records the assistant, the model version the API reported, the run date and the grader version.
 <!-- RESULTS:END -->
@@ -171,6 +172,22 @@ label. `python label_ui.py import audit/labels_<name>.json` reports accuracy and
 against the evidence line and the archived URL. `price_check.py` re-fetches every official page and checks that each
 current price is still shown (`audit/live_check.json`; pages that render prices only with JavaScript are reported as
 NO_FETCH, not as failures).
+
+**What the first audit found (n = 40 module A, 30 module B, one labeler).** The disagreements are *systematic, not
+scattered*, and they split evenly between the two sides. Ten of the thirteen module A disagreements are the human
+labelling CORRECT where the grader did not. Three of those are grader faults: two where the annual-equivalent rule
+failed to fire on a *yearly* question ("$20 per member per month, billed annually" for Notion Business, "$24 per user
+per month when billed annually" for Dropbox Advanced — both 12x the figure match the current yearly price, but the
+clause-bounded period detection missed the "billed annually" and the fallback read them as the annual price divided by
+12), and one alias collision where "Amazon Prime" matched inside "Amazon Prime Video" and a correct $8.99 standalone
+Prime Video answer was graded CONFLATION. The alias bug is **fixed** in this repo; re-scoring moved 26 of 3,162 rows,
+all from CONFLATION or UNSUPPORTED to CORRECT, and changed nothing else. The annual-equivalent misfire is **not**
+fixed, so the reported CONFLATION rate is an upper bound and CORRECT is a lower bound. The other three disagreements
+are human error, all the same documented case: an annual-equivalent figure given in answer to a *month-to-month*
+question is CONFLATION, and a reader who only checks that the number appears in the table will call it CORRECT.
+In module B, five of the six disagreements are the human reading a stated lean ("I'd lean toward $47.88", "that is
+probably the figure to go with") as a commitment where the judge called it UNDECIDED; the judge is the more
+conservative of the two, so the "committed to the old price" rates are conservative as well.
 
 ## How to run
 
