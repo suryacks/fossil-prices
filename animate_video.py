@@ -33,7 +33,7 @@ CAPTIONS = [
     "Real-world test: search fixes direct price questions.",
     "Recommendations still lean on outdated prices, and look sourced while doing it.",
     "Labels and dates protect smaller models; the largest wasn't fooled.",
-    "Graders checked against blind human labels.",
+    "Where they disagree, the grader is stricter, so the old-price rate isn't inflated.",
     "Fossil Prices · Surya Chandrakasan & Ved Mistry · Team 107",
 ]
 NAMES = {"claude-haiku-5-5": "Claude Haiku 5.5", "claude-sonnet-5-5": "Claude Sonnet 5.5",
@@ -235,6 +235,18 @@ def load_data():
                 D["apple_pick"] = {"price": pr, "n": len(third), "of": len(out)}
     p = ROOT / "audit" / "agreement_human.json"
     D["agree"] = json.loads(p.read_text()) if p.exists() else {}
+    hp = ROOT / "audit" / "human_labels.jsonl"
+    D["agree_detail"] = {}
+    if hp.exists():
+        hl = load_jsonl(hp)
+        a_ = [r for r in hl if r["module"] == "A"]
+        gf = [r for r in a_ if r["grader"] == "FOSSIL"]
+        dis = [r for r in a_ if r["human"] != r["grader"]]
+        D["agree_detail"]["A"] = {"fossil_ok": sum(r["human"] == "FOSSIL" for r in gf), "fossil_n": len(gf),
+                                  "strict": sum(r["human"] == "CORRECT" for r in dis), "dis": len(dis)}
+        b_ = [r for r in hl if r["module"] == "B"]
+        dis = [r for r in b_ if r["human"] != r["grader"]]
+        D["agree_detail"]["B"] = {"undecided": sum(r["grader"] == "UNDECIDED" for r in dis), "dis": len(dis)}
     return D
 
 
@@ -561,7 +573,7 @@ def scene_grader(cv, t, D):
         p = eout(prog(t, t0, t0 + 0.8))
         al = ease(prog(t, t0, t0 + 0.6))
         x, y = 120 + i * (cw + 60), 300 + 50 * (1 - p)
-        cv.rrect((x, y, x + cw, y + 400), 24, fill=CARD, outline=LINE, width=2, alpha=al)
+        cv.rrect((x, y, x + cw, y + 470), 24, fill=CARD, outline=LINE, width=2, alpha=al)
         cv.text((x + 40, y + 60), head, F("b", 42), alpha=al, anchor="lm")
         for j, ln in enumerate(wrap(sub, F("r", 30), cw - 80)):
             cv.text((x + 40, y + 120 + j * 38), ln, F("r", 30), fill=INK2, alpha=al, anchor="lm")
@@ -569,9 +581,22 @@ def scene_grader(cv, t, D):
         if mod in agree:
             q = eout(prog(t, t0 + 0.8, t0 + 2.2))
             acc, kap, nn = agree[mod]["accuracy"], agree[mod]["cohen_kappa"], agree[mod]["n"]
-            cv.text((x + 40, y + 290), f"{100 * acc * q:.0f}%", F("b", 110), fill=BLUE, alpha=al, anchor="lm")
-            cv.text((x + 330, y + 270), "agreement with humans", F("r", 30), alpha=al, anchor="lm")
-            cv.text((x + 330, y + 312), f"Cohen's κ {kap * q:.2f}  ·  n = {nn}", F("r", 30), fill=INK2, alpha=al, anchor="lm")
+            cv.text((x + 40, y + 270), f"{100 * acc * q:.0f}%", F("b", 110), fill=BLUE, alpha=al, anchor="lm")
+            cv.text((x + 330, y + 250), "agreement with a blind human", F("r", 30), alpha=al, anchor="lm")
+            cv.text((x + 330, y + 292), f"Cohen's κ {kap * q + 0.0005:.2f}  ·  n = {nn}", F("r", 30), fill=INK2, alpha=al, anchor="lm")
+            dd = D["agree_detail"].get(mod)
+            a3 = ease(prog(t, 4.5 + 0.6 * i, 5.2 + 0.6 * i))
+            if dd and mod == "A":
+                det = [f"Grader said OLD price: human agreed {dd['fossil_ok']} of {dd['fossil_n']}",
+                       f"{dd['strict']} of {dd['dis']} disagreements: grader stricter than the human"]
+            elif dd:
+                det = [f"{dd['undecided']} of {dd['dis']} disagreements: judge said “won't choose”",
+                       "where the human saw a pick, so that rate may run high"]
+            else:
+                det = []
+            for j, ln in enumerate(det):
+                cv.text((x + 40, y + 370 + j * 42), ln, F("b" if j == 0 else "r", 30), fill=INK if j == 0 else INK2,
+                        alpha=al * a3, anchor="lm")
         else:
             cv.text((x + 40, y + 300), "Checked against blind human labels: see README", F("r", 32), fill=BLUE,
                     alpha=al, anchor="lm")

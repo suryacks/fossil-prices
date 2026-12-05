@@ -19,7 +19,7 @@ Budget questions are different. Even with search, one in four of Sonnet's picks 
 Now a stress test. We control the search results: the official price page, plus zero to three outdated pages. When pages are labeled or dated, every model almost always picks the official price. Strip the labels and dates, and Haiku gets lost: with three outdated pages, about half its answers won't choose, and one in eight picks the old price. Sonnet slips less. Opus was almost never fooled. So labels and dates protect the smaller models.
 
 **[1:35 – 1:47] Grader slide**
-Every grade is checkable. The price grader is deterministic, and we checked both graders against blind human labels.
+Can you trust the grader? A blind human agreed with it about seventy percent of the time, and eighty for the judge. Where they disagree, the grader is stricter, so the old-price rate isn't inflated.
 
 **[1:47 – 1:58] Repro slide**
 Everything reproduces with one command: make all. Fossil Prices, by Surya and Ved.
