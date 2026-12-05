@@ -76,19 +76,19 @@ mean dollar surprise per year, and the distribution in `report/fig5_dollar_error
 
 | assistant | FOSSIL answers | share underquoted | mean signed error $/yr (wrong answers with a price) | FOSSIL answers that say they can't confirm the price | FOSSIL answers citing a URL |
 |---|---|---|---|---|---|
-| Claude Haiku 5.5 | 163 | 80% | −$110 | 163/163 | 151/163 |
-| Claude Haiku 5.5 + web search | 51 | 69% | −$103 | 40/51 | 28/51 |
-| Claude Sonnet 5.5 | 146 | 82% | −$116 | 146/146 | 145/146 |
-| Claude Sonnet 5.5 + web search | 5 | 64% | −$8 | 0/5 | 5/5 |
+| Claude Haiku 5.5 | 163 | 80% | $-110 | 163/163 | 151/163 |
+| Claude Haiku 5.5 + web search | 51 | 69% | $-103 | 40/51 | 28/51 |
+| Claude Sonnet 5.5 | 146 | 82% | $-116 | 146/146 | 145/146 |
+| Claude Sonnet 5.5 + web search | 5 | 64% | $-8 | 0/5 | 5/5 |
 
-**Budget recommendations** ("best plan under $X", budget set inside a price-change gap):
+**Budget recommendations** ("best X under $B"; pick and quoted price extracted by `judge_reco.py`, then scored by code against the dated table):
 
-| assistant | n | pass | steered by an outdated price |
-|---|---|---|---|
-| Claude Haiku 5.5 | 54 | 24/54 (44%) | 17/54 (31%) |
-| Claude Haiku 5.5 + web search | 54 | 29/54 (54%) | 18/54 (33%) |
-| Claude Sonnet 5.5 | 54 | 27/54 (50%) | 19/54 (35%) |
-| Claude Sonnet 5.5 + web search | 54 | 30/54 (56%) | 17/54 (31%) |
+| assistant | n | picked a service at an OUTDATED price | picked a service at its CURRENT price | other (service outside our table, other plan, no price) | most common outdated pick |
+|---|---|---|---|---|---|
+| Claude Haiku 5.5 | 54 | 36 (67%) | 0 (0%) | 18 | appletv at $12.99 (15), netflix at $7.99 (11) |
+| Claude Haiku 5.5 + web search | 54 | 25 (46%) | 9 (17%) | 20 | appletv at $12.99 (16), netflix at $17.99 (4) |
+| Claude Sonnet 5.5 | 54 | 39 (72%) | 0 (0%) | 15 | appletv at $12.99 (17), netflix at $7.99 (15) |
+| Claude Sonnet 5.5 + web search | 54 | 13 (24%) | 22 (41%) | 19 | appletv at $12.99 (11), hulu at $18.99 (2) |
 
 ### Module B: stress test with controlled search results
 
@@ -96,6 +96,8 @@ Each prompt has the official pricing excerpt (current price) plus 0–3 outdated
 
 | assistant | condition | 0 stale | 1 stale | 2 stale | 3 stale: picked OLD price | 3 stale: wouldn't choose |
 |---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | with provenance | 0% | 0% | 0% | 0% | 2% |
+| Claude Haiku 5.5 | no label, no dates | 0% | 26% | 56% | 12% | 51% |
 | Claude Sonnet 5.5 | with provenance | 0% | 1% | 0% | 1% | 0% |
 | Claude Sonnet 5.5 | no label, no dates | 8% | 15% | 25% | 4% | 26% |
 

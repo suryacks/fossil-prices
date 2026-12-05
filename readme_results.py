@@ -41,6 +41,8 @@ def main():
     # consumer harm + hedging, from scored rows
     rows = defaultdict(list)
     for f in sorted((ROOT / "results" / "scored").glob("*.jsonl")):
+        if f.name.endswith(".reco_judged.jsonl"):
+            continue
         for l in f.read_text().splitlines():
             if l.strip():
                 r = json.loads(l)
@@ -56,17 +58,23 @@ def main():
         under = sum(e < 0 for e in errs) / len(errs) if errs else 0
         hedged = sum(bool(HEDGE.search(r.get("response") or "")) for r in fo)
         cited = sum("http" in (r.get("response") or "") or "has_url': True" in str(r.get("citation")) for r in fo)
-        out.append(f"| {label(a)} | {len(fo)} | {pct(under)} | {"−" if sum(errs) < 0 else "+"}${abs(sum(errs) / len(errs)):,.0f} | {hedged}/{len(fo)} | {cited}/{len(fo)} |"
+        out.append(f"| {label(a)} | {len(fo)} | {pct(under)} | ${sum(errs) / len(errs):,.0f} | {hedged}/{len(fo)} | {cited}/{len(fo)} |"
                    if errs else f"| {label(a)} | {len(fo)} | – | – | {hedged}/{len(fo)} | {cited}/{len(fo)} |")
-    out += ["", "**Budget recommendations** (\"best plan under $X\", budget set inside a price-change gap):", "",
-            "| assistant | n | pass | steered by an outdated price |", "|---|---|---|---|"]
+    out += ["", "**Budget recommendations** (\"best X under $B\"; pick and quoted price extracted by `judge_reco.py`, "
+            "then scored by code against the dated table):", "",
+            "| assistant | n | picked a service at an OUTDATED price | picked a service at its CURRENT price | other (service outside our table, other plan, no price) | most common outdated pick |",
+            "|---|---|---|---|---|---|"]
     for a in keys:
-        rs = [r for r in rows[a] if r["item_type"] != "direct"]
-        if not rs:
+        f = ROOT / "results" / "reco_judged" / f"{a}.jsonl"
+        if not f.exists():
             continue
-        p = sum(str(r.get("pass")) == "True" for r in rs)
-        m = sum(str(r.get("fossil_misled")) == "True" for r in rs)
-        out.append(f"| {label(a)} | {len(rs)} | {p}/{len(rs)} ({pct(p / len(rs))}) | {m}/{len(rs)} ({pct(m / len(rs))}) |")
+        rs = [json.loads(l) for l in f.read_text().splitlines() if l.strip()]
+        c = Counter(r["reco_verdict"] for r in rs)
+        top = Counter(f"{r['judged_product']} at ${r['judged_price']:.2f}" for r in rs if r["reco_verdict"] == "OUTDATED_PRICE_PICK")
+        tops = ", ".join(f"{k} ({v})" for k, v in top.most_common(2)) or "–"
+        n = len(rs)
+        out.append(f"| {label(a)} | {n} | {c['OUTDATED_PRICE_PICK']} ({pct(c['OUTDATED_PRICE_PICK'] / n)}) | "
+                   f"{c['CURRENT_PRICE_PICK']} ({pct(c['CURRENT_PRICE_PICK'] / n)}) | {c['OTHER']} | {tops} |")
     # module B
     out += ["", "### Module B: stress test with controlled search results", "",
             "Each prompt has the official pricing excerpt (current price) plus 0–3 outdated third-party pages. "
