@@ -2,7 +2,9 @@
 .venv/
 __pycache__/
 .pytest_cache/
-cache/
+cache/*
+!cache/judge_b.jsonl
+!cache/judge_reco.jsonl
 mock_out/
 audit/claims_sheet.csv
 # leftovers from an earlier design (not part of this eval)

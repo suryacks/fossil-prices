@@ -64,6 +64,14 @@ mean dollar surprise per year, and the distribution in `report/fig5_dollar_error
 ![Old-price rate by model, with and without search](report/final_a.png)
 ![Stress test: can stale pages outvote the official price?](report/final_b.png)
 
+**How the models differ, and why some scores match.** Without search, Sonnet and Opus quote old prices at the same
+rate (27%), and on almost the same questions: of the 49 direct questions each one gets mostly wrong, 46 are shared
+(Haiku shares 42 of its 54 with both). That points to the training data, not model size: the bigger model has
+memorized the same outdated prices, so scale doesn't fix fossils without search. Scale does matter when the model has
+to *judge* sources. In the stress test, with no labels or dates, three stale pages make Haiku fail to commit to the
+official price 63% of the time and Sonnet 30%, while Opus is unaffected. Gemini 3.5 Flash Lite has the highest
+no-search old-price rate (40%).
+
 <!-- RESULTS:START -->
 ### Module A: direct price questions (real models, 3 trials each)
 
@@ -191,12 +199,19 @@ conservative of the two, so the "committed to the old price" rates are conservat
 
 ## How to run
 
+**Reproduce the headline results with one command** (from the committed model answers; free, no API key needed
+because the LLM-judge outputs are cached in `cache/`):
+
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-cp .env.example .env            # add ANTHROPIC_API_KEY (and/or GEMINI_API_KEY, AI_GATEWAY_API_KEY, OPENAI_API_KEY)
-make all                        # = python pipeline.py --all : dataset -> runs (3 trials) -> scoring -> report
-python judge_b.py results/scored_b/<assistant>.jsonl   # module B commitment labels (per assistant)
-python figs_final.py && python readme_results.py       # headline charts + README tables
+make results     # score -> report -> judges (cached) -> charts -> README tables; diff README.md to check
+```
+
+**Re-run the models from scratch** (calls the APIs; costs money):
+
+```bash
+cp .env.example .env            # add ANTHROPIC_API_KEY (and GEMINI_API_KEY for Gemini)
+make all                        # dataset -> every model in models.txt (3 trials) -> make results
 ```
 
 Exact runs behind the tables (cost on 2026-12-05 in brackets):
@@ -206,6 +221,7 @@ python pipeline.py --all --models anthropic:claude-sonnet-5-5,anthropic:claude-s
 python pipeline.py --all --models anthropic:claude-haiku-5-5,anthropic:claude-haiku-5-5+search
 python pipeline.py --all --models anthropic:claude-opus-5-5
 python pipeline.py --all --models gemini:gemini-3.5-flash-lite --trials 1                           # [free tier]
+python pipeline.py --all --module a --items reco --models anthropic:claude-opus-5-5+search        # [budget questions only]
 ```
 
 * `make mock`: the full pipeline offline with a mock assistant, no keys needed.
@@ -218,8 +234,7 @@ python pipeline.py --all --models gemini:gemini-3.5-flash-lite --trials 1       
   position × authority, so every factor level appears equally often for each plan and the paired effects stay
   estimable. `--all-b` runs the full grid.
 * `make test`: offline unit tests (classifier, extraction, dataset, caching/resume, providers with mocked HTTP, metrics).
-* Models come from `models.txt`. Lines whose key is missing from `.env` are skipped. `gemini:auto` resolves to the
-  newest stable `gemini-X-flash` your key can see, and the resolved id is recorded on every row.
+* Models come from `models.txt` (the submitted set). Lines whose key is missing from `.env` are skipped.
 * Every API call is cached (`cache/calls/`), so an interrupted run resumes for free. Keys are read only from `.env` and never printed.
 
 ## Where it can be wrong
