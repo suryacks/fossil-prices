@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent
 W, H, FPS = 1920, 1080, 30
 BG, INK, INK2, CARD, LINE = (14, 16, 19), (242, 242, 242), (154, 160, 166), (27, 31, 36), (44, 49, 56)
-BLUE, ORANGE = (51, 140, 237), (231, 102, 36)
+BLUE, ORANGE, VIOLET = (51, 140, 237), (231, 102, 36), (152, 135, 239)
 DUR = [13, 17, 20, 18, 27, 12, 11]
 STARTS = [sum(DUR[:i]) for i in range(len(DUR))]
 TOTAL = sum(DUR)
@@ -30,9 +30,9 @@ XFADE = 0.45
 CAPTIONS = [
     "AI assistants quote subscription prices that no longer exist.",
     "Ground truth is evidence-checked, so every wrong answer can be traced to the year it came from.",
-    "Without search, models quote dead prices, and almost always too low.",
-    "When a search-grounded answer is wrong, it looks sourced and certain.",
-    "Hide dates and sources, and stale pages outvote the official price.",
+    "Real-world test: search helps a lot, but how much depends on the model.",
+    "For Claude Sonnet 5.5, a wrong answer with search looks sourced and certain.",
+    "Strip dates and sources, and the model can no longer tell which price is real.",
     "Graders checked against blind human labels.",
     "Fossil Prices · Surya Chandrakasan & Ved Mistry · Team 107",
 ]
@@ -192,16 +192,24 @@ def load_data():
     # module B
     brows = [r for f in sorted((ROOT / "results" / "scored_b").glob("*.judged.jsonl")) for r in load_jsonl(f)]
     D["models_b"] = [m for m in ORDER if any(base_model(r["assistant"]) == m for r in brows)]
+    # curves: "<model>|prov" = labeled-or-dated, share not committing to the current price;
+    #         "<model>|old" / "<model>|undecided" = unlabeled-and-undated, split by what the answer did
     curves = {}
     for m in D["models_b"]:
-        for prov in (1, 0):
+        for key, prov, pred in [("prov", 1, lambda r: r["committed"] != "CURRENT"),
+                                ("old", 0, lambda r: r["committed"] == "FOSSIL"),
+                                ("undecided", 0, lambda r: r["committed"] == "UNDECIDED")]:
             ys = []
             for n in (0, 1, 2, 3):
                 rs = [r for r in brows if base_model(r["assistant"]) == m and r["n_stale"] == n and
                       int(r["authority"] == "labeled" or r["dates"] == "shown") == prov]
-                ys.append(100 * sum(r["committed"] != "CURRENT" for r in rs) / len(rs) if rs else None)
-            curves[f"{m}|{prov}"] = ys
+                ys.append(100 * sum(map(pred, rs)) / len(rs) if rs else None)
+            curves[f"{m}|{key}"] = ys
     D["curves"] = curves
+    # budget questions: counts, not just a rate (so it can't be confused with module B percentages)
+    D["reco_counts"] = {}
+    for (m, s), v in reco.items():
+        D["reco_counts"][f"{m}|{int(s)}"] = (v[0], v[1])
 
     p = ROOT / "audit" / "agreement_human.json"
     D["agree"] = json.loads(p.read_text()) if p.exists() else {}
@@ -297,7 +305,7 @@ def nice_max(v, step=10):
 
 
 def scene_chart_a(cv, t, D):
-    title(cv, "How often does the model quote a price that no longer exists?", t, size=50)
+    title(cv, "Real questions, real web search: the model looks it up itself", t, size=50)
     models = D["models_a"]
     vals = [D["fossil"].get(f"{m}|{s}") for m in models for s in (0, 1)]
     ymax = nice_max(max(v for v in vals if v is not None))
@@ -332,8 +340,8 @@ def scene_chart_a(cv, t, D):
                 cv.layer(1, lambda d, x=x, col=col: d.rectangle((x, B - 6, x + bw, B), fill=col))
             if p > 0.02:
                 cv.text((x + bw / 2, B - h - 26), f"{v * p:.0f}%", F("b", 40), alpha=clamp(p * 3), anchor="mm")
-    a2 = ease(prog(t, 6.5, 7.3))
-    cv.text((120, 215), "Wrong answers lean low: people budget for less than they'll actually pay.",
+    a2 = ease(prog(t, 0.5, 1.2))
+    cv.text((120, 215), "Share of answers that quote a price that no longer exists. Wrong answers lean low.",
             F("r", 32), fill=INK2, alpha=a2, anchor="lm")
 
 
@@ -345,7 +353,12 @@ def bubble(cv, box, lines, font, alpha, hl_lines=0, hl=BLUE):
 
 
 def scene_tone(cv, t, D):
-    title(cv, "Search changes the tone, not just the answer", t, size=50)
+    title(cv, "Claude Sonnet 5.5: search changes the tone, not just the answer", t, size=50)
+    th = D["tone"].get("claude-haiku-5-5|1")
+    if th and th["n"]:
+        cv.text((120, 215), f"Sonnet only. The smaller Claude Haiku 5.5 with search still says “I can't confirm” on "
+                f"{th['disclaim']} of {th['n']} wrong answers.", F("r", 30), fill=INK2,
+                alpha=ease(prog(t, 0.5, 1.2)), anchor="lm")
     f = F("r", 32)
     colw = (W - 240 - 60) / 2
     tn, ts = D["tone"].get("claude-sonnet-5-5|0"), D["tone"].get("claude-sonnet-5-5|1")
@@ -375,38 +388,60 @@ def scene_tone(cv, t, D):
         a2 = ease(prog(t, t0 + 1.4, t0 + 2.1))
         cv.text((x + 6, y + 70 + bh + 40), actual, F("b", 34), fill=ORANGE, alpha=a2, anchor="lm")
         cv.text((x + 6, y + 70 + bh + 90), stat, F("r", 30), fill=INK2, alpha=a2, anchor="lm")
-    # budget stat
-    m = D["reco_misled"].get("claude-sonnet-5-5|1")
-    if m is not None:
+    # budget stat: shown as a count so it can't be mistaken for the stress-test percentages
+    rc = D["reco_counts"].get("claude-sonnet-5-5|1")
+    if rc and rc[1]:
+        k, nn = rc
         p = eout(prog(t, 8.0, 9.8))
         a = ease(prog(t, 8.0, 8.6))
-        cv.text((120, 870), f"{m * p:.0f}%", F("b", 96), fill=ORANGE, alpha=a, anchor="lm")
-        cv.text((330, 852), "of budget questions (“best plan under $X”) were misled by an old price,",
-                F("r", 32), alpha=a, anchor="lm")
-        cv.text((330, 894), "even with web search (Claude Sonnet 5.5).", F("r", 32), fill=INK2, alpha=a, anchor="lm")
+        big = F("b", 96)
+        txt = f"{round(k * p)} of {nn}"
+        cv.text((120, 870), txt, big, fill=ORANGE, alpha=a, anchor="lm")
+        x2 = 120 + big.getlength(f"{k} of {nn}") + 40
+        cv.text((x2, 830), f"budget questions (“best plan under $X”) were steered by an outdated price",
+                F("r", 30), alpha=a, anchor="lm")
+        cv.text((x2, 868), f"({100 * k / nn:.0f}%), even with web search (Claude Sonnet 5.5).",
+                F("r", 30), alpha=a, anchor="lm")
+        rv = [v for kk, v in D["reco_misled"].items() if kk.split("|")[0] in ("claude-haiku-5-5", "claude-sonnet-5-5")]
+        if len(rv) > 1:
+            cv.text((x2, 906), f"Search barely helps here: {min(rv):.0f}–{max(rv):.0f}% for Haiku and Sonnet, "
+                    f"with or without it.", F("r", 30), fill=INK2, alpha=a, anchor="lm")
 
 
 def scene_chart_b(cv, t, D):
-    title(cv, "The official price is in the prompt. Can stale pages outvote it?", t, size=48)
+    title(cv, "Stress test: we control the search results", t, size=52)
+    a_sub = ease(prog(t, 0.5, 1.2))
+    cv.text((120, 215), "Official price page + 0–3 outdated pages. Does the model still pick the official price?",
+            F("r", 32), fill=INK2, alpha=a_sub, anchor="lm")
     models = D["models_b"]
     if not models:
         return
     allv = [v for ys in D["curves"].values() for v in ys if v is not None]
     ymax = nice_max(max(allv) if allv else 10)
-    a = ease(prog(t, 0.4, 1.1))
-    # legend
-    for i, (col, lab) in enumerate([(BLUE, "Official page labeled or dated"), (ORANGE, "Unlabeled and undated")]):
-        lx = 120 + i * 520
-        cv.layer(a, lambda d, lx=lx, col=col: d.line((lx, 245, lx + 46, 245), fill=col, width=6))
-        cv.layer(a, lambda d, lx=lx, col=col: d.ellipse((lx + 15, 237, lx + 31, 253), fill=col))
-        cv.text((lx + 62, 245), lab, F("r", 30), alpha=a, anchor="lm")
+    a = ease(prog(t, 0.9, 1.6))
     n = len(models)
+    full = n == 1
+    # series: key, colour, legend text, end-label suffix, draw window
+    SER = [("prov", BLUE, "Labeled or dated: missed the official price", " missed", 1.8, 4.6),
+           ("old", ORANGE, "No labels or dates: picked the OLD price", " picked old", 5.0, 8.4),
+           ("undecided", VIOLET, "No labels or dates: wouldn't choose", " wouldn't choose", 8.6, 12.0)]
+    # legend (each item appears with its line)
+    lf = F("r", 28)
+    lx = 120
+    for key, col, lab, _, t0, _ in SER:
+        al = a * ease(prog(t, t0 - 0.6, t0))
+        cv.layer(al, lambda d, lx=lx, col=col: d.line((lx, 280, lx + 46, 280), fill=col, width=6))
+        cv.layer(al, lambda d, lx=lx, col=col: d.ellipse((lx + 15, 272, lx + 31, 288), fill=col))
+        cv.text((lx + 62, 280), lab, lf, alpha=al, anchor="lm")
+        lx += 62 + lf.getlength(lab) + 56
     gap = 70
     pw = (W - 240 - 120 - gap * (n - 1)) / n
-    T, B = 330, 770
+    span = 0.66 if full else 0.88
+    T, B = 370, 780
     for k, m in enumerate(models):
         L = 240 + k * (pw + gap)
         R = L + pw
+        xs = lambda i: L + (R - L) * (0.06 + span * i / 3)
         step = 10 if ymax <= 50 else 20
         for g in range(0, ymax + 1, step):
             y = B - (B - T) * g / ymax
@@ -414,14 +449,27 @@ def scene_chart_b(cv, t, D):
             if k == 0:
                 cv.text((L - 18, y), f"{g}%", F("r", 26), fill=INK2, alpha=a, anchor="rm")
         for i in range(4):
-            x = L + (R - L) * (0.06 + 0.88 * i / 3)
-            cv.text((x, B + 34), str(i), F("r", 28), fill=INK2, alpha=a, anchor="mm")
-        cv.text(((L + R) / 2, B + 80), "stale pages in the results", F("r", 26), fill=INK2, alpha=a, anchor="mm")
+            cv.text((xs(i), B + 34), str(i), F("r", 28), fill=INK2, alpha=a, anchor="mm")
+        cv.text(((xs(0) + xs(3)) / 2, B + 76), "outdated pages in the results", F("r", 26), fill=INK2, alpha=a, anchor="mm")
         if n > 1:
-            cv.text(((L + R) / 2, T - 28), NAMES[m], F("b", 30), alpha=a, anchor="mm")
-        for prov, col, t0, t1 in [(1, BLUE, 1.6 + 0.3 * k, 4.6 + 0.3 * k), (0, ORANGE, 4.4 + 0.3 * k, 8.6 + 0.3 * k)]:
-            ys = D["curves"].get(f"{m}|{prov}")
-            pts = [(L + (R - L) * (0.06 + 0.88 * i / 3), B - (B - T) * v / ymax) for i, v in enumerate(ys) if v is not None]
+            cv.text(((L + R) / 2, T - 30), NAMES[m], F("b", 30), alpha=a, anchor="mm")
+        # end-label positions, nudged apart so they never overlap
+        ends = []
+        for key, col, _, suf, t0, t1 in SER:
+            ys = D["curves"].get(f"{m}|{key}") or []
+            vals = [v for v in ys if v is not None]
+            if vals:
+                ends.append([B - (B - T) * vals[-1] / ymax, key, vals[-1]])
+        ends.sort()
+        mingap = 50 if full else 40
+        for j in range(1, len(ends)):
+            ends[j][0] = max(ends[j][0], ends[j - 1][0] + mingap)
+        label_y = {e[1]: e[0] for e in ends}
+        for key, col, _, suf, t0, t1 in SER:
+            t0 += 0.25 * k
+            t1 += 0.25 * k
+            ys = D["curves"].get(f"{m}|{key}") or []
+            pts = [(xs(i), B - (B - T) * v / ymax) for i, v in enumerate(ys) if v is not None]
             if len(pts) < 2:
                 continue
             p = ease(prog(t, t0, t1)) * (len(pts) - 1)
@@ -437,14 +485,20 @@ def scene_chart_b(cv, t, D):
                 pp = eout(prog(p, i - 0.3, i)) if p > 0 else 0
                 if pp > 0:
                     r = 11 * pp
-                    cv.layer(1, lambda d, px=px, py=py, r=r, col=col: d.ellipse((px - r - 4, py - r - 4, px + r + 4, py + r + 4), fill=BG))
+                    cv.layer(1, lambda d, px=px, py=py, r=r: d.ellipse((px - r - 4, py - r - 4, px + r + 4, py + r + 4), fill=BG))
                     cv.layer(1, lambda d, px=px, py=py, r=r, col=col: d.ellipse((px - r, py - r, px + r, py + r), fill=col))
             v_end = [v for v in ys if v is not None][-1]
             ae = ease(prog(t, t1 - 0.1, t1 + 0.5))
-            ex, ey = pts[-1]
-            cv.text((ex + 22, ey), f"{v_end:.0f}%", F("b", 44 if n == 1 else 34), fill=col, alpha=ae, anchor="lm")
-    a2 = ease(prog(t, 10.0, 10.8))
-    cv.text((120, 905), "Not committing = picks the old price or won't choose  ·  judged by Claude Haiku 5.5",
+            ex, _ = pts[-1]
+            lab = f"{v_end:.0f}%" + (suf if full else "")
+            cv.text((ex + 26, label_y[key]), lab, F("b", 40 if full else 32), fill=col, alpha=ae, anchor="lm")
+    # one-line readout of the hardest condition, using the first model's numbers
+    m0 = models[0]
+    old = D["curves"][f"{m0}|old"][-1]
+    und = D["curves"][f"{m0}|undecided"][-1]
+    a2 = ease(prog(t, 13.0, 13.8))
+    cv.text((120, 905), f"No labels or dates, 3 outdated pages ({NAMES[m0]}):  {old:.0f}% picked old  ·  "
+            f"{und:.0f}% wouldn't choose (said sources disagree)  ·  judged by Claude Haiku 5.5",
             F("r", 26), fill=INK2, alpha=a2, anchor="lm")
 
 
