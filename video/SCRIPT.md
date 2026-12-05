@@ -13,7 +13,7 @@ Fossil Prices is an eval for exactly this. We built a price table for twenty sub
 Without search, models quote dead prices a lot, and almost always too low. So people budget for less than they'll actually pay.
 
 **[0:50 – 1:08] Tone slide**
-Search fixes most of it, but it changes the tone too. Without search, every wrong answer came with a warning. With search, the remaining wrong answers were mostly stated with confidence, so the user has no reason to double-check.
+Search fixes most of it, but it changes the tone too. Without search, every wrong answer said it couldn't confirm the price. With search, none did: every wrong answer cited a source, so it looks checked.
 
 **[1:08 – 1:35] Main chart: the stale-pages test**
 Here's the main test. We put the real official price in the prompt, and add zero to three stale pages from other sites. When the official page is labeled or dated, the model almost always picks the right price. Hide the dates and the source, and stale pages start winning: up to about a third of answers stop committing to the real price. So provenance is what protects the model.

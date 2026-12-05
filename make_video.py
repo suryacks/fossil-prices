@@ -72,8 +72,8 @@ def main(voice):
         ("s3", dict(img=str(ROOT / "report" / "final_a.png"),
                     caption="Without search, models quote dead prices — and almost always too low."), 20),
         ("s4", dict(title="Search changes the tone, not just the answer", lines=[
-            "Without search: every old-price answer carried a warning (“I can't browse…”)",
-            "With search: most remaining old-price answers were stated with no warning at all",
+            "Without search: every old-price answer said it couldn't confirm the price (“I can't browse…”)",
+            "With search: none did; every old-price answer cited a source",
             "Budget questions (“best plan under $X”): 31% misled by an old price even with search"],
                     caption="When a search-grounded answer is wrong, the user gets no cue to double-check."), 18),
         ("s5", dict(img=str(ROOT / "report" / "final_b.png"),

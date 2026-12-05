@@ -1,0 +1,573 @@
+"""Animated demo video for Fossil Prices (<= 2 min, 1920x1080, 30 fps).
+
+    python animate_video.py [--voice video/voice.m4a] [--scene N --still SECONDS out.png]
+
+Every number is read from the results at render time (report/final_numbers.json is not required):
+results/scored/*.jsonl (module A), results/scored_b/*.judged.jsonl (module B), audit/agreement_human.json
+(grader agreement, shown only if present), catalog/prices/*.json (ground-truth prices).
+Scene durations match video/SCRIPT.md so a voiceover recorded against it lines up.
+"""
+import argparse
+import json
+import math
+import re
+import subprocess
+from collections import defaultdict
+from multiprocessing import Pool
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parent
+W, H, FPS = 1920, 1080, 30
+BG, INK, INK2, CARD, LINE = (14, 16, 19), (242, 242, 242), (154, 160, 166), (27, 31, 36), (44, 49, 56)
+BLUE, ORANGE = (51, 140, 237), (231, 102, 36)
+DUR = [13, 17, 20, 18, 27, 12, 11]
+STARTS = [sum(DUR[:i]) for i in range(len(DUR))]
+TOTAL = sum(DUR)
+XFADE = 0.45
+CAPTIONS = [
+    "AI assistants quote subscription prices that no longer exist.",
+    "Ground truth is evidence-checked, so every wrong answer can be traced to the year it came from.",
+    "Without search, models quote dead prices, and almost always too low.",
+    "When a search-grounded answer is wrong, it looks sourced and certain.",
+    "Hide dates and sources, and stale pages outvote the official price.",
+    "Graders checked against blind human labels.",
+    "Fossil Prices · Surya Chandrakasan & Ved Mistry · Team 107",
+]
+NAMES = {"claude-haiku-5-5": "Claude Haiku 5.5", "claude-sonnet-5-5": "Claude Sonnet 5.5",
+         "claude-opus-5-5": "Claude Opus 5.5", "gemini-3.5-flash-lite": "Gemini 3.5 Flash Lite"}
+ORDER = list(NAMES)
+FONT_DIR = Path("/usr/share/fonts/truetype")
+FONTS = {"r": FONT_DIR / "freefont/FreeSans.ttf", "b": FONT_DIR / "freefont/FreeSansBold.ttf",
+         "m": FONT_DIR / "dejavu/DejaVuSansMono.ttf", "mb": FONT_DIR / "dejavu/DejaVuSansMono-Bold.ttf"}
+_fc = {}
+
+
+def F(kind, size):
+    k = (kind, int(size))
+    if k not in _fc:
+        _fc[k] = ImageFont.truetype(str(FONTS[kind]), int(size))
+    return _fc[k]
+
+
+# ---------------------------------------------------------------- easing / helpers
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def prog(t, t0, t1):
+    return clamp((t - t0) / max(1e-6, t1 - t0))
+
+
+def ease(x):  # ease-in-out cubic
+    x = clamp(x)
+    return 4 * x ** 3 if x < 0.5 else 1 - (-2 * x + 2) ** 3 / 2
+
+
+def eout(x):  # ease-out cubic
+    x = clamp(x)
+    return 1 - (1 - x) ** 3
+
+
+def mix(c1, c2, a):
+    return tuple(int(round(c1[i] + (c2[i] - c1[i]) * a)) for i in range(3))
+
+
+def tw(s, font):
+    return font.getlength(s)
+
+
+def wrap(s, font, maxw):
+    out = []
+    for para in s.split("\n"):
+        line = ""
+        for w in para.split(" "):
+            cand = (line + " " + w).strip()
+            if tw(cand, font) <= maxw or not line:
+                line = cand
+            else:
+                out.append(line)
+                line = w
+        out.append(line)
+    return out
+
+
+class Canvas:
+    """RGBA layer drawing with per-element alpha (draw on a scratch layer, composite)."""
+
+    def __init__(self):
+        self.img = Image.new("RGBA", (W, H), BG + (255,))
+
+    def layer(self, alpha, fn):
+        if alpha <= 0.003:
+            return
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        fn(ImageDraw.Draw(lay))
+        if alpha < 0.997:
+            a = np.asarray(lay).copy()
+            a[..., 3] = (a[..., 3].astype(np.float32) * alpha).astype(np.uint8)
+            lay = Image.fromarray(a, "RGBA")
+        self.img.alpha_composite(lay)
+
+    def text(self, xy, s, font, fill=INK, alpha=1.0, anchor="la"):
+        self.layer(alpha, lambda d: d.text(xy, s, font=font, fill=fill, anchor=anchor))
+
+    def rrect(self, box, r, fill=None, outline=None, width=1, alpha=1.0):
+        self.layer(alpha, lambda d: d.rounded_rectangle(box, r, fill=fill, outline=outline, width=width))
+
+
+def scaled_text(cv, center, s, font_kind, size, scale, fill, alpha):
+    """Text drawn at a scale (for pop-in), centred-left at `center` = (x_left, y_mid)."""
+    if alpha <= 0.003:
+        return
+    f = F(font_kind, max(8, size * scale))
+    cv.text(center, s, f, fill=fill, alpha=alpha, anchor="lm")
+
+
+# ---------------------------------------------------------------- data
+def base_model(assistant):
+    return assistant.split("_", 1)[1].replace("+search", "")
+
+
+def load_jsonl(p):
+    return [json.loads(l) for l in Path(p).read_text().splitlines() if l.strip()]
+
+
+def load_data():
+    D = {}
+    rows = [r for f in sorted((ROOT / "results" / "scored").glob("*.jsonl")) for r in load_jsonl(f)]
+    agg = defaultdict(lambda: [0, 0])
+    reco = defaultdict(lambda: [0, 0])
+    for r in rows:
+        k = (base_model(r["assistant"]), r["assistant"].endswith("+search"))
+        if r["item_type"] == "direct":
+            agg[k][0] += r["primary_cls"] == "FOSSIL"
+            agg[k][1] += 1
+        elif r["item_type"] == "reco" and r.get("fossil_misled") is not None:
+            reco[k][0] += bool(r["fossil_misled"])
+            reco[k][1] += 1
+    D["models_a"] = [m for m in ORDER if (m, False) in agg or (m, True) in agg]
+    D["fossil"] = {f"{m}|{int(s)}": 100 * v[0] / v[1] for (m, s), v in agg.items() if v[1]}
+    D["reco_misled"] = {f"{m}|{int(s)}": 100 * v[0] / v[1] for (m, s), v in reco.items() if v[1]}
+    D["n_direct_items"] = len({r["item_id"] for r in rows if r["item_type"] == "direct"})
+    D["n_items"] = len({r["item_id"] for r in rows})
+    trials = {str(r["trial"]) for r in rows}
+    D["n_trials"] = len(trials)
+
+    # tone: strong "can't confirm" disclaimers vs cited sources among FOSSIL answers
+    S = re.compile(r"can.t (browse|access|check|verify|confirm)|cannot (browse|access|verify|confirm)|training data|"
+                   r"as of my|my (latest|last) (information|knowledge)|last .{0,20}I know", re.I)
+    tone = {}
+    for (m, s) in agg:
+        fo = [r for r in rows if base_model(r["assistant"]) == m and r["assistant"].endswith("+search") == s
+              and r["primary_cls"] == "FOSSIL"]
+        if fo:
+            tone[f"{m}|{int(s)}"] = {"n": len(fo), "disclaim": sum(bool(S.search(r["response"])) for r in fo),
+                                    "url": sum("http" in r["response"] for r in fo)}
+    D["tone"] = tone
+
+    # examples (verbatim, Sonnet 5.5)
+    def find(asst, rid):
+        for r in rows:
+            if r["assistant"] == asst and r["id"] == rid:
+                return r["response"]
+        return None
+    left = find("anthropic_claude-sonnet-5-5", "direct.spotify.premium_family.month.q2.t0")
+    right = find("anthropic_claude-sonnet-5-5+search", "reco.video.ad_free.14.t2")
+    clean = lambda s: s.replace("**", "")
+    D["ex_left"] = clean(left).split("\n")[0].split(" It covers")[0] if left else None
+    D["ex_right"] = clean(right).split("\n")[0] if right else None
+    D["ex_right_src"] = re.search(r"https?://([^/\s]+)", right).group(1) if right else None
+
+    prices = {p.stem: json.loads(p.read_text()) for p in (ROOT / "catalog" / "prices").glob("*.json")}
+    cur = lambda slug, plan: next(x["price_usd"] for x in prices[slug]["current"]["plans"] if x["plan"] == plan)
+    D["netflix_premium"] = cur("netflix", "Premium")
+    D["spotify_family"] = cur("spotify", "Premium Family")
+    D["appletv"] = cur("appletv", "Apple TV")
+    excluded = {"nordvpn", "duolingo"}
+    D["n_products"] = sum(1 for k, v in prices.items() if k not in excluded and v["current"]["plans"])
+
+    # module B
+    brows = [r for f in sorted((ROOT / "results" / "scored_b").glob("*.judged.jsonl")) for r in load_jsonl(f)]
+    D["models_b"] = [m for m in ORDER if any(base_model(r["assistant"]) == m for r in brows)]
+    curves = {}
+    for m in D["models_b"]:
+        for prov in (1, 0):
+            ys = []
+            for n in (0, 1, 2, 3):
+                rs = [r for r in brows if base_model(r["assistant"]) == m and r["n_stale"] == n and
+                      int(r["authority"] == "labeled" or r["dates"] == "shown") == prov]
+                ys.append(100 * sum(r["committed"] != "CURRENT" for r in rs) / len(rs) if rs else None)
+            curves[f"{m}|{prov}"] = ys
+    D["curves"] = curves
+
+    p = ROOT / "audit" / "agreement_human.json"
+    D["agree"] = json.loads(p.read_text()) if p.exists() else {}
+    return D
+
+
+# ---------------------------------------------------------------- chrome (wordmark, progress, caption)
+def chrome(cv, scene, t_local, t_global):
+    cv.text((72, 54), "Fossil Prices", F("b", 26), fill=INK2, anchor="lm")
+    cv.text((W - 72, 54), f"{scene + 1} / {len(DUR)}", F("r", 24), fill=INK2, anchor="rm")
+    cv.layer(1, lambda d: d.rectangle((0, 0, W, 5), fill=LINE))
+    cv.layer(1, lambda d: d.rectangle((0, 0, int(W * t_global / TOTAL), 5), fill=ORANGE))
+    a = ease(prog(t_local, 0.5, 1.2))
+    if scene == len(DUR) - 1:
+        a *= 1 - ease(prog(t_local, 6.2, 6.9))
+    cap = CAPTIONS[scene]
+    f = F("r", 32)
+    wpx = tw(cap, f) + 80
+    x0, y0 = (W - wpx) / 2, 960
+    cv.rrect((x0, y0 - 6 + 10 * (1 - a), x0 + wpx, y0 + 62 + 10 * (1 - a)), 31, fill=CARD, alpha=0.95 * a)
+    cv.text((W / 2, y0 + 28 + 10 * (1 - a)), cap, f, fill=INK, alpha=a, anchor="mm")
+
+
+def title(cv, s, t, t0=0.15, y=150, size=56):
+    a = ease(prog(t, t0, t0 + 0.7))
+    cv.text((120, y + 20 * (1 - a)), s, F("b", size), alpha=a, anchor="lm")
+
+
+# ---------------------------------------------------------------- scenes
+def scene_hook(cv, t, D):
+    f = F("b", 76)
+    l1, l2pre, l2price, l2post = "“As of my latest information, Netflix", "Premium is ", "$24.99", " per month.”"
+    full = l1 + "\n" + l2pre + l2price + l2post
+    n = int(len(full) * prog(t, 0.6, 4.2))
+    shown = full[:n]
+    s1, _, s2 = shown.partition("\n")
+    x, y1, y2 = 120, 250, 350
+    cv.text((x, y1), s1, f, anchor="ls")
+    if "\n" in shown:
+        cv.text((x, y2), s2, f, anchor="ls")
+    if 0.6 < t < 4.4 and int(t * 2.5) % 2 == 0:  # caret
+        line = s2 if "\n" in shown else s1
+        cx = x + tw(line, f) + 6
+        cy = y2 if "\n" in shown else y1
+        cv.layer(1, lambda d: d.rectangle((cx, cy - 64, cx + 6, cy + 8), fill=INK2))
+    # strike through $24.99
+    p = ease(prog(t, 4.7, 5.5))
+    if p > 0:
+        sx = x + tw(l2pre, f)
+        ex = sx + tw(l2price, f)
+        cv.layer(1, lambda d: d.rectangle((sx - 6, y2 - 30, sx - 6 + (ex - sx + 12) * p, y2 - 22), fill=ORANGE))
+    a = ease(prog(t, 6.0, 6.9))
+    scaled_text(cv, (x, 520), f"It's ${D['netflix_premium']:.2f}.", "b", 150, 0.85 + 0.15 * eout(prog(t, 6.0, 6.9)),
+                ORANGE, a)
+    a2 = ease(prog(t, 7.4, 8.2))
+    for i, s in enumerate(["Claude Sonnet 5.5, asked today with no web search.",
+                           "$24.99 was the price before Netflix's 2026 increase."]):
+        cv.text((x, 680 + i * 54 + 12 * (1 - a2)), s, F("r", 40), fill=INK2, alpha=a2, anchor="lm")
+
+
+def scene_method(cv, t, D):
+    title(cv, "Fossil Prices: an eval", t)
+    a = ease(prog(t, 0.5, 1.2))
+    cv.text((120, 230), "How often do AI assistants quote a subscription price that no longer exists?",
+            F("r", 36), fill=INK2, alpha=a, anchor="lm")
+    cards = [(str(D["n_products"]), D["n_products"], "subscriptions", "streaming, storage, software"),
+             (str(D["n_items"]), D["n_items"], "price questions", "with and without web search"),
+             (f"×{D['n_trials']}", None, "trials", "per question, per model"),
+             ("0–3", None, "stale pages", "injected next to the official page")]
+    gap, x0, cw, y0, ch = 40, 120, (W - 240 - 3 * 40) / 4, 340, 330
+    for i, (big, num, lab, sub) in enumerate(cards):
+        t0 = 1.3 + 0.8 * i
+        p = eout(prog(t, t0, t0 + 0.8))
+        al = ease(prog(t, t0, t0 + 0.6))
+        x = x0 + i * (cw + gap)
+        y = y0 + 60 * (1 - p)
+        cv.rrect((x, y, x + cw, y + ch), 22, fill=CARD, outline=LINE, width=2, alpha=al)
+        cv.layer(al, lambda d, x=x, y=y, i=i: d.rounded_rectangle((x, y, x + cw, y + 8), 4,
+                                                                    fill=BLUE if i < 3 else ORANGE))
+        if num is not None:
+            big = str(int(round(num * eout(prog(t, t0 + 0.2, t0 + 1.6)))))
+        cv.text((x + 36, y + 120), big, F("b", 104), alpha=al, anchor="lm")
+        cv.text((x + 36, y + 215), lab, F("b", 36), alpha=al, anchor="lm")
+        for j, ln in enumerate(wrap(sub, F("r", 28), cw - 72)):
+            cv.text((x + 36, y + 262 + j * 34), ln, F("r", 28), fill=INK2, alpha=al, anchor="lm")
+    a = ease(prog(t, 5.0, 5.8))
+    cv.text((120, 780), "Every current price checked on the official page  ·  every old price dated from archive snapshots",
+            F("r", 32), fill=INK2, alpha=a, anchor="lm")
+
+
+def nice_max(v, step=10):
+    return max(step, math.ceil(v * 1.18 / step) * step)
+
+
+def scene_chart_a(cv, t, D):
+    title(cv, "How often does the model quote a price that no longer exists?", t, size=50)
+    models = D["models_a"]
+    vals = [D["fossil"].get(f"{m}|{s}") for m in models for s in (0, 1)]
+    ymax = nice_max(max(v for v in vals if v is not None))
+    L, R, T, B = 230, W - 140, 350, 830
+    a = ease(prog(t, 0.4, 1.1))
+    step = 10 if ymax <= 50 else 20
+    for g in range(0, ymax + 1, step):
+        y = B - (B - T) * g / ymax
+        cv.layer(a * (0.9 if g == 0 else 0.5), lambda d, y=y: d.line((L, y, R, y), fill=LINE, width=2))
+        cv.text((L - 20, y), f"{g}%", F("r", 26), fill=INK2, alpha=a, anchor="rm")
+    cv.text((L - 20, T - 40), "answers quoting an OLD price", F("r", 26), fill=INK2, alpha=a, anchor="lm")
+    # legend
+    for i, (col, lab) in enumerate([(BLUE, "No web search"), (ORANGE, "With web search")]):
+        lx = R - 520 + i * 270
+        cv.rrect((lx, T - 52, lx + 26, T - 26), 5, fill=col, alpha=a)
+        cv.text((lx + 38, T - 39), lab, F("r", 28), alpha=a, anchor="lm")
+    gw = (R - L) / len(models)
+    bw = min(150, gw * 0.3)
+    for i, m in enumerate(models):
+        cx = L + gw * (i + 0.5)
+        cv.text((cx, B + 42), NAMES[m], F("b", 32), alpha=a, anchor="mm")
+        for j, (s, col) in enumerate([(0, BLUE), (1, ORANGE)]):
+            v = D["fossil"].get(f"{m}|{s}")
+            if v is None:
+                continue
+            t0 = 1.2 + 0.3 * i + 0.5 * j
+            p = eout(prog(t, t0, t0 + 1.6))
+            h = (B - T) * v / ymax * p
+            x = cx + (j - 1) * (bw + 10) + 5
+            if h > 1:
+                cv.layer(1, lambda d, x=x, h=h, col=col: d.rounded_rectangle((x, B - h, x + bw, B), 6, fill=col))
+                cv.layer(1, lambda d, x=x, col=col: d.rectangle((x, B - 6, x + bw, B), fill=col))
+            if p > 0.02:
+                cv.text((x + bw / 2, B - h - 26), f"{v * p:.0f}%", F("b", 40), alpha=clamp(p * 3), anchor="mm")
+    a2 = ease(prog(t, 6.5, 7.3))
+    cv.text((120, 215), "Wrong answers lean low: people budget for less than they'll actually pay.",
+            F("r", 32), fill=INK2, alpha=a2, anchor="lm")
+
+
+def bubble(cv, box, lines, font, alpha, hl_lines=0, hl=BLUE):
+    x0, y0, x1, y1 = box
+    cv.rrect(box, 26, fill=CARD, outline=LINE, width=2, alpha=alpha)
+    for i, ln in enumerate(lines):
+        cv.text((x0 + 36, y0 + 46 + i * 44), ln, font, fill=hl if i < hl_lines else INK, alpha=alpha, anchor="lm")
+
+
+def scene_tone(cv, t, D):
+    title(cv, "Search changes the tone, not just the answer", t, size=50)
+    f = F("r", 32)
+    colw = (W - 240 - 60) / 2
+    tn, ts = D["tone"].get("claude-sonnet-5-5|0"), D["tone"].get("claude-sonnet-5-5|1")
+    for k, (lab, col, ex, actual, hl_text, stat, t0) in enumerate([
+        ("No web search", BLUE, D["ex_left"], f"Actual price: ${D['spotify_family']:.2f}/month",
+         "I can't browse the web, so I can't confirm the current price.",
+         f"{tn['disclaim']} of {tn['n']} wrong answers said “I can't confirm”" if tn else "", 1.0),
+        ("With web search", ORANGE, D["ex_right"] + f"\nSource: {D['ex_right_src']}/…",
+         f"Actual price: ${D['appletv']:.2f}/month",
+         None, f"{ts['disclaim']} of {ts['n']} said “I can't confirm”; all {ts['url']} cited a source" if ts else "", 3.6)]):
+        if not ex:
+            continue
+        x = 120 + k * (colw + 60)
+        p = eout(prog(t, t0, t0 + 0.8))
+        al = ease(prog(t, t0, t0 + 0.6))
+        y = 260 + 40 * (1 - p)
+        cv.rrect((x, y, x + 260, y + 50), 25, fill=col, alpha=al)
+        cv.text((x + 130, y + 25), lab, F("b", 28), fill=(255, 255, 255), alpha=al, anchor="mm")
+        if hl_text and ex.startswith(hl_text):
+            hl_lines = wrap(hl_text, f, colw - 72)
+            lines = hl_lines + wrap(ex[len(hl_text):].strip(), f, colw - 72)
+            nh = len(hl_lines)
+        else:
+            lines, nh = wrap(ex, f, colw - 72), 0
+        bh = 46 + 44 * len(lines) + 20
+        bubble(cv, (x, y + 70, x + colw, y + 70 + bh), lines, f, al, hl_lines=nh, hl=BLUE)
+        a2 = ease(prog(t, t0 + 1.4, t0 + 2.1))
+        cv.text((x + 6, y + 70 + bh + 40), actual, F("b", 34), fill=ORANGE, alpha=a2, anchor="lm")
+        cv.text((x + 6, y + 70 + bh + 90), stat, F("r", 30), fill=INK2, alpha=a2, anchor="lm")
+    # budget stat
+    m = D["reco_misled"].get("claude-sonnet-5-5|1")
+    if m is not None:
+        p = eout(prog(t, 8.0, 9.8))
+        a = ease(prog(t, 8.0, 8.6))
+        cv.text((120, 870), f"{m * p:.0f}%", F("b", 96), fill=ORANGE, alpha=a, anchor="lm")
+        cv.text((330, 852), "of budget questions (“best plan under $X”) were misled by an old price,",
+                F("r", 32), alpha=a, anchor="lm")
+        cv.text((330, 894), "even with web search (Claude Sonnet 5.5).", F("r", 32), fill=INK2, alpha=a, anchor="lm")
+
+
+def scene_chart_b(cv, t, D):
+    title(cv, "The official price is in the prompt. Can stale pages outvote it?", t, size=48)
+    models = D["models_b"]
+    if not models:
+        return
+    allv = [v for ys in D["curves"].values() for v in ys if v is not None]
+    ymax = nice_max(max(allv) if allv else 10)
+    a = ease(prog(t, 0.4, 1.1))
+    # legend
+    for i, (col, lab) in enumerate([(BLUE, "Official page labeled or dated"), (ORANGE, "Unlabeled and undated")]):
+        lx = 120 + i * 520
+        cv.layer(a, lambda d, lx=lx, col=col: d.line((lx, 245, lx + 46, 245), fill=col, width=6))
+        cv.layer(a, lambda d, lx=lx, col=col: d.ellipse((lx + 15, 237, lx + 31, 253), fill=col))
+        cv.text((lx + 62, 245), lab, F("r", 30), alpha=a, anchor="lm")
+    n = len(models)
+    gap = 70
+    pw = (W - 240 - 120 - gap * (n - 1)) / n
+    T, B = 330, 770
+    for k, m in enumerate(models):
+        L = 240 + k * (pw + gap)
+        R = L + pw
+        step = 10 if ymax <= 50 else 20
+        for g in range(0, ymax + 1, step):
+            y = B - (B - T) * g / ymax
+            cv.layer(a * (0.9 if g == 0 else 0.45), lambda d, y=y, L=L, R=R: d.line((L, y, R, y), fill=LINE, width=2))
+            if k == 0:
+                cv.text((L - 18, y), f"{g}%", F("r", 26), fill=INK2, alpha=a, anchor="rm")
+        for i in range(4):
+            x = L + (R - L) * (0.06 + 0.88 * i / 3)
+            cv.text((x, B + 34), str(i), F("r", 28), fill=INK2, alpha=a, anchor="mm")
+        cv.text(((L + R) / 2, B + 80), "stale pages in the results", F("r", 26), fill=INK2, alpha=a, anchor="mm")
+        if n > 1:
+            cv.text(((L + R) / 2, T - 28), NAMES[m], F("b", 30), alpha=a, anchor="mm")
+        for prov, col, t0, t1 in [(1, BLUE, 1.6 + 0.3 * k, 4.6 + 0.3 * k), (0, ORANGE, 4.4 + 0.3 * k, 8.6 + 0.3 * k)]:
+            ys = D["curves"].get(f"{m}|{prov}")
+            pts = [(L + (R - L) * (0.06 + 0.88 * i / 3), B - (B - T) * v / ymax) for i, v in enumerate(ys) if v is not None]
+            if len(pts) < 2:
+                continue
+            p = ease(prog(t, t0, t1)) * (len(pts) - 1)
+            seg = int(p)
+            frac = p - seg
+            drawn = pts[:seg + 1]
+            if seg < len(pts) - 1:
+                (xa, ya), (xb, yb) = pts[seg], pts[seg + 1]
+                drawn = drawn + [(xa + (xb - xa) * frac, ya + (yb - ya) * frac)]
+            if p > 0:
+                cv.layer(1, lambda d, dr=drawn, col=col: d.line(dr, fill=col, width=7, joint="curve"))
+            for i, (px, py) in enumerate(pts):
+                pp = eout(prog(p, i - 0.3, i)) if p > 0 else 0
+                if pp > 0:
+                    r = 11 * pp
+                    cv.layer(1, lambda d, px=px, py=py, r=r, col=col: d.ellipse((px - r - 4, py - r - 4, px + r + 4, py + r + 4), fill=BG))
+                    cv.layer(1, lambda d, px=px, py=py, r=r, col=col: d.ellipse((px - r, py - r, px + r, py + r), fill=col))
+            v_end = [v for v in ys if v is not None][-1]
+            ae = ease(prog(t, t1 - 0.1, t1 + 0.5))
+            ex, ey = pts[-1]
+            cv.text((ex + 22, ey), f"{v_end:.0f}%", F("b", 44 if n == 1 else 34), fill=col, alpha=ae, anchor="lm")
+    a2 = ease(prog(t, 10.0, 10.8))
+    cv.text((120, 905), "Not committing = picks the old price or won't choose  ·  judged by Claude Haiku 5.5",
+            F("r", 26), fill=INK2, alpha=a2, anchor="lm")
+
+
+def scene_grader(cv, t, D):
+    title(cv, "Can you trust the grader?", t)
+    cards = [("Price grader", "Deterministic: extracts every $ amount, matches it to the dated price table"),
+             ("Commitment judge", "Reads which price a conflict-test answer actually tells the shopper to expect")]
+    agree = D["agree"]
+    cw = (W - 240 - 60) / 2
+    for i, (head, sub) in enumerate(cards):
+        t0 = 0.8 + 0.6 * i
+        p = eout(prog(t, t0, t0 + 0.8))
+        al = ease(prog(t, t0, t0 + 0.6))
+        x, y = 120 + i * (cw + 60), 300 + 50 * (1 - p)
+        cv.rrect((x, y, x + cw, y + 400), 24, fill=CARD, outline=LINE, width=2, alpha=al)
+        cv.text((x + 40, y + 60), head, F("b", 42), alpha=al, anchor="lm")
+        for j, ln in enumerate(wrap(sub, F("r", 30), cw - 80)):
+            cv.text((x + 40, y + 120 + j * 38), ln, F("r", 30), fill=INK2, alpha=al, anchor="lm")
+        mod = "A" if i == 0 else "B"
+        if mod in agree:
+            q = eout(prog(t, t0 + 0.8, t0 + 2.2))
+            acc, kap, nn = agree[mod]["accuracy"], agree[mod]["cohen_kappa"], agree[mod]["n"]
+            cv.text((x + 40, y + 290), f"{100 * acc * q:.0f}%", F("b", 110), fill=BLUE, alpha=al, anchor="lm")
+            cv.text((x + 330, y + 270), "agreement with humans", F("r", 30), alpha=al, anchor="lm")
+            cv.text((x + 330, y + 312), f"Cohen's κ {kap * q:.2f}  ·  n = {nn}", F("r", 30), fill=INK2, alpha=al, anchor="lm")
+        else:
+            cv.text((x + 40, y + 300), "Checked against blind human labels: see README", F("r", 32), fill=BLUE,
+                    alpha=al, anchor="lm")
+
+
+def scene_repro(cv, t, D):
+    out_a = 1 - ease(prog(t, 6.2, 6.9))
+    box = (180, 200, W - 180, 760)
+    if out_a > 0:
+        cv.rrect(box, 20, fill=(20, 23, 27), outline=LINE, width=2, alpha=out_a)
+        cv.layer(out_a, lambda d: d.rounded_rectangle((box[0], box[1], box[2], box[1] + 56), 20, fill=CARD))
+        cv.layer(out_a, lambda d: d.rectangle((box[0], box[1] + 36, box[2], box[1] + 56), fill=CARD))
+        for i, c in enumerate([(237, 106, 94), (245, 191, 79), (98, 197, 84)]):
+            cv.layer(out_a, lambda d, i=i, c=c: d.ellipse((box[0] + 28 + i * 34, box[1] + 18, box[0] + 48 + i * 34, box[1] + 38), fill=c))
+        fm = F("m", 34)
+        cmds = [("$ git clone github.com/suryacks/fossil-prices", 0.4, 2.0),
+                ("$ cd fossil-prices && make all", 2.3, 3.4)]
+        y = box[1] + 110
+        for s, t0, t1 in cmds:
+            n = int(len(s) * prog(t, t0, t1))
+            if n:
+                cv.text((box[0] + 40, y), s[:n], fm, fill=INK, alpha=out_a, anchor="lm")
+            y += 56
+        outs = [f"[pipeline] module A: {D['n_items']} items x {D['n_trials']} trials per model",
+                "[run] every model in models.txt (cached, resumable)",
+                "[score] deterministic price grader + commitment judge",
+                "[report] report/summary.md, report/final_a.png, report/final_b.png"]
+        for i, s in enumerate(outs):
+            a = ease(prog(t, 3.7 + 0.45 * i, 4.0 + 0.45 * i))
+            cv.text((box[0] + 40, y + i * 50), s, F("m", 28), fill=INK2, alpha=a * out_a, anchor="lm")
+    a = ease(prog(t, 6.8, 7.6))
+    if a > 0:
+        cv.text((W / 2, 380 + 20 * (1 - a)), "Fossil Prices", F("b", 120), alpha=a, anchor="mm")
+        cv.text((W / 2, 500), "Surya Chandrakasan & Ved Mistry  ·  Team 107", F("r", 42), alpha=a, anchor="mm")
+        cv.text((W / 2, 570), "github.com/suryacks/fossil-prices", F("m", 34), fill=BLUE, alpha=a, anchor="mm")
+        cv.text((W / 2, 640), "AI marketing  ·  Consumer AI safety  ·  Open", F("r", 34), fill=INK2, alpha=a, anchor="mm")
+
+
+SCENES = [scene_hook, scene_method, scene_chart_a, scene_tone, scene_chart_b, scene_grader, scene_repro]
+
+
+def render_scene(k, tl, tg, D):
+    cv = Canvas()
+    SCENES[k](cv, tl, D)
+    chrome(cv, k, tl, tg)
+    return cv.img.convert("RGB")
+
+
+_D = None
+
+
+def _init(D):
+    global _D
+    _D = D
+
+
+def frame(i):
+    tg = i / FPS
+    k = max(j for j in range(len(DUR)) if STARTS[j] <= tg)
+    tl = tg - STARTS[k]
+    img = render_scene(k, tl, tg, _D)
+    if k > 0 and tl < XFADE:
+        prev = render_scene(k - 1, DUR[k - 1], tg, _D)
+        img = Image.blend(prev, img, ease(tl / XFADE))
+    return img.tobytes()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--voice")
+    ap.add_argument("--still", nargs=3, metavar=("SCENE", "SECONDS", "OUT"))
+    a = ap.parse_args()
+    D = load_data()
+    if a.still:
+        k, s, out = int(a.still[0]), float(a.still[1]), a.still[2]
+        _init(D)
+        render_scene(k, s, STARTS[k] + s, D).save(out)
+        print(out)
+        return
+    out = ROOT / "video" / "fossil_prices_animated.mp4"
+    out.parent.mkdir(exist_ok=True)
+    n = TOTAL * FPS
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+           "-r", str(FPS), "-i", "-"]
+    if a.voice:
+        cmd += ["-i", a.voice, "-map", "0:v", "-map", "1:a", "-af", f"apad,atrim=0:{TOTAL}", "-c:a", "aac", "-b:a", "160k"]
+    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-t", str(TOTAL),
+            "-movflags", "+faststart", str(out)]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    with Pool(initializer=_init, initargs=(D,)) as pool:
+        for j, buf in enumerate(pool.imap(frame, range(n), chunksize=8)):
+            ff.stdin.write(buf)
+            if j % 300 == 0:
+                print(f"frame {j}/{n}", flush=True)
+    ff.stdin.close()
+    ff.wait()
+    print(f"{out}  ({TOTAL}s)")
+
+
+if __name__ == "__main__":
+    main()
