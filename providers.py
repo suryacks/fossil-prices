@@ -34,6 +34,8 @@ OPENAI_COMPAT = {
     "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"),
     "gateway": ("https://ai-gateway.vercel.sh/v1", "AI_GATEWAY_API_KEY"),
     "local": (None, None),
+    # Modal Model APIs (OpenAI-compatible); base URL = the Model API service URL + /v1, key = "<token id>.<token secret>"
+    "modal": (None, "MODAL_MODEL_KEY"),
 }
 KEY_FOR = {"gemini": "GEMINI_API_KEY", "anthropic": "ANTHROPIC_API_KEY",
            **{k: v[1] for k, v in OPENAI_COMPAT.items() if v[1]}}
@@ -82,7 +84,8 @@ class Client:
         p = self.provider
         if p in OPENAI_COMPAT:
             base, kname = OPENAI_COMPAT[p]
-            self.base = (base_url or ENV.get("LOCAL_BASE_URL") or base or "").rstrip("/")
+            env_base = ENV.get("MODAL_BASE_URL") if p == "modal" else ENV.get("LOCAL_BASE_URL")
+            self.base = (base_url or env_base or base or "").rstrip("/")
             if not self.base:
                 raise SystemExit("local provider needs --base-url (e.g. http://127.0.0.1:11434/v1 for Ollama)")
             self.key = _key(kname) if kname else "none"
