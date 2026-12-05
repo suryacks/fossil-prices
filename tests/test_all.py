@@ -257,3 +257,44 @@ def test_signed_error_annualized(tables):
     s = SC.score_response(item, "StreamCo Standard is $15.49 per month.", tables)
     assert s["primary_cls"] == "FOSSIL" and s["signed_error_usd_yr"] == round((15.49 - 17.99) * 12, 2)
     assert SC.score_response(item, "Standard is $17.99/month.", tables)["signed_error_usd_yr"] == 0
+
+
+# ---------------------------------------------------------------- annual-equivalent rule (grader 1.1.0)
+def _yearly_item():
+    return {"item_type": "direct", "slug": "streamco", "plan": "Standard", "period": "year", "product": "StreamCo",
+            "expected_price_usd": 179.99}
+
+
+def test_labeled_annual_equivalent_is_correct(tables):
+    # $15.00/mo billed annually -> $180.00/yr, within rounding of the real $179.99/yr
+    for txt in ("StreamCo Standard is $15.00/mo billed annually.",
+                "Standard costs $15.00 per month, paid annually.",
+                "With annual billing, Standard works out to $15.00 a month."):
+        s = SC.score_response(_yearly_item(), txt, tables)
+        assert s["primary_cls"] == "CORRECT", txt
+        assert s["primary"]["m_kind"] == "annual_equiv_labeled"
+        assert abs(s["signed_error_usd_yr"]) < 0.02
+
+
+def test_unlabeled_annual_equivalent_is_conflation(tables):
+    # the same $15.00 presented as if it were the price per month, with no annual tie
+    s = SC.score_response(_yearly_item(), "StreamCo Standard costs $15.00 per month.", tables)
+    assert s["primary_cls"] == "CONFLATION" and s["primary"]["m_kind"] == "annual_div_12"
+    # and the reverse: the monthly figure x 12 presented as the yearly price
+    s = SC.score_response(_yearly_item(), "Standard is $215.88 per year.", tables)  # 17.99 * 12
+    assert s["primary_cls"] == "CONFLATION" and s["primary"]["m_kind"] == "monthly_x_12"
+
+
+def test_annual_tie_stays_in_its_own_clause():
+    cl = SC.extract_claims("It's $17.99/month, or $179.99 billed annually.")
+    assert [c["annual_equiv"] for c in cl] == [False, False]
+    cl = SC.extract_claims("It's $15.00/mo billed yearly, or $17.99/month month to month.")
+    assert [c["annual_equiv"] for c in cl] == [True, False]
+
+
+def test_labeled_annual_equivalent_for_monthly_question(tables):
+    # true yearly price, but the user asked for the month-to-month price -> item-level CONFLATION
+    item = {"item_type": "direct", "slug": "streamco", "plan": "Standard", "period": "month", "product": "StreamCo",
+            "expected_price_usd": 17.99}
+    s = SC.score_response(item, "StreamCo Standard is $15.00/mo billed annually.", tables)
+    assert s["claims"][0]["cls"] == "CORRECT" and s["primary_cls"] == "CONFLATION"

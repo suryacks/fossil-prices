@@ -1,0 +1,191 @@
+{
+  "product": "Adobe Creative Cloud",
+  "slug": "adobe-creative-cloud",
+  "category": "software_tools",
+  "aliases": [
+    "Adobe Creative Cloud",
+    "Creative Cloud",
+    "Creative Cloud Pro",
+    "Creative Cloud All Apps",
+    "Photoshop",
+    "Photography plan",
+    "Lightroom"
+  ],
+  "domains": [
+    "adobe.com"
+  ],
+  "pricing_url": "https://www.adobe.com/creativecloud/plans.html",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/adobe-creative-cloud/current.html",
+    "snapshot_txt": "catalog/snapshots/adobe-creative-cloud/current.txt",
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://www.adobe.com/creativecloud/plans.html (curl got 403, so r.jina.ai was used); also https://www.adobe.com/products/photoshop/plans.html (photoshop_plans.txt) and https://www.adobe.com/creativecloud/photography/compare-plans.html (photography_plans.txt)",
+    "plans": [
+      {
+        "plan": "Creative Cloud Pro",
+        "plan_aliases": [
+          "All Apps",
+          "Creative Cloud All Apps",
+          "CC Pro"
+        ],
+        "period": "month",
+        "commitment": "annual, billed monthly",
+        "price_usd": 69.99,
+        "seats": 1,
+        "with_ads": false,
+        "intro_price_usd": 29.99,
+        "intro_note": "Save 57% for the first year (holiday offer, ends Dec 6)",
+        "evidence": "Regularly at US$69.99/mo Alternatively at US$29.99/mo Annual, billed monthly",
+        "verified": true
+      },
+      {
+        "plan": "Creative Cloud Pro",
+        "plan_aliases": [
+          "All Apps"
+        ],
+        "period": "year",
+        "commitment": "annual, prepaid",
+        "price_usd": 779.88,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "(US$779.88/yr prepaid)",
+        "evidence_txt": "catalog/snapshots/adobe-creative-cloud/photoshop_plans.txt",
+        "note": "The string appears in the Photoshop plans FAQ next to a discounted 'US$34.99/mo', so it is unclear whether $779.88/yr is the regular prepaid price. Left unverified.",
+        "verified": false
+      },
+      {
+        "plan": "Photoshop",
+        "plan_aliases": [
+          "Photoshop single app"
+        ],
+        "period": "month",
+        "commitment": "annual, billed monthly",
+        "price_usd": 22.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "purchase it as a standalone app for US$22.99/mo. for the annual billed monthly plan",
+        "evidence_txt": "catalog/snapshots/adobe-creative-cloud/photoshop_plans.txt",
+        "verified": true
+      },
+      {
+        "plan": "Photoshop",
+        "plan_aliases": [
+          "Photoshop single app"
+        ],
+        "period": "year",
+        "commitment": "annual, prepaid",
+        "price_usd": 263.88,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "opt for annual billing at US$263.88/yr",
+        "evidence_txt": "catalog/snapshots/adobe-creative-cloud/photoshop_plans.txt",
+        "verified": true
+      },
+      {
+        "plan": "Photography (1TB)",
+        "plan_aliases": [
+          "Photography plan",
+          "Creative Cloud Photography"
+        ],
+        "period": "month",
+        "commitment": "annual, billed monthly",
+        "price_usd": 19.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "**Photography (1TB)**\n\nGet both Lightroom and Photoshop plus 1TB of cloud storage\n\nUS$19.99/mo",
+        "evidence_txt": "catalog/snapshots/adobe-creative-cloud/photography_plans.txt",
+        "verified": true
+      },
+      {
+        "plan": "Lightroom (1TB)",
+        "plan_aliases": [
+          "Lightroom"
+        ],
+        "period": "month",
+        "commitment": "annual, billed monthly",
+        "price_usd": 11.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "US$11.99/mo\n\n_Annual, billed monthly_",
+        "evidence_txt": "catalog/snapshots/adobe-creative-cloud/photography_plans.txt",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Creative Cloud All Apps",
+      "period": "month",
+      "commitment": "annual, billed monthly",
+      "price_usd": 52.99,
+      "retired": true,
+      "first_seen": "2022-01-02",
+      "last_seen": "2022-04-01",
+      "evidence": "Creative Cloud All Apps\nUS$52.99\n/mo.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220401032639/https://www.adobe.com/creativecloud/all-apps.html",
+        "https://web.archive.org/web/20220102011745/https://www.adobe.com/creativecloud/all-apps.html"
+      ],
+      "snapshot_txt": "catalog/snapshots/adobe-creative-cloud/wayback_20220401032639.txt",
+      "verified": true
+    },
+    {
+      "plan": "Creative Cloud All Apps",
+      "period": "month",
+      "commitment": "annual, billed monthly",
+      "price_usd": 54.99,
+      "retired": true,
+      "first_seen": "2022-05-06",
+      "last_seen": "2022-12-02",
+      "evidence": "Creative Cloud All Apps\nUS$54.99\n/mo.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220506060350/https://www.adobe.com/creativecloud/all-apps.html",
+        "https://web.archive.org/web/20220701073121/https://www.adobe.com/creativecloud/all-apps.html",
+        "https://web.archive.org/web/20221202192530/https://www.adobe.com/creativecloud/all-apps.html"
+      ],
+      "snapshot_txt": "catalog/snapshots/adobe-creative-cloud/wayback_20220506060350.txt",
+      "verified": true
+    },
+    {
+      "plan": "Photography (20GB)",
+      "period": "month",
+      "commitment": "annual, billed monthly",
+      "price_usd": 9.99,
+      "retired": true,
+      "first_seen": "2022-07-01",
+      "last_seen": "2025-01-04",
+      "evidence": "Get both plus 20GB of cloud storage.\nUS$9.99/mo",
+      "note": "The 20GB Photography plan is not listed on today's photography compare page.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250104093609/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20220701130157/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20230101004719/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20230714064010/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20240107211311/https://www.adobe.com/creativecloud/photography/compare-plans.html"
+      ],
+      "snapshot_txt": "catalog/snapshots/adobe-creative-cloud/wayback_20250104093609.txt",
+      "verified": true
+    },
+    {
+      "plan": "Lightroom (1TB)",
+      "period": "month",
+      "commitment": "annual, billed monthly",
+      "price_usd": 9.99,
+      "first_seen": "2022-07-01",
+      "last_seen": "2025-01-04",
+      "evidence": "Edit photos that look just the way you want, anywhere you are.\nUS$9.99/mo",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250104093609/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20220701130157/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20230101004719/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20230714064010/https://www.adobe.com/creativecloud/photography/compare-plans.html",
+        "https://web.archive.org/web/20240107211311/https://www.adobe.com/creativecloud/photography/compare-plans.html"
+      ],
+      "snapshot_txt": "catalog/snapshots/adobe-creative-cloud/wayback_20250104093609.txt",
+      "verified": true
+    }
+  ],
+  "notes": "Adobe sells three commitments per plan: annual billed monthly, annual prepaid, and month-to-month. The plans page mainly shows annual-billed-monthly prices, recorded as period=month with commitment='annual, billed monthly'. Month-to-month prices were not in any saved page, so they are omitted. Creative Cloud All Apps was renamed Creative Cloud Pro (all-apps.html now redirects to /creativecloud/pro.html). The current page shows a holiday promo (US$29.99/mo for the first year, ends Dec 6) and, for students and teachers, US$15.99/mo for the first year then US$39.99/mo. HISTORY gaps: from 2023 on, Adobe renders individual-plan prices client-side, so raw Wayback HTML of plans.html, all-apps.html and photoshop/plans.html has no prices. The All Apps steps after 2022 (to the Creative Cloud Pro price of $69.99) and any Photoshop single-app price history could not be verified from snapshots and are omitted. All Apps went from $52.99 to $54.99/mo between 2022-04-01 and 2022-05-06. Photography (1TB) was $19.99/mo in every sampled snapshot (2022-07 to 2025-01), the same as today, so there is no row. Photography (20GB) at $9.99/mo was listed through 2025-01-04 and is no longer on the compare page; the 2025-07 and 2026-02 snapshots of that page render no prices, so the end date is not bracketed. Lightroom (1TB) was $9.99/mo through 2025-01-04 and is $11.99/mo now."
+}

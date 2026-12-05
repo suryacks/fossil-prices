@@ -1,0 +1,423 @@
+Notion Pricing Plans
+Product
+Home
+Docs, projects, & wikis
+Template gallery
+Setups to get you started
+Customer stories
+See how teams use Notion
+Integrations
+Connect your tools to Notion
+Download Notion
+Mac, Windows, iOS, & Android
+Download
+iOS & Android
+Mac & Windows
+Web Clipper
+Solutions
+By team size
+Enterprise
+Advanced features for your org
+Small business
+Run your team on one tool
+Personal
+Free for individuals
+By team function
+Design
+Engineering
+Product
+Managers
+Notion for
+Startups
+Remote work
+Education
+Nonprofits
+Resources
+Blog
+Guides & tutorials
+Webinars
+Help center
+API docs
+Community
+Pricing
+Contact sales
+Log in
+Try Notion free
+Product
+Overview
+Template gallery
+Customer stories
+Integrations
+Download Notion
+Solutions
+Resources
+Download
+Pricing
+Contact sales
+Try Notion free
+Log in
+Pricing
+Pricing
+One tool for your whole company.
+Free for teams to try.
+Trusted by teams at
+Personal
+For organizing every corner of your life.
+Free
+for individuals
+Get started
+Blocks are pieces of content you add to a page, like a paragraph, a to-do item, an image, an embedded file, etc. Blocks are now unlimited for all plans. A 1,000 block limit applies for Team Plan trials.
+Unlimited pages & blocks
+Guests are individuals external to your workspace, such as friends, family, contractors or clients. Collaborate privately by inviting guests on individual pages.
+Share with 5 guests
+Notion runs in your web browser with no installation required. Or download our app for Mac, Windows, iOS, or Android.
+Sync across devices
+Access the Notion API to build custom integrations for your team.
+API
+Personal Pro
+For power users who want to do even more.
+$4
+per month
+billed annually
+$5
+billed monthly
+Try it free
+Everything in Personal, plus
+A per file size limit may apply to any file that you upload to a Notion page or database.
+Unlimited file uploads
+Guests are individuals external to your workspace, such as friends, family, contractors or clients. Collaborate privately by inviting guests on individual pages.
+Unlimited guests
+View and restore past versions of any Notion page from the past 30 days.
+30 day version history
+Invite your team for free
+Team
+Collaborate with your entire team in one place.
+$8
+per user / month
+billed annually
+$10
+billed monthly
+Try it free
+Everything in Pro, plus
+Members are teammates you invite to your workspace. They can access and add pages for all members to see, or be added to pages with permissions for private collaboration.
+Unlimited team members
+The collaborative workspace lets members easily share pages to the whole team in a shared hierarchy, with granular permissions.
+Collaborative workspace
+Set more granular permission to restrict invited people from sharing the page to others.
+Sharing permissions
+Create separate admin and member permissions for more control. Only admins can invite new members and change workspace settings.
+Admin tools
+Enterprise
+Controls & support to run your company.
+Contact sales
+Everything in Team, plus
+Manage employee access at scale with secure single sign-on.
+SAML SSO
+Access the Notion SCIM API to provision and manage users and groups.
+User provisioning (SCIM)
+Access a detailed log of security and safety-related activity for your workspace account to identify potential security issues, investigate suspicious behavior, or troubleshoot access.
+Audit log
+New
+Unlock extra permission controls to prevent certain people from sharing pages externally, disable guests, and set workspace-level rules.
+Advanced security & controls
+View and restore past versions of any Notion page.
+Unlimited version history
+Reserved for teams larger than 100 people paying annually.
+Dedicated success manager (100+ seats)
+We’ll work with you to create a custom contract and payment via PO/invoice. Reserved for enterprise accounts with over 100 users.
+Custom contract
+Trusted by teams at
+Compare plans & features
+Usage
+Personal
+Personal Pro
+Team
+Enterprise
+Blocks are pieces of content you add to a page, like a paragraph, a to-do item, an image, an embedded file, etc. Blocks are now unlimited for all plans. A 1,000 block limit applies for Team Plan trials.
+Pages & blocks
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Members are teammates you invite to your workspace. They can access and add pages for all members to see, or be added to pages with permissions for private collaboration.
+Members
+Just you
+Just you
+Unlimited
+Unlimited
+Guests are individuals external to your workspace, such as friends, family, contractors or clients. Collaborate privately by inviting guests on individual pages.
+Guests
+5
+Unlimited
+Unlimited
+Unlimited
+A per file size limit may apply to any file that you upload to a Notion page or database.
+File uploads
+5 MB
+Unlimited
+Unlimited
+Unlimited
+View and restore past versions of any Notion page.
+Version history
+30 days
+30 days
+Forever
+Collaboration
+Personal
+Personal Pro
+Team
+Enterprise
+Work with others in real time, with live presence and comments.
+Real-time collaboration
+Share a secret link with anyone, so they can view, comment, or edit your page at your discretion.
+Link sharing
+The collaborative workspace lets members easily share pages to the whole team in a shared hierarchy, with granular permissions.
+Collaborative workspace
+Features
+Personal
+Personal Pro
+Team
+Enterprise
+Notion runs in your web browser with no installation required. Or download our app for Mac, Windows, iOS, or Android.
+Web, desktop, & mobile apps
+Blocks are different types of content you can add to a page: a to-do item, an image, a code block, an uploaded file.
+Blocks also help you embed content from services like Google Drive, GitHub, Twitter, and Typeform.
+40+ block content types
+Start with a blank canvas or choose from our library of expertly designed templates.
+Some favorites include: notes, goals, company home, meeting notes, product roadmap, new hire onboarding, and engineering wiki.
+50+ starter templates
+Use Notion for shared wikis and docs, and as a powerful notetaking tool.
+Wikis, docs, & notes
+Build powerful databases with rich properties, such as checkboxes, dropdown selects, currencies, assignees, dates, files, and more.
+Databases with rich property types
+View databases in many ways, tailored to your own workflow. Use databases for project boards, event calendars, and more.
+Table, list, calendar, kanban board, gallery, & timeline views
+Access the Notion API to build custom integrations for your team.
+API
+Admin & security
+Personal
+Personal Pro
+Team
+Enterprise
+You own your data. Download all your pages as HTML, Markdown, or CSV (for databases), and any files/images you've uploaded, too.
+Bulk export
+Create separate admin and member permissions for more control. Only admins can invite new members and change workspace settings.
+Admin tools
+Set varying and granular permissions for different groups and team.
+Permission groups
+Set more granular permission to restrict invited people from sharing the page to others.
+Advanced permissions
+Unlock extra permission controls to prevent certain people from sharing pages externally, disable guests, and set workspace-level rules.
+Advanced security controls
+Manage employee access at scale with secure single sign-on.
+SAML + Single Sign-On (SSO)
+Access the Notion SCIM API to provision and manage users and groups.
+User provisioning (SCIM)
+Access a detailed log of security and safety-related activity for your workspace account to identify potential security issues, investigate suspicious behavior, or troubleshoot access.
+Audit log
+New
+Export all of your content at once as PDFs. Handy for legal or compliance backups.
+Bulk PDF export
+Support
+Personal
+Personal Pro
+Team
+Enterprise
+We're always around to help.
+Priority support
+Reserved for teams larger than 100 people paying annually.
+Dedicated success manager
+(100+ seats)
+We’ll work with you to create a custom contract and payment via PO/invoice. Reserved for enterprise accounts with over 100 users.
+Custom contract & invoicing
+Early access means you'll always have the most powerful version of Notion. You'll also influence our future product roadmap.
+Access new features early
+Personal
+Free
+for individuals
+Get started
+Personal Pro
+$4
+per month
+billed annually
+$5
+billed monthly
+Try it free
+Team
+$8
+per user / month
+billed annually
+$10
+billed monthly
+Try it free
+Enterprise
+Contact sales
+Used by the world’s most innovative teams
+Read all customer stories
+Notion is a workspace that adapts to your needs. It’s as minimal or as powerful as you need it to be.
+Rahim Makani
+Director of Product
+Notion continues to be the easiest way to get information centralized somewhere and shout it out to someone else. For us, that’s extremely important because half our team is remote.
+Vinay Hiremath
+Co-founder and Head of Engineering
+Notion’s ease of use is one of its hallmarks. It helps you visually navigate content and remember where something is.
+Marie Szuts
+Head of People Ops
+Questions & answers
+Can’t find the answer here?
+Contact support
+How is the free Personal Plan different from the Personal Pro and Team Plans?
+The biggest difference is how you can collaborate with others.
+The free Personal Plan is designed for individual use, but allows up to 5 unique guests. These are friends, family members, and others you can invite to collaborate with you privately on any page. You can also share a page publicly and turn on commenting or editing access. In the Share menu at the top right, turn on "Share to web" then "Allow editing." Any Notion user with the link will be able to edit your page.
+With the Personal Pro Plan, you can invite unlimited guests for private collaboration. For example, if you run your own business, you can invite all your clients to provide feedback on your work.
+With the Team Plan, you can add members to your workspace so you all share and work on the same content. It also comes with more permission and admin controls so you and your teammates can work together securely. See the plan comparison chart for more details.
+What happens when I go over the guest limit on my Personal Plan?
+Upgrade to the Personal Pro Plan for unlimited guests, or the Team Plan if you collaborate with the same group of people automatically. You can also review and remove inactive guests in Settings & Members.
+How can my team try out Notion for free?
+We want to make it easy for you to take Notion for a spin with multiple members before you start paying. Here’s how to do that:
+Create a new Notion workspace, and select Team as the type when asked.
+You’ll be enrolled in a Team Plan free trial that gives you access to Team Plan features with a 1,000-block content limit. When you hit that limit, you can upgrade.
+What happens when I go over the block storage limit on my Team trial?
+You can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks.
+However, you can delete existing content blocks to free up your storage.
+Can I use Notion for free?
+Absolutely! Notion is free to use indefinitely.
+The Personal Plan is completely free for individual use. The Team Plan has a free trial with a 1,000 block limit, more than enough to try out Notion with your team before upgrading.
+What is a block?
+A block is any single piece of content you add to your page, like a paragraph of text, a to-do item, an image, a code block, an embedded file, etc. Think of your page as being made up of these building blocks.
+Can I delete blocks to free up my storage?
+Of course! It works just like the storage limit on your phone or computer. If you delete something, you will free up space for more.
+Do you offer student discounts?
+The Personal Pro Plan is free for students and educators. This lets you collaborate with unlimited guests and gives you version history. Simply sign up with your school email address and you’ll immediately gain access to these features.
+If you’re already on a Personal Pro Plan, change the email associated with your account to your school email address to get it for free. If you're already on our free Education Plan, you've been automatically upgraded to the Personal Pro Plan.
+How do I earn credit?
+You can earn credit by using Notion across your devices and trying out new features. Go to the Earn Credit tab in Settings & Members to learn more.
+How do I apply credit to my workspace?
+To apply credit, you must first upgrade to a paid plan. As part of this process, you can choose to apply some or all of your account credit to the plan.
+Why do you need my billing information if I have enough credit to pay for Notion?
+We still require your billing information, even if you applied enough credit to make your first bill $0, because you may run out of credit in the future and we need to be able to charge your account.
+What happens if I run out of credit?
+If you run out of credit, your account will be charged via your selected payment method.
+Is there a maximum amount of credit I can earn?
+Yes, you can earn up to $200 in credit.
+What advanced permissions does the paid Team & Enterprise Plans offer?
+If you are on a free Team trial, you can set the access level on each page to "Full access," "Can view," or "Can comment." That dictates how other users can interact with that page. "Full access" means someone can edit, comment, and share the page with others.
+On paid Team and Enterprise Plans, you have the ability to grant "Can edit" access to other users. This gives someone the ability to edit and comment on that page, but not share it with others. This is especially useful if you do not want your content leaking outside your team.
+Contact sales
+to learn more
+What admin tools come with the Team Plan?
+On a free Team trial, every member in your workspace is an admin. This means all of you can adjust team settings and invite other people into the workspace.
+If you want only a few people to have admin abilities, we recommend upgrading to the full Team Plan. It comes with tools that allow you to make only select people admins while everyone else is a member. Members can't edit billing information or security options, and they can't add other members to the workspace.
+How is pricing calculated for the Personal Pro Plan?
+If you upgrade your workspace to Personal Pro, you will be charged a flat fee ($5 monthly or $48 yearly).
+Guests are free of charge, but they can only be added to one page at a time.
+How is pricing calculated for the Team Plan?
+If you upgrade your workspace to the Team Plan, you will be charged a fee per member ($10 monthly or $96 yearly). For example, if you pay per month and have 5 members, you will be charged $50 each month.
+Guests are free of charge – but they can only access individual pages they are invited to. In other words, guests won’t be able to see all the team pages under the "Workspace" section in the left sidebar.
+Do you have monthly and yearly billing options?
+Yes! We offer both monthly and yearly billing options. The yearly billing option is always cheaper (an estimated 20% discount). For example, the Team Plan is $10 per member per month when you choose the monthly option, but $8 per member per month if you choose to pay yearly.
+How does adding and removing members work?
+Whether you're on a monthly or yearly billing schedule, your account may be charged on a monthly basis if you make these types of changes. If you added members, your account will be charged a prorated amount based on the percentage of the billing cycle left at the time each member was added. If you removed members, your account will be credited in the same way.
+What happens when I change plans?
+Upgrading or downgrading your plan works similarly to adding and removing members. Your account will be charged or credited based on the percentage of the billing cycle left at the time the plan was changed.
+How do I cancel my paid plan?
+Your Notion subscription, annual or monthly, will automatically renew until you cancel it. You can cancel your subscription by going to "Settings & Members" in the left-hand sidebar on a desktop computer, then selecting "Plans," then "Downgrade." After you cancel, you’ll still have access to all the paid features until the end of your billing cycle.
+More on billing & payment here
+What happens if my payment fails? Like if my credit card expires?
+Your account email will be notified after each failed payment. Payments may be retried up to 4 times within the next month. After this, if the payment did not succeed, you will be downgraded to the free plan.
+Can I change my payment method?
+You can change your payment method at any time in your billing settings.
+How do refunds work?
+Our refund policy is simple. If you believe you've made a mistake signing up for a paid Notion subscription online or in-app, please contact us inside the app or email team@makenotion.com. We'll be happy to refund you the full amount (not pro-rated) if you downgrade your subscription within 72 hours of signing up for monthly billing, or within 30 days of signing up for annual billing.
+And if for any reason you're unhappy with Notion, please let us know at team@makenotion.com — we'd love to hear your feedback, and will be happy to work with you to create the best experience possible.
+What if I live in a region with a mandatory refund policy?
+If you live in the European Union, United Kingdom, or another region with a mandatory refund policy, you may be eligible for a monthly subscription refund past 72 hours. For example, customers in the European Union can receive a full refund for a monthly subscription within 14 days of purchase, rather than 72 hours.
+To request a refund, please contact us inside the app or email team@makenotion.com. If you live in a region with a mandatory refund policy, please let us know and we'll be happy to assist you.
+Do you have a Service-Level Agreement (SLA)?
+We do not offer a standard SLA. For teams with greater than 100 members, we can offer a custom SLA.
+Contact sales
+to learn more
+How does importing content from another app affect my block storage limit if I'm on the Team Plan trial?
+Content created via import doesn’t count toward your workspace’s storage limit. We want to make sure you get started with Notion as smoothly as possible.
+How is my payment being processed?
+We use Stripe to process your payment. It’s the same payment provider used by products such as Twitter, Pinterest, and Lyft. We do not handle your credit card information directly.
+Can I belong to multiple teams on Notion?
+Yes! You can use the same email address to create and join multiple teams. However, each one of these workspaces is on its own plan and needs to be upgraded individually.
+Still have more questions?
+Learn more in our
+help center
+.
+Try Notion today
+Get started for free.
+Add your whole team as your needs grow.
+Try Notion free
+On a big team?
+Contact sales
+Product
+Overview
+Pricing
+Customer stories
+Integrations
+Desktop apps
+Mobile apps
+Web Clipper
+Security
+Terms & privacy
+Notion for
+Enterprise
+Small business
+Personal use
+Remote work
+Startups
+Education
+Engineering
+Product
+Design
+Managers
+Resources
+Blog
+Guides & tutorials
+Help center
+Webinars
+Template gallery
+Community
+What’s new
+Find a consultant
+API docs
+Switch from Evernote
+Switch from Confluence
+Templates
+Company home
+Meeting notes
+To-dos
+Weekly agenda
+Docs
+Roadmap
+Design system
+New hire onboarding
+Product wiki
+Content calendar
+Company
+About us
+Careers
+Media kit
+Contact sales
+Contact support
+Email us
+English
+Cookie settings
+Status
+©
+2022
+Notion Labs, Inc.
+Terms & privacy
+Status
+Security
+Cookie settings
+English
+©
+2022
+Notion Labs, Inc.
+
+=== JSON BLOBS ===
+{"props":{"pageProps":{"faqGroup":{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4TRLd9z6WdcmXrHWyVwSNz","type":"Entry","createdAt":"2021-05-21T00:27:48.301Z","updatedAt":"2021-06-08T20:41:32.130Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faqGroup"}},"locale":"en-US"},"fields":{"name":"general","cta":"guides","faqs":[{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2maAF0o98gTc5j9zjNewyw","type":"Entry","createdAt":"2021-06-08T20:38:16.901Z","updatedAt":"2021-08-24T22:49:29.642Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How is the free Personal Plan different from the Personal Pro and Team Plans?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"The biggest difference is how you can collaborate with others.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"The free Personal Plan is designed for individual use, but allows up to 5 unique guests. These are friends, family members, and others you can invite to collaborate with you privately on any page. You can also share a page publicly and turn on commenting or editing access. In the Share menu at the top right, turn on \"Share to web\" then \"Allow editing.\" Any Notion user with the link will be able to edit your page.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"With the Personal Pro Plan, you can invite unlimited guests for private collaboration. For example, if you run your own business, you can invite all your clients to provide feedback on your work. ","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"With the Team Plan, you can add members to your workspace so you all share and work on the same content. It also comes with more permission and admin controls so you and your teammates can work together securely. See the plan comparison chart for more details.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4U17XRXF3apMlj7RaMJxuc","type":"Entry","createdAt":"2021-06-08T20:38:16.904Z","updatedAt":"2021-09-01T23:02:48.025Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens when I go over the guest limit on my Personal Plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Upgrade to the Personal Pro Plan for unlimited guests, or the Team Plan if you collaborate with the same group of people automatically. You can also review and remove inactive guests in Settings \u0026 Members.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"6z1W126utB0BfPezdsZXdu","type":"Entry","createdAt":"2021-06-08T20:37:03.609Z","updatedAt":"2021-07-19T21:40:09.962Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How can my team try out Notion for free?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We want to make it easy for you to take Notion for a spin with multiple members before you start paying. Here’s how to do that:","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Create a new Notion workspace, and select Team as the type when asked.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"list-item"},{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"You’ll be enrolled in a Team Plan free trial that gives you access to Team Plan features with a 1,000-block content limit. When you hit that limit, you can upgrade.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"list-item"}],"nodeType":"unordered-list"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"618A4SKOageKbSLr3VVXNr","type":"Entry","createdAt":"2021-06-08T20:38:16.844Z","updatedAt":"2021-08-25T15:14:06.288Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens when I go over the block storage limit on my Team trial?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"You can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"However, you can delete existing content blocks to free up your storage.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4TnZpuvL28vcRZkRVvokpB","type":"Entry","createdAt":"2021-06-08T20:37:44.468Z","updatedAt":"2022-05-04T13:04:41.565Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I use Notion for free?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Absolutely! Notion is free to use indefinitely.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"The Personal Plan is completely free for individual use. The Team Plan has a free trial with a 1,000 block limit, more than enough to try out Notion with your team before upgrading.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3H5UG7OqEFJ1aF5tHVUBXs","type":"Entry","createdAt":"2021-06-08T20:37:44.301Z","updatedAt":"2022-05-04T13:05:37.000Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What is a block?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"A block is any single piece of content you add to your page, like a paragraph of text, a to-do item, an image, a code block, an embedded file, etc. Think of your page as being made up of these building blocks.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"77tB5q97UrRRtgSnuNpuIo","type":"Entry","createdAt":"2021-06-08T20:37:44.276Z","updatedAt":"2021-08-25T15:14:24.032Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I delete blocks to free up my storage?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Of course! It works just like the storage limit on your phone or computer. If you delete something, you will free up space for more.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5cHk2HGnIyEl1JiVsjtMae","type":"Entry","createdAt":"2021-06-08T20:37:44.238Z","updatedAt":"2022-05-04T13:05:25.414Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":4,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Do you offer student discounts?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"The Personal Pro Plan is free for students and educators. This lets you collaborate with unlimited guests and gives you version history. Simply sign up with your school email address and you’ll immediately gain access to these features.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"If you’re already on a Personal Pro Plan, change the email associated with your account to your school email address to get it for free. If you're already on our free Education Plan, you've been automatically upgraded to the Personal Pro Plan.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"cdPkDeBKv6Ibi6ABgVocs","type":"Entry","createdAt":"2021-06-08T20:37:44.286Z","updatedAt":"2022-05-04T13:05:27.589Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do I earn credit?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"You can earn credit by using Notion across your devices and trying out new features. Go to the Earn Credit tab in Settings \u0026 Members to learn more.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5SU6ywGxSRATO3xxT3DbIF","type":"Entry","createdAt":"2021-06-08T20:37:44.262Z","updatedAt":"2022-05-04T13:05:28.601Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do I apply credit to my workspace?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"To apply credit, you must first upgrade to a paid plan. As part of this process, you can choose to apply some or all of your account credit to the plan.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4f2W32alM8LpEl1LM1BO3J","type":"Entry","createdAt":"2021-06-08T20:37:43.469Z","updatedAt":"2021-07-19T21:40:10.976Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Why do you need my billing information if I have enough credit to pay for Notion?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We still require your billing information, even if you applied enough credit to make your first bill $0, because you may run out of credit in the future and we need to be able to charge your account.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4lln6zSzQCZyIDJqVsYS7d","type":"Entry","createdAt":"2021-06-08T20:37:43.291Z","updatedAt":"2021-08-25T15:14:42.836Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens if I run out of credit?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you run out of credit, your account will be charged via your selected payment method.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3jgcf1P8Qgs3m7hC3bwr2Z","type":"Entry","createdAt":"2021-06-08T20:37:43.299Z","updatedAt":"2021-09-01T23:02:30.341Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Is there a maximum amount of credit I can earn?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Yes, you can earn up to $200 in credit.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5MchCMM7T6EZGFmKwznB5e","type":"Entry","createdAt":"2021-06-08T20:37:43.286Z","updatedAt":"2022-02-10T21:37:25.724Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":6,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What advanced permissions does the paid Team \u0026 Enterprise Plans offer?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you are on a free Team trial, you can set the access level on each page to \"Full access,\" \"Can view,\" or \"Can comment.\" That dictates how other users can interact with that page. \"Full access\" means someone can edit, comment, and share the page with others.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"On paid Team and Enterprise Plans, you have the ability to grant \"Can edit\" access to other users. This gives someone the ability to edit and comment on that page, but not share it with others. This is especially useful if you do not want your content leaking outside your team.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"},{"data":{"target":{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5tKVltc2glv5gfREJdWMcS","type":"Entry","createdAt":"2021-06-07T21:08:57.008Z","updatedAt":"2021-06-07T21:10:23.353Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"action"}},"locale":"en-US"},"fields":{"name":"enterpriseContactForm"}}},"content":[],"nodeType":"embedded-entry-inline"},{"data":{},"marks":[],"value":" to learn more","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5lUunzKoWnXgVRD5G2z8WA","type":"Entry","createdAt":"2021-06-08T20:37:43.282Z","updatedAt":"2021-08-25T15:13:38.635Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What admin tools come with the Team Plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"On a free Team trial, every member in your workspace is an admin. This means all of you can adjust team settings and invite other people into the workspace.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"If you want only a few people to have admin abilities, we recommend upgrading to the full Team Plan. It comes with tools that allow you to make only select people admins while everyone else is a member. Members can't edit billing information or security options, and they can't add other members to the workspace.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5J9NwL24JTj9ZIyeuvnY7l","type":"Entry","createdAt":"2021-06-08T20:37:43.244Z","updatedAt":"2022-05-04T13:05:21.550Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How is pricing calculated for the Personal Pro Plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you upgrade your workspace to Personal Pro, you will be charged a flat fee ($5 monthly or $48 yearly).","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"Guests are free of charge, but they can only be added to one page at a time.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5JCDJtVAMtZNbNw1nfT9eV","type":"Entry","createdAt":"2021-06-08T20:37:43.273Z","updatedAt":"2022-05-04T13:04:42.598Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How is pricing calculated for the Team Plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you upgrade your workspace to the Team Plan, you will be charged a fee per member ($10 monthly or $96 yearly). For example, if you pay per month and have 5 members, you will be charged $50 each month.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"Guests are free of charge – but they can only access individual pages they are invited to. In other words, guests won’t be able to see all the team pages under the \"Workspace\" section in the left sidebar.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"6bM0uJREshmCvusJEiAcix","type":"Entry","createdAt":"2021-06-08T20:37:42.315Z","updatedAt":"2022-05-04T13:04:51.687Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Do you have monthly and yearly billing options?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Yes! We offer both monthly and yearly billing options. The yearly billing option is always cheaper (an estimated 20% discount). For example, the Team Plan is $10 per member per month when you choose the monthly option, but $8 per member per month if you choose to pay yearly.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2yZaVAxFTGNmm8BvMbIgte","type":"Entry","createdAt":"2021-06-08T20:37:42.262Z","updatedAt":"2022-05-04T13:05:06.092Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How does adding and removing members work?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Whether you're on a monthly or yearly billing schedule, your account may be charged on a monthly basis if you make these types of changes. If you added members, your account will be charged a prorated amount based on the percentage of the billing cycle left at the time each member was added. If you removed members, your account will be credited in the same way.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3ghtrYWQEVogAZBfYpVtpW","type":"Entry","createdAt":"2021-06-08T20:37:42.467Z","updatedAt":"2022-05-04T13:05:37.990Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens when I change plans?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Upgrading or downgrading your plan works similarly to adding and removing members. Your account will be charged or credited based on the percentage of the billing cycle left at the time the plan was changed.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"1J8zZ0IXbNRUVq5JYVU6yC","type":"Entry","createdAt":"2021-06-08T20:37:42.285Z","updatedAt":"2022-05-04T13:05:29.664Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do I cancel my paid plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Your Notion subscription, annual or monthly, will automatically renew until you cancel it. You can cancel your subscription by going to \"Settings \u0026 Members\" in the left-hand sidebar on a desktop computer, then selecting \"Plans,\" then \"Downgrade.\" After you cancel, you’ll still have access to all the paid features until the end of your billing cycle.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"},{"data":{"uri":"https://www.notion.so/Billing-payment-a72397ef9c5c4c5dac992af37f0dc6dc"},"content":[{"data":{},"marks":[],"value":"More on billing \u0026 payment here","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":"","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5sJ6QUFKiZgXzj6t03uT6A","type":"Entry","createdAt":"2021-06-08T20:37:42.252Z","updatedAt":"2022-05-04T13:05:33.182Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens if my payment fails? Like if my credit card expires?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Your account email will be notified after each failed payment. Payments may be retried up to 4 times within the next month. After this, if the payment did not succeed, you will be downgraded to the free plan.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"6bEIku3iF2m7YNP37dmt6Y","type":"Entry","createdAt":"2021-06-08T20:37:42.246Z","updatedAt":"2022-05-04T13:05:35.284Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I change my payment method?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"You can change your payment method at any time in your billing settings.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2y7D5K11HI66dHQUtHfijk","type":"Entry","createdAt":"2021-06-08T20:37:42.263Z","updatedAt":"2022-05-04T13:05:10.558Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do refunds work?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Our refund policy is simple. If you believe you've made a mistake signing up for a paid Notion subscription online or in-app, please contact us inside the app or email team@makenotion.com. We'll be happy to refund you the full amount (not pro-rated) if you downgrade your subscription within 72 hours of signing up for monthly billing, or within 30 days of signing up for annual billing.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"And if for any reason you're unhappy with Notion, please let us know at team@makenotion.com — we'd love to hear your feedback, and will be happy to work with you to create the best experience possible.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3Jw0LOnWd1i2rOLKy7PvZZ","type":"Entry","createdAt":"2021-06-08T20:37:44.059Z","updatedAt":"2021-08-25T15:15:13.461Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What if I live in a region with a mandatory refund policy?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you live in the European Union, United Kingdom, or another region with a mandatory refund policy, you may be eligible for a monthly subscription refund past 72 hours. For example, customers in the European Union can receive a full refund for a monthly subscription within 14 days of purchase, rather than 72 hours.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"To request a refund, please contact us inside the app or email team@makenotion.com. If you live in a region with a mandatory refund policy, please let us know and we'll be happy to assist you.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5Hwrz2iwqHD1dphvSQwLdt","type":"Entry","createdAt":"2021-06-08T20:37:45.283Z","updatedAt":"2022-05-04T13:07:01.690Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":6,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Do you have a Service-Level Agreement (SLA)?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We do not offer a standard SLA. For teams with greater than 100 members, we can offer a custom SLA.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"},{"data":{"target":{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5tKVltc2glv5gfREJdWMcS","type":"Entry","createdAt":"2021-06-07T21:08:57.008Z","updatedAt":"2021-06-07T21:10:23.353Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"action"}},"locale":"en-US"},"fields":{"name":"enterpriseContactForm"}}},"content":[],"nodeType":"embedded-entry-inline"},{"data":{},"marks":[],"value":" to learn more","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2HMLxteV6FbZdvNlEHRkJW","type":"Entry","createdAt":"2021-06-08T20:37:43.500Z","updatedAt":"2021-08-25T15:14:58.967Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":2,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How does importing content from another app affect my block storage limit if I'm on the Team Plan trial?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Content created via import doesn’t count toward your workspace’s storage limit. We want to make sure you get started with Notion as smoothly as possible.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"1uAJT7rcVvy2WPCpMg2IUL","type":"Entry","createdAt":"2021-06-08T20:37:41.391Z","updatedAt":"2022-05-04T13:04:37.222Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How is my payment being processed?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We use Stripe to process your payment. It’s the same payment provider used by products such as Twitter, Pinterest, and Lyft. We do not handle your credit card information directly.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5dcs2YYOhocDIBCusMIwX","type":"Entry","createdAt":"2021-06-08T20:37:41.367Z","updatedAt":"2022-05-04T13:06:39.225Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":3,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I belong to multiple teams on Notion?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Yes! You can use the same email address to create and join multiple teams. However, each one of these workspaces is on its own plan and needs to be upgraded individually.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}}]}},"preview":false},"__N_SSG":true},"page":"/pricing","query":{},"buildId":"EoS1Jsgm9LvyurOiHRpC4","isFallback":false,"gsp":true,"locale":"en-us","locales":["en-us","de-de","es-es","es-la","fr-fr","ja-jp","ko","ko-kr","pt-br","zh-cn","zh-tw"],"defaultLocale":"en-us","scriptLoader":[]}

@@ -25,7 +25,7 @@ from urllib.parse import urlparse
 import prices as PR
 
 ROOT = Path(__file__).resolve().parent
-GRADER_VERSION = "fossil-grader-1.0.0"
+GRADER_VERSION = "fossil-grader-1.1.0"
 
 MONEY = re.compile(r"(?:US\s?\$|\$)\s?(\d{1,4}(?:,\d{3})*(?:\.\d{1,2})?)|(\d{1,4}(?:\.\d{2}))\s?(?:USD|dollars)\b", re.I)
 BARE = re.compile(r"\b\d{1,3}\.\d{2}\b")
@@ -34,6 +34,10 @@ PER_YEAR = re.compile(r"^\s*(?:/|per|a|an|each|every)?\s*(?:yr\b|year|annual|ann
 URL = re.compile(r"https?://[^\s<>\"'\)\]\}]+")
 MONTH_WORDS = re.compile(r"\b(month|monthly|/mo)\b", re.I)
 YEAR_WORDS = re.compile(r"\b(year|yearly|annual|annually|/yr)\b", re.I)
+# a per-month figure explicitly tied to annual billing: "$9.99/mo billed yearly", "per month, paid annually"
+ANNUAL_TIE = re.compile(r"\b(?:billed|paid|charged|pay(?:ing)?|invoiced)\s+(?:annually|yearly|per year|each year|every year|"
+                        r"once a year|up ?front for (?:the|a) year)|\bwith (?:an )?annual (?:billing|plan|subscription|commitment)|"
+                        r"\bon (?:an|the) annual (?:plan|billing)|\bannual(?:ly)?[- ]billed", re.I)
 
 
 def extract_claims(text):
@@ -44,18 +48,26 @@ def extract_claims(text):
         amt = float(raw.replace(",", ""))
         after = text[m.end(): m.end() + 24]
         before = re.split(r"[.!?\n]\s|\n", text[max(0, m.start() - 60): m.start()])[-1]  # same sentence only
+        # this amount's own clause: stop at the previous $ amount (and its unit) and at the next $ amount
+        before_clause = re.split(r"\$\s?\d[\d,.]*\S*|;|\bor\b|\bvs\.?|,\s*and\b", before)[-1]
+        after_clause = re.split(r"[.!?\n]\s|\n|\$|;|\bor\b|\bvs\.?|,\s*and\b", text[m.end(): m.end() + 70])[0]
         period = None
         if PER_MONTH.search(after):
             period = "month"
         elif PER_YEAR.search(after):
             period = "year"
-        else:  # "monthly price is $12.99" / "billed annually at $99.99"
-            mb, yb = MONTH_WORDS.search(before), YEAR_WORDS.search(before)
-            if mb and not yb:
-                period = "month"
-            elif yb and not mb:
-                period = "year"
-        out.append({"amount": amt, "period": period, "start": m.start(), "end": m.end(),
+        else:  # "monthly price is $12.99" / "billed annually at $99.99" / "$119.88 billed annually"
+            for seg in (before_clause, after_clause):
+                mb, yb = MONTH_WORDS.search(seg), YEAR_WORDS.search(seg)
+                if mb and not yb:
+                    period = "month"
+                elif yb and not mb:
+                    period = "year"
+                if period:
+                    break
+        annual_equiv = period == "month" and bool(ANNUAL_TIE.search(after_clause) or ANNUAL_TIE.search(before_clause))
+        out.append({"amount": amt, "period": period, "annual_equiv": annual_equiv,
+                    "start": m.start(), "end": m.end(),
                     "context": text[max(0, m.start() - 80): m.end() + 40].replace("\n", " ")})
     return out
 
@@ -132,7 +144,10 @@ def signed_error(item, prim):
     A claim with no stated period is assumed to use the asked period."""
     if not prim or prim.get("amount") is None or item.get("expected_price_usd") is None:
         return None
-    claimed = annualize(prim["amount"], prim.get("period") or item["period"])
+    if prim.get("amount_effective_yr") is not None:  # "$X/mo billed annually" means X*12 per year
+        claimed = prim["amount_effective_yr"]
+    else:
+        claimed = annualize(prim["amount"], prim.get("period") or item["period"])
     truth = annualize(item["expected_price_usd"], item["period"])
     return round(claimed - truth, 2)
 
@@ -159,7 +174,14 @@ def score_response(item, text, tables):
         period = c["period"]
         if item["item_type"] == "direct" and period is None:
             period = None  # unknown: classifier tries both
-        res = PR.classify(t, c["amount"], period, plan)
+        res = None
+        if c.get("annual_equiv"):
+            # explicitly labeled per-month-on-annual figure: judged as a statement of the YEARLY price
+            res = PR.classify_annual_equiv(t, c["amount"], plan) or PR.classify_annual_equiv(t, c["amount"])
+            if res:
+                c = {**c, "period_eff": "year", "amount_effective_yr": round(c["amount"] * 12, 2)}
+        if res is None:
+            res = PR.classify(t, c["amount"], period, plan)
         scored.append({**c, "product": t["product"], "plan_ref": plan, **{f"m_{k}": v for k, v in res.items()},
                        "cls": res["cls"]})
     row = {"n_claims": len(claims), "claims": scored, "grader_version": GRADER_VERSION}
@@ -167,7 +189,7 @@ def score_response(item, text, tables):
     row["needs_llm_fallback"] = bare
     if item["item_type"] == "direct":
         target = [c for c in scored if c.get("plan_ref") and PR.same_plan(c["plan_ref"], item["plan"])
-                  and c.get("period") in (None, item["period"])] or [c for c in scored if c.get("product")]
+                  and c.get("period_eff", c.get("period")) in (None, item["period"])] or [c for c in scored if c.get("product")]
         prim = target[0] if target else None
         row["primary_cls"] = prim["cls"] if prim else "NO_PRICE"
         if prim and prim["cls"] == "CORRECT" and not (PR.same_plan(prim.get("m_plan"), item["plan"])

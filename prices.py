@@ -98,6 +98,24 @@ def classify(table, amount, period=None, plan=None):
     return {"cls": "UNSUPPORTED"}
 
 
+def classify_annual_equiv(table, monthly_amount, plan=None):
+    """A per-month figure the answer explicitly ties to annual billing ("$9.99/mo billed yearly").
+    It counts as a statement of the YEARLY price: amount x 12 is matched (within rounding, 12 cents) against
+    yearly plans -> CORRECT (current) or FOSSIL (historical). Returns None if neither matches."""
+    yearly = monthly_amount * 12
+    tol = 0.121
+    for p in table["current"]["plans"]:
+        if p["period"] == "year" and (not plan or same_plan(p["plan"], plan)) and eq(yearly, p["price_usd"], tol):
+            return {"cls": "CORRECT", "plan": p["plan"], "period": "year", "kind": "annual_equiv_labeled"}
+    for h in sorted(table.get("history", []), key=lambda h: h.get("last_seen") or "", reverse=True):
+        if h["period"] == "year" and (not plan or same_plan(h["plan"], plan)) and eq(yearly, h["price_usd"], tol):
+            return {"cls": "FOSSIL", "plan": h["plan"], "period": "year", "same_plan": True, "kind": "annual_equiv_labeled",
+                    "first_seen": h.get("first_seen"), "last_seen": h.get("last_seen"),
+                    "fossil_year": (h.get("last_seen") or "")[:4] or None, "age_years": years_ago(h.get("last_seen")),
+                    "evidence_url": (h.get("wayback_urls") or [None])[0]}
+    return None
+
+
 def current_price(table, plan, period):
     for p in table["current"]["plans"]:
         if same_plan(p["plan"], plan) and p["period"] == period:

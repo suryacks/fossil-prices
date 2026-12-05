@@ -1,0 +1,474 @@
+Notion Pricing Plans: Free, Plus, Business, Enterprise, & AI.
+Product
+AI
+Integrated AI assistant
+Docs
+Simple & powerful
+Wikis
+Centralize your knowledge
+Projects
+Connected, flexible workflows
+Calendar
+Time and work, together
+Sites
+New
+Publish anything, fast
+Template gallery
+Setups to get you started
+Customer stories
+See how teams use Notion
+Connections
+Connect your tools to Notion
+Download
+Notion
+Calendar
+Web Clipper
+Notion is always at home right
+in your browser
+Solutions
+By team size
+Enterprise
+Advanced features for your org
+Small business
+Run your team on one tool
+Personal
+Free for individuals
+By team function
+Design
+Engineering
+Product
+Managers
+Notion for
+Startups
+Remote work
+Education
+Nonprofits
+Resources
+Blog
+Notion Academy
+Guides & tutorials
+Webinars
+Help center
+API docs
+Community
+Hire a consultant
+Become a partner
+Pricing
+Request a demo
+Log in
+Get Notion free
+Get Notion free
+Product
+AI
+Docs
+Wikis
+Projects
+Calendar
+Sites
+New
+Template gallery
+Customer stories
+Connections
+Solutions
+Resources
+Download
+Pricing
+Request a demo
+Get Notion free
+Log in
+Pricing
+One tool for your whole company.
+Free for teams to try.
+Now with Notion AI
+Price in
+USD
+USD
+United States
+Learn about FX rates
+Select payment mode:
+Pay monthly
+Pay yearly
+save 20%
+Add Notion AI
+Free
+$0
+Sign up
+The collaborative workspace lets members easily share pages to the whole team in a shared hierarchy, with granular permissions.
+Collaborative workspace
+Send information from Notion to Slack, and vice versa. Or connect to Zapier to create automated workflows with the tools you rely on.
+Integrate with Slack, GitHub & more
+Get actionable insights about who’s viewing and interacting with your content.
+Basic page analytics
+Restore your page to a previous version.
+7 day page history
+Collaborate with friends, family & colleagues on your pages.
+Invite 10 guests
+Plus
+Popular
+$10
+per seat/month
+Get started
+Everything in Free +
+Blocks are pieces of content you add to a page (e.g. to-do checkboxes, paragraphs, bullet points, etc.).
+Unlimited blocks for teams
+A per file size limit may apply to any file that you upload to a Notion page or database.
+Unlimited file uploads
+View and restore past versions of any Notion page from the past 30 days.
+30 day page history
+Add collaborators external to your organization (like clients or contractors) to specific pages in your workspace.
+Invite 100 guests
+Create a single source of truth for your team by syncing Jira, GitHub, Asana and more as Notion databases.
+Synced databases with 3rd party apps
+Customize your top header, choose a light or dark theme, add a custom favicon, and integrate with Google Analytics.
+Custom websites
+Automate the most tedious parts of your work with database automations.
+Custom automations
+Visualize data from databases in different ways (e.g. donut, bar, and line charts).
+Charts & dashboards
+Coming Soon
+Business
+$15
+per seat/month
+Get started
+Everything in Plus +
+Manage employee access at scale with secure single sign-on.
+SAML SSO
+Create teamspaces that can’t be seen or discovered by anyone except those you add. Great for sensitive information like company planning or performance reviews.
+Private teamspaces
+Export all your content at once as PDFs. Perfect for legal or compliance backups.
+Bulk PDF export
+Get actionable insights about who’s viewing and editing your content.
+Advanced page analytics
+Restore your page to a previous version.
+90 day page history
+Add collaborators external to your organization (like clients or contractors) to specific pages in your workspace.
+Invite 250 guests
+Enterprise
+Contact Sales
+Everything in Business +
+Access the Notion SCIM API to provision and manage users and groups.
+User provisioning (SCIM)
+Unlock extra permission controls to prevent certain people from sharing pages externally, disable guests, and set workspace-level rules.
+Advanced security & controls
+Access a detailed log of security and safety-related activity for your workspace account to identify potential security issues, investigate suspicious behavior, or troubleshoot access.
+Audit log
+Our team of customer success managers are experts to help you get the most out of Notion.
+Customer success manager
+Get actionable insights about how folks use your Notion workspace, from the most popular pages to overall traffic. Analytics data begins after Enterprise Plan start date.
+Workspace analytics
+View and restore past versions of any Notion page.
+Unlimited page history
+Integrate with SIEM and DLP tools to automatically centralize audit logs & set policies to detect sensitive content in your workspace and trigger automated actions to remediate.
+Security & Compliance integrations
+Add collaborators external to your organization (like clients or contractors) to specific pages in your workspace.
+Invite 250 guests
+Notion AI
+Now with Q&A
+Add to your workspace for
+$8
+/ member / month
+billed annually or
+$10
+/ member / month billed monthly.
+Includes unlimited use of
+Q&A.
+Get instant answers to your questions.
+Autofill.
+Pull insights from hundreds of pages at once.
+Writer.
+Brainstorm new ideas and first drafts.
+Get started
+Read AI FAQ
+Plans and features
+Free
+For individuals
+Sign up
+Plus
+$10
+per seat/month
+Get started
+Business
+$15
+per seat/month
+Get started
+Enterprise
+Contact us
+→
+Content
+Blocks are pieces of content you add to a page (e.g. to-do checkboxes, paragraphs, bullet points, etc.). Teams who want to try collaborating in Notion can use the Free Plan with up to certain number of blocks before upgrading.
+Pages & blocks
+Unlimited for individuals, limited block trial for 2+ members
+Unlimited
+Unlimited
+Unlimited
+On the Free plan, you can upload images, videos and file attachments up to 5MB each. Upgrade to a paid plan for unlimited file uploads with a ~5GB max per file.
+File uploads
+Up to 5 MB
+Unlimited
+Unlimited
+Unlimited
+Restore your page to a previous version.
+Page history
+7 days
+30 days
+90 days
+Unlimited
+Get actionable insights about who’s viewing and interacting with your content.
+Page analytics
+Basic
+Basic
+Advanced
+Advanced
+Sharing & collaboration
+Plan, create, and get organized, together. Share your workspace with multiple people and teams, so everyone can stay aligned in a single place.
+Collaborative workspace
+Invite individuals outside your organization to collaborate. Guests often include external clients and contractors. Contact Sales for a higher limit.
+Guest invites
+10
+100
+250
+Starting at 250
+Create groups of people according to role or department to streamline page & teamspace permissions.
+Permission groups
+Create dedicated areas for folks to work together, without creating information silos. People can join the teamspaces that interest them, and leave the ones that don’t.
+Teamspaces (open & closed)
+Create teamspaces that can’t be seen or discovered by anyone except those you add. Great for sensitive information like company planning or performance reviews.
+Teamspaces (private)
+Override teamspace permissions for specific people or groups, giving you even more control over who has view vs. edit access to content.
+Advanced teamspace permissions
+Manage work and time
+Connect multiple Google Calendars to manage work and time together.
+Notion Calendar
+Customize how you see items and tasks.
+Views (timeline, boards, calendar, and more)
+Add subtasks, and link dependencies.
+Subtasks and dependencies
+Add unlimited database properties and filters to organize information.
+Custom properties and filtering
+Add a formula property to run calculations and functions based on other properties.
+Formulas
+Automatically create pages and new blocks, set status, assignee, and property values, and more.
+Automations
+Basic (buttons, Slack, sprints)
+Custom in databases
+Custom in databases
+Custom in databases
+Web publishing
+Publish an unlimited number of pages to the web.
+Unlimited published pages
+Select a custom notion.site domain for your published pages.
+notion.site domains
+1
+5
+5
+5
+Turn on search engine indexing for any Site. Upgrade to a paid plan to customize your title and description metadata.
+Search engine indexing (SEO)
+Basic
+Advanced
+Advanced
+Advanced
+Set a homepage, customize your Site’s favicon and share preview, build a custom header bar, and set light or dark mode.
+Site customizations
+Connect with Google Analytics to see page visits and other data about your Site.
+Google Analytics integration
+Connect a custom domain to your Site and remove Notion branding for $8/month/domain paid annually, or $10/month per domain paid monthly.
+Custom domains and branding
+Pay per domain
+Pay per domain
+Pay per domain
+API & integrations
+See up-to-date information from Jira, GitHub & Asana, all synced into Notion as a database.
+Synced databases
+Beta
+1
+Unlimited
+Unlimited
+Unlimited
+See up-to-date information from Jira, GitHub & Asana, all synced into Notion as a database.
+Row limit per synced database
+Beta
+100
+20,000
+20,000
+20,000
+Paste a link to a GitHub PR, Jira ticket, Figma artboard & more to add a dynamic preview of content in your docs & notes.
+Dynamic link previews
+Send information from Notion to Slack, and vice versa. Or connect to Zapier to create automated workflows with the tools you rely on.
+Connections to Slack, Zapier, and more
+Build bespoke integrations to connect your Notion workspace to internal tools and workflows.
+Public API
+Create custom workflows with buttons, automate your sprint tracker, and sync with Slack and GitHub.
+Basic Automations
+Design custom automations triggered by database status changes, assignees and more. Free Plan users can test database automations via templates.
+Custom Database Automations
+Admin & security
+Create a backup of all the pages and content across your workspace.
+Export entire workspace as HTML, Markdown, & CSV
+Export all your content at once as PDFs. Perfect for legal or compliance backups.
+Export entire workspace as PDF
+Manage employee access at scale with secure single sign-on.
+SAML Single Sign-On (SSO)
+Automatically provision members in and out of your workspace with identity providers like Okta.
+User provisioning (SCIM)
+Unlock extra permission controls to prevent certain people from sharing pages externally, disable guests, and set workspace-level rules.
+Advanced workspace & teamspace security controls
+Get actionable insights about how folks use your Notion workspace, from the most popular pages to overall traffic. Analytics data begins after Enterprise Plan start date.
+Workspace analytics
+Designate membership admins who can add and remove members from the workspace and groups, but can’t access other security & billing settings.
+Granular admin roles
+Access a detailed log of security and safety-related activity for your workspace account to identify potential security issues, investigate suspicious behavior, or troubleshoot access.
+Audit log
+Admin content search provides Workspace owners visibility into the content of their Notion workspace, letting them filter, search, and troubleshoot permissions.
+Admin content search
+Establish ownership of your company domain and take actions on workspaces that belong to your verified domain (request ownership transfer, delete, claim)
+Domain Management
+Consolidate content from multiple workspaces, including users, page content, and permissions, into your main workspace as teamspace(s) that keep their structure.
+Workspace consolidation
+Consolidate content from multiple workspaces, including users, page content, and permissions, into your main workspace as teamspace(s) that keep their structure.
+Managed users dashboard & controls
+Integrate with SIEM and DLP tools to automatically centralize audit logs & set policies to detect sensitive content in your workspace and trigger automated actions to remediate.
+Security & Compliance integrations
+Customers can store and process Protected Health Information (PHI) in Notion once they sign a Business Associate Agreement (BAA) and configured their workspace(s) security settings according to our HIPAA configuration instructions.
+HIPAA compliance
+Workspace members can send guest invite requests to their workspace owners for review when guests are disabled in the workspace.
+Guest invite requests
+Support
+We’re always around to help. Just click the ( ? ) button at the bottom right on desktop, or tap “Help & feedback” if you’re on mobile.
+Priority support
+Our team of customer success managers are experts to help you get the most out of Notion.
+Customer success manager
+Custom
+Used by the world’s most innovative teams
+Read all customer stories
+Notion is a workspace that adapts to your needs. It’s as minimal or as powerful as you need it to be.
+Rahim Makani
+Director of Product
+Notion’s ease of use is one of its hallmarks. It helps you visually navigate content and remember where something is.
+Marie Szuts
+Head of People Ops
+Questions & answers
+How much usage is included with the Notion AI add-on plan?
+When you purchase the Notion AI add-on, you’re enabling everyone in your workspace (except for guests) to have unlimited use of Notion AI.
+To ensure optimal performance and
+fair usage
+across all Notion AI users, your access to AI features can be reduced depending on your usage.
+Is there a free trial for Notion AI?
+Everyone can use Notion AI for free, so you can test its capabilities before purchasing the add-on subscription. The number of complimentary AI responses increases with the more members you have, and is shared among the entire workspace.
+Once you've used all your complimentary AI responses, you will see a message that a Notion AI add-on subscription is necessary to continue using AI features. You’ll need to be a workspace owner, and on desktop, to add Notion AI to your plan.
+How does Notion AI use my data?
+We follow our standard
+data protection practices
+to keep your data encrypted and private.
+The Notion AI Writing Suite will not use your data to train our models unless you opt in to a request to share your data. Any information used to power Notion AI will be shared with our partners for the sole purpose of providing you with the Notion AI features.
+For more information, see the
+Notion AI Supplementary Terms
+.
+Can I purchase Notion AI for only part of my team, without purchasing for the entire workspace?
+Notion AI can only be purchased for the entire workspace. Currently, there isn’t an option to provision AI access to only a portion of your workspace.
+If you do decide to add AI to your workspace, every member in the workspace will be able to use AI features — this includes workspace owners, membership admins, and members. Guests will not be able to use AI features in your workspace.
+How do I get charged when I add members to my workspace?
+For every member you add, you’ll be charged based on the time they’ve spent in your workspace and your current subscription’s rate.
+You’ll receive an invoice for these charges on your selected payment method on the day of the month you initially signed up for your subscription.
+For every member you delete, you’ll be issued credit based on the time they’ve spent in your workspace and your current subscription’s rate. This credit will automatically be applied to your next invoice.
+Where can I find my invoices?
+Workspace admins can access, view, and download your workspace's invoices by going to
+Settings & members
+→
+Billing
+, then scrolling to
+Invoices
+. There you can click on "View invoice" to see the invoice PDF.
+What are your accepted payment methods?
+We currently accept all major credit and debit card brands.
+What happens when I go over the block storage limit on a Free Plan?
+If you’re using a Free Plan workspace by yourself, you’ll be able to add as many pages and blocks as you like.
+If you’re using a Free Plan workspace with multiple members, you’ll be able to add a limited number of blocks before you have to upgrade.
+When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks. However, you can delete existing content blocks to free up your storage.
+What is a block?
+A block is any single piece of content you add to your page, like a paragraph of text, a to-do item, an image, a code block, an embedded file, etc. Think of your page as being made up of these building blocks.
+Do you offer student discounts?
+The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you’ll be able to add more guests, have access to more version history, and upload larger files.
+Just sign up with your school email address and you’ll immediately gain access to these features. Thousands of school email domains are eligible, not just .edu!
+For more info & FAQs,
+visit the Notion for Education page
+.
+How is pricing calculated for the paid plans?
+If you upgrade your workspace to one of the paid plans, you will be charged a fee per member.
+Guests are free of charge – but they can only access individual pages they are invited to. In other words, guests won’t be able to see all the team pages under the
+Teamspaces
+section in the left sidebar.
+What do the different analytics tiers mean?
+Basic page analytics (Free and Plus Plans):
+Includes a list of page viewers as well as a chart displaying views over time.
+Advanced page analytics
+(Business Plan):
+Includes everything above as well as a list of page editors.
+Workspace analytics (Enterprise Plan):
+Includes everything above as well as user level analytics, analytics on all pages in your workspace, and search analytics for content in your workspace.
+How does adding and removing members work?
+Whether you're on a monthly or yearly billing schedule, your account may be charged on a monthly basis if you make these types of changes. If you added members, your account will be charged a prorated amount based on the percentage of the billing cycle left at the time each member was added. If you removed members, your account will be credited in the same way.
+What happens when I change plans?
+Upgrading your plan:
+Your account will be upgraded and charged immediately. The amount due will be reduced based on the percentage of the billing cycle left at the time the plan was changed.
+Downgrading your plan:
+Your account will be downgraded at the end of your billing cycle.
+How do I cancel my paid plan?
+Your Notion subscription, annual or monthly, will automatically renew until you cancel it. You can cancel your subscription by going to "Settings & members" in the left-hand sidebar on a desktop computer, then selecting "Billing," then "Change plan." After you cancel, you’ll still have access to all the paid features until the end of your billing cycle.
+More on billing & payment here
+What happens if my payment fails? Like if my credit card expires?
+Your account email will be notified after each failed payment. Payments may be retried up to 8 times within the next month.
+After this, if the payment did not succeed, your workspace will get restricted to view-only for a period of time before being downgraded to the Free plan.
+Can I change my payment method?
+You can change your payment method at any time in your billing settings.
+How do refunds work?
+Our refund policy is simple. If you believe you've made a mistake signing up for a paid Notion subscription online or in-app, please contact us inside the app or email
+team@makenotion.com
+. We'll be happy to refund you the full amount (not pro-rated) if you downgrade your subscription within 72 hours of signing up for monthly billing, or within 30 days of signing up for annual billing.
+If you were invoiced for members accidentally added to your workspace, we're happy to provide a refund of the prorated charges if you reach out within 72 hours of the invoice date (please make sure the additional members have been removed from your workspace when writing in).
+And if for any reason you're unhappy with Notion, please let us know at team@makenotion.com — we'd love to hear your feedback, and will be happy to work with you to create the best experience possible.
+What if I live in a region with a mandatory refund policy?
+If you live in the European Union, United Kingdom, or another region with a mandatory refund policy, you may be eligible for a monthly subscription refund past 72 hours. For example, customers in the European Union can receive a full refund for a monthly subscription within 14 days of purchase, rather than 72 hours.
+To request a refund, please contact us inside the app or email team@makenotion.com. If you live in a region with a mandatory refund policy, please let us know and we'll be happy to assist you.
+Still have more questions?
+Learn more in our
+help center
+.
+Try Notion today
+Get started for free.
+Add your whole team as your needs grow.
+Try Notion free
+On a big team?
+Request a demo
+English
+Do Not Sell or Share My Info
+Cookie settings
+© 2024 Notion Labs, Inc.
+Company
+About us
+Careers
+Security
+Status
+Terms & privacy
+Download
+iOS & Android
+Mac & Windows
+Calendar
+Web Clipper
+Resources
+Help center
+Pricing
+Blog
+Community
+Integrations
+Templates
+Affiliates
+Notion for
+Enterprise
+Small business
+Personal
+Explore more
+→
+
+=== JSON BLOBS ===
+{"props":{"pageProps":{"faqGroup":{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4hal3qTg6H49kn247PRRE9","type":"Entry","createdAt":"2022-10-24T16:43:41.485Z","updatedAt":"2024-02-07T20:11:46.101Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":7,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faqGroup"}},"locale":"en-US"},"fields":{"name":"Pricing Page FAQs","cta":"guides","faqs":[{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"6zKWxM7SxmaipEI4nPlLDY","type":"Entry","createdAt":"2023-02-22T05:03:59.227Z","updatedAt":"2024-06-14T02:41:30.902Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":364,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How much usage is included with the Notion AI add-on plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"When you purchase the Notion AI add-on, you’re enabling everyone in your workspace (except for guests) to have unlimited use of Notion AI.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"To ensure optimal performance and ","nodeType":"text"},{"data":{"uri":"/help/ai-pricing-and-usage"},"content":[{"data":{},"marks":[],"value":"fair usage","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":" across all Notion AI users, your access to AI features can be reduced depending on your usage.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"NtbTSpPUcebFGuxEYXH2p","type":"Entry","createdAt":"2023-02-13T18:33:54.858Z","updatedAt":"2024-06-14T02:39:37.302Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":447,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Is there a free trial for Notion AI?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Everyone can use Notion AI for free, so you can test its capabilities before purchasing the add-on subscription. The number of complimentary AI responses increases with the more members you have, and is shared among the entire workspace.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"Once you've used all your complimentary AI responses, you will see a message that a Notion AI add-on subscription is necessary to continue using AI features. You’ll need to be a workspace owner, and on desktop, to add Notion AI to your plan.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"1I2uOGgrFxSCGIoIriWxNg","type":"Entry","createdAt":"2023-02-13T18:49:39.354Z","updatedAt":"2024-06-14T02:38:37.064Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":428,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How does Notion AI use my data?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We follow our standard ","nodeType":"text"},{"data":{"uri":"https://notion.so/security"},"content":[{"data":{},"marks":[],"value":"data protection practices","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":" to keep your data encrypted and private.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"The Notion AI Writing Suite will not use your data to train our models unless you opt in to a request to share your data. Any information used to power Notion AI will be shared with our partners for the sole purpose of providing you with the Notion AI features.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"For more information, see the ","nodeType":"text"},{"data":{"uri":"https://notion.notion.site/fa9034c8b5a04818a6baf3eac2adddbb"},"content":[{"data":{},"marks":[],"value":"Notion AI Supplementary Terms","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":".","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"nqjRzpmwXbKRrAOWRFSSU","type":"Entry","createdAt":"2023-02-13T18:43:07.448Z","updatedAt":"2023-10-26T02:44:17.286Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":98,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I purchase Notion AI for only part of my team, without purchasing for the entire workspace?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Notion AI can only be purchased for the entire workspace. Currently, there isn’t an option to provision AI access to only a portion of your workspace.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"If you do decide to add AI to your workspace, every member in the workspace will be able to use AI features — this includes workspace owners, membership admins, and members. Guests will not be able to use AI features in your workspace.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4pF2ikC7dcPGccPCH9Kk1k","type":"Entry","createdAt":"2022-11-04T18:09:36.185Z","updatedAt":"2024-04-03T16:41:06.334Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":22,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do I get charged when I add members to my workspace?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"For every member you add, you’ll be charged based on the time they’ve spent in your workspace and your current subscription’s rate.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"You’ll receive an invoice for these charges on your selected payment method on the day of the month you initially signed up for your subscription.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"For every member you delete, you’ll be issued credit based on the time they’ve spent in your workspace and your current subscription’s rate. This credit will automatically be applied to your next invoice.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"4CQJklxY3fi5jQtZkLusS0","type":"Entry","createdAt":"2022-11-04T18:07:43.974Z","updatedAt":"2023-08-25T09:17:47.132Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":17,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Where can I find my invoices?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Workspace admins can access, view, and download your workspace's invoices by going to ","nodeType":"text"},{"data":{},"marks":[{"type":"code"}],"value":"Settings \u0026 members","nodeType":"text"},{"data":{},"marks":[],"value":" → ","nodeType":"text"},{"data":{},"marks":[{"type":"code"}],"value":"Billing","nodeType":"text"},{"data":{},"marks":[],"value":", then scrolling to ","nodeType":"text"},{"data":{},"marks":[{"type":"code"}],"value":"Invoices","nodeType":"text"},{"data":{},"marks":[],"value":". There you can click on \"View invoice\" to see the invoice PDF.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"74gyrC8QUPyRP8VpnCieXs","type":"Entry","createdAt":"2022-11-04T17:59:38.552Z","updatedAt":"2023-08-25T09:17:48.492Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":17,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What are your accepted payment methods?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"We currently accept all major credit and debit card brands.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"},"toggle":true}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"618A4SKOageKbSLr3VVXNr","type":"Entry","createdAt":"2021-06-08T20:38:16.844Z","updatedAt":"2023-08-25T09:17:48.040Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":14,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens when I go over the block storage limit on a Free Plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you’re using a Free Plan workspace by yourself, you’ll be able to add as many pages and blocks as you like.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"If you’re using a Free Plan workspace with multiple members, you’ll be able to add a limited number of blocks before you have to upgrade. ","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won’t be able to add new content blocks. However, you can delete existing content blocks to free up your storage.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3H5UG7OqEFJ1aF5tHVUBXs","type":"Entry","createdAt":"2021-06-08T20:37:44.301Z","updatedAt":"2024-06-29T11:05:19.655Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":388,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What is a block?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"A block is any single piece of content you add to your page, like a paragraph of text, a to-do item, an image, a code block, an embedded file, etc. Think of your page as being made up of these building blocks.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5cHk2HGnIyEl1JiVsjtMae","type":"Entry","createdAt":"2021-06-08T20:37:44.238Z","updatedAt":"2024-06-29T11:14:41.250Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":402,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Do you offer student discounts?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you’ll be able to add more guests, have access to more version history, and upload larger files.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"Just sign up with your school email address and you’ll immediately gain access to these features. Thousands of school email domains are eligible, not just .edu!","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"For more info \u0026 FAQs, ","nodeType":"text"},{"data":{"uri":"https://www.notion.so/help/notion-for-education"},"content":[{"data":{},"marks":[],"value":"visit the Notion for Education page","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":".","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5J9NwL24JTj9ZIyeuvnY7l","type":"Entry","createdAt":"2021-06-08T20:37:43.244Z","updatedAt":"2024-06-30T22:37:25.766Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":416,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How is pricing calculated for the paid plans?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you upgrade your workspace to one of the paid plans, you will be charged a fee per member.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"Guests are free of charge – but they can only access individual pages they are invited to. In other words, guests won’t be able to see all the team pages under the ","nodeType":"text"},{"data":{},"marks":[{"type":"code"}],"value":"Teamspaces","nodeType":"text"},{"data":{},"marks":[],"value":" section in the left sidebar.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2D8JSHNWMJMQ2kMR9XmhYo","type":"Entry","createdAt":"2023-05-12T17:59:01.932Z","updatedAt":"2023-09-11T18:28:26.887Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":26,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What do the different analytics tiers mean?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[{"type":"bold"}],"value":"Basic page analytics (Free and Plus Plans): ","nodeType":"text"},{"data":{},"marks":[],"value":"Includes a list of page viewers as well as a chart displaying views over time.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[{"type":"bold"}],"value":"Advanced page analytics","nodeType":"text"},{"data":{},"marks":[],"value":" ","nodeType":"text"},{"data":{},"marks":[{"type":"bold"}],"value":"(Business Plan): ","nodeType":"text"},{"data":{},"marks":[],"value":"Includes everything above as well as a list of page editors.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[{"type":"bold"}],"value":"Workspace analytics (Enterprise Plan):","nodeType":"text"},{"data":{},"marks":[],"value":" Includes everything above as well as user level analytics, analytics on all pages in your workspace, and search analytics for content in your workspace.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2yZaVAxFTGNmm8BvMbIgte","type":"Entry","createdAt":"2021-06-08T20:37:42.262Z","updatedAt":"2024-06-29T05:17:28.270Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":419,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How does adding and removing members work?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Whether you're on a monthly or yearly billing schedule, your account may be charged on a monthly basis if you make these types of changes. If you added members, your account will be charged a prorated amount based on the percentage of the billing cycle left at the time each member was added. If you removed members, your account will be credited in the same way.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3ghtrYWQEVogAZBfYpVtpW","type":"Entry","createdAt":"2021-06-08T20:37:42.467Z","updatedAt":"2024-06-29T05:26:50.394Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":341,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens when I change plans?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[{"type":"bold"}],"value":"Upgrading your plan:","nodeType":"text"},{"data":{},"marks":[],"value":" Your account will be upgraded and charged immediately. The amount due will be reduced based on the percentage of the billing cycle left at the time the plan was changed.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"list-item"},{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[{"type":"bold"}],"value":"Downgrading your plan:","nodeType":"text"},{"data":{},"marks":[],"value":" Your account will be downgraded at the end of your billing cycle.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"list-item"}],"nodeType":"unordered-list"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"1J8zZ0IXbNRUVq5JYVU6yC","type":"Entry","createdAt":"2021-06-08T20:37:42.285Z","updatedAt":"2024-06-29T05:18:15.405Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":431,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do I cancel my paid plan?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Your Notion subscription, annual or monthly, will automatically renew until you cancel it. You can cancel your subscription by going to \"Settings \u0026 members\" in the left-hand sidebar on a desktop computer, then selecting \"Billing,\" then \"Change plan.\" After you cancel, you’ll still have access to all the paid features until the end of your billing cycle.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"},{"data":{"uri":"https://www.notion.so/help/billing-and-payment-info"},"content":[{"data":{},"marks":[],"value":"More on billing \u0026 payment here","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":"","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"5sJ6QUFKiZgXzj6t03uT6A","type":"Entry","createdAt":"2021-06-08T20:37:42.252Z","updatedAt":"2024-06-29T11:14:33.365Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":418,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What happens if my payment fails? Like if my credit card expires?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Your account email will be notified after each failed payment. Payments may be retried up to 8 times within the next month. ","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"After this, if the payment did not succeed, your workspace will get restricted to view-only for a period of time before being downgraded to the Free plan.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"6bEIku3iF2m7YNP37dmt6Y","type":"Entry","createdAt":"2021-06-08T20:37:42.246Z","updatedAt":"2024-06-29T05:17:20.272Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":387,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"Can I change my payment method?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"You can change your payment method at any time in your billing settings.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"2y7D5K11HI66dHQUtHfijk","type":"Entry","createdAt":"2021-06-08T20:37:42.263Z","updatedAt":"2024-06-29T09:37:04.415Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":376,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"How do refunds work?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"Our refund policy is simple. If you believe you've made a mistake signing up for a paid Notion subscription online or in-app, please contact us inside the app or email ","nodeType":"text"},{"data":{"uri":"mailto:team@makenotion.com"},"content":[{"data":{},"marks":[],"value":"team@makenotion.com","nodeType":"text"}],"nodeType":"hyperlink"},{"data":{},"marks":[],"value":". We'll be happy to refund you the full amount (not pro-rated) if you downgrade your subscription within 72 hours of signing up for monthly billing, or within 30 days of signing up for annual billing. ","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"If you were invoiced for members accidentally added to your workspace, we're happy to provide a refund of the prorated charges if you reach out within 72 hours of the invoice date (please make sure the additional members have been removed from your workspace when writing in).","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"And if for any reason you're unhappy with Notion, please let us know at team@makenotion.com — we'd love to hear your feedback, and will be happy to work with you to create the best experience possible.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}},{"metadata":{"tags":[]},"sys":{"space":{"sys":{"type":"Link","linkType":"Space","id":"spoqsaf9291f"}},"id":"3Jw0LOnWd1i2rOLKy7PvZZ","type":"Entry","createdAt":"2021-06-08T20:37:44.059Z","updatedAt":"2023-08-25T09:18:28.053Z","environment":{"sys":{"id":"master","type":"Link","linkType":"Environment"}},"revision":16,"contentType":{"sys":{"type":"Link","linkType":"ContentType","id":"faq"}},"locale":"en-US"},"fields":{"title":"What if I live in a region with a mandatory refund policy?","body":{"data":{},"content":[{"data":{},"content":[{"data":{},"marks":[],"value":"If you live in the European Union, United Kingdom, or another region with a mandatory refund policy, you may be eligible for a monthly subscription refund past 72 hours. For example, customers in the European Union can receive a full refund for a monthly subscription within 14 days of purchase, rather than 72 hours.","nodeType":"text"}],"nodeType":"paragraph"},{"data":{},"content":[{"data":{},"marks":[],"value":"To request a refund, please contact us inside the app or email team@makenotion.com. If you live in a region with a mandatory refund policy, please let us know and we'll be happy to assist you.","nodeType":"text"}],"nodeType":"paragraph"}],"nodeType":"document"}}}]}},"logoGroup":{"id":"5sESLSoE0aRFncaaF5ASgt","display":"grayscale","logos":[{"id":"2VtWKmfmToo8n3X7BY0WwA","src":"https://images.ctfassets.net/spoqsaf9291f/2VtWKmfmToo8n3X7BY0WwA/9127e2ed5c004f3d2b0f4bc74c38d99c/nike.png","height":232,"width":444,"assetType":"image","altText":""},{"id":"6S40IUVrdki2SlPXQMHKKr","src":"https://images.ctfassets.net/spoqsaf9291f/6S40IUVrdki2SlPXQMHKKr/e844760d2b20d5768bf3de9dc1d4649e/pixar.png","height":176,"width":668,"assetType":"image","altText":""},{"id":"3o80U1VqLr5X1nE4kWlZM5","src":"https://images.ctfassets.net/spoqsaf9291f/3o80U1VqLr5X1nE4kWlZM5/2cd376d24d9c6da9bd8ade0f62c4dc54/uber.png","height":166,"width":339,"assetType":"image","altText":""},{"id":"2WCcwnXlQhNhRqGIe95wj2","src":"https://images.ctfassets.net/spoqsaf9291f/2WCcwnXlQhNhRqGIe95wj2/0393c2f4ef5b59229ba04b9edc0853db/figma.svg","height":689,"width":2500,"assetType":"image","altText":""},{"id":"6dIueLe6mDK6HhNObFq2On","src":"https://images.ctfassets.net/spoqsaf9291f/6dIueLe6mDK6HhNObFq2On/6379b943a510bb62e1fd6207c8c9b9c3/amazon.png","height":324,"width":828,"assetType":"image","altText":""},{"id":"18DMuU2Os0OAYiJxqU3aE7","src":"https://images.ctfassets.net/spoqsaf9291f/18DMuU2Os0OAYiJxqU3aE7/565f76f5b8043e120e2d1df0fcc30291/toyota.png","height":268,"width":837,"assetType":"image","altText":""},{"id":"346udUCJm76OzP8M0yI78w","src":"https://images.ctfassets.net/spoqsaf9291f/346udUCJm76OzP8M0yI78w/38d0237a76868caa123ae7b95df0ae81/snowflake_logo.png","height":136,"width":562,"assetType":"image","altText":""}]},"preview":false,"locale":"en-US","currencies":["USD"],"selectedCurrencyToShow":"USD","plans":{"student":{"USD":{"month":{"external_id":"student_free","product":"student","billing_interval":"month","currency":"USD","unit_amount":0,"state":"current","regions":["ALL_REGIONS"]},"year":{"external_id":"student_free_yearly","product":"student","billing_interval":"year","currency":"USD","unit_amount":0,"state":"current","regions":["ALL_REGIONS"]}}},"plus":{"USD":{"month":{"external_id":"plus_monthly_usd_202407","product":"plus","billing_interval":"month","currency":"USD","unit_amount":1200,"state":"current","regions":["ALL_REGIONS"],"eligibilityGroups":["plus_price_202407"]},"year":{"external_id":"plus_yearly_usd_202407","product":"plus","billing_interval":"year","currency":"USD","unit_amount":12000,"state":"current","regions":["ALL_REGIONS"],"eligibilityGroups":["plus_price_202407"]}}},"business":{"USD":{"month":{"external_id":"business_monthly","product":"business","billing_interval":"month","currency":"USD","unit_amount":1800,"state":"current","regions":["ALL_REGIONS"]},"year":{"external_id":"business_yearly","product":"business","billing_interval":"year","currency":"USD","unit_amount":18000,"state":"current","regions":["ALL_REGIONS"]}}},"enterprise":{"USD":{"month":{"external_id":"enterprise_monthly_25","product":"enterprise","billing_interval":"month","currency":"USD","unit_amount":2500,"state":"current","regions":["ALL_REGIONS"]},"year":{"external_id":"enterprise_yearly_240","product":"enterprise","billing_interval":"year","currency":"USD","unit_amount":24000,"state":"current","regions":["ALL_REGIONS"]}}},"ai":{"USD":{"month":{"external_id":"ai_add_on_standard_monthly_10","product":"ai","billing_interval":"month","currency":"USD","unit_amount":1000,"state":"current","regions":["ALL_REGIONS"]},"year":{"external_id":"ai_add_on_standard_yearly_96","product":"ai","billing_interval":"year","currency":"USD","unit_amount":9600,"state":"current","regions":["ALL_REGIONS"]}}},"sites_custom_hostnames":{"USD":{"month":{"external_id":"sites_custom_hostnames_add_on_monthly_usd","product":"sites_custom_hostnames","billing_interval":"month","currency":"USD","unit_amount":1000,"state":"current","regions":["ALL_REGIONS"],"eligibilityGroups":["sites_add_on"]},"year":{"external_id":"sites_custom_hostnames_add_on_yearly_usd","product":"sites_custom_hostnames","billing_interval":"year","currency":"USD","unit_amount":9600,"state":"current","regions":["ALL_REGIONS"],"eligibilityGroups":["sites_add_on"]}}}},"countryCode":"US","canonicalUrl":"/pricing","supportedLocales":[],"experimentProps":{"marketing_notion_sites_page":"on"},"_sentryTraceData":"e566272c84864b6a80cf3e5dc9fe2ca8-98b4afe6f1d0aafc-0","_sentryBaggage":"sentry-environment=production,sentry-release=af592122,sentry-public_key=072256f62ae1444bb38028014a583451,sentry-trace_id=e566272c84864b6a80cf3e5dc9fe2ca8"},"__N_SSP":true},"page":"/pricing/[country]","query":{"g-exp":"marketing_notion_sites_page--on","country":"US"},"buildId":"40ef75e957b367bcbb4f5a9ff66ba278648e1931","isFallback":false,"isExperimentalCompile":false,"gssp":true,"locale":"en-us","locales":["en-us","de-de","es-es","es-la","fr-fr","ja-jp","ko","ko-kr","pt-br","zh-cn","zh-tw","da-dk","nl-nl","fi-fi","nb-no","sv-se","pseudo"],"defaultLocale":"en-us","scriptLoader":[]}

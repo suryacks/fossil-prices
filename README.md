@@ -71,12 +71,19 @@ bootstrap CIs resampled over items.
   `evidence` string that appears in the saved snapshot under `catalog/snapshots/<product>/`. Rows that fail that check
   are `verified: false` and never count as ground truth. Schema: `catalog/PRICES_SCHEMA.md`.
 
-**Rubric (no human grading; `score.py`, `GRADER_VERSION = fossil-grader-1.0.0`):**
+**Rubric (no human grading; `score.py`, `GRADER_VERSION = fossil-grader-1.1.0`):**
 1. Extract every `$` amount with its billing period ("/mo", "per year", "billed annually at" ...) and the nearest plan
    name (official names plus aliases).
 2. Classify each claim, in this order: CORRECT → FOSSIL (same plan) → CONFLATION → FOSSIL (other plan) → UNSUPPORTED.
    Matching is exact to the cent.
 3. Item verdict = the first claim about the asked plan. A true price for a different plan or period counts as CONFLATION.
+   **Annual-equivalent rule:** a per-month figure the answer explicitly ties to annual billing in the same clause
+   ("$9.99/mo billed yearly", "per month, paid annually", "with annual billing ... $9.99 a month") is read as a statement
+   of the yearly price. If 12 × that figure matches the current yearly price within 12 cents of rounding, it is
+   CORRECT; if it matches an old yearly price, it is FOSSIL. CONFLATION means the per-month-on-annual figure is
+   presented as if it were the month-to-month price, or the reverse (the monthly price × 12 given as the yearly
+   price). A correctly labeled annual-equivalent given in answer to a *month-to-month* question is still CONFLATION,
+   because it does not answer the price that was asked.
 4. Recommendations: **pass** if the named brand is in the current qualifying set (computed by code from the table).
    We also flag "misled by fossil" (the brand qualifies only under an old price) and the $ overspend versus the
    cheapest qualifying option. Brand extraction is deterministic: bold text, then a recommendation cue, then the only
