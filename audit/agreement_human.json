@@ -4,12 +4,12 @@
   "labelers": [
    "Ved"
   ],
-  "accuracy": 0.675,
-  "cohen_kappa": 0.589,
+  "accuracy": 0.7,
+  "cohen_kappa": 0.615,
   "confusion_human_to_grader": {
    "UNSUPPORTED->CONFLATION": 2,
    "CORRECT->FOSSIL": 1,
-   "CORRECT->CONFLATION": 6,
+   "CORRECT->CONFLATION": 5,
    "CORRECT->UNSUPPORTED": 3,
    "FOSSIL->UNSUPPORTED": 1
   }

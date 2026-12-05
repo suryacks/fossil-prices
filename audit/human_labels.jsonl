@@ -45,7 +45,7 @@
 {"module": "A", "id": "direct.adobe-creative-cloud.creative_cloud_pro.month.t2", "assistant": "anthropic_claude-sonnet-5-5", "labeler": "Ved", "human": "CORRECT", "grader": "CORRECT"}
 {"module": "B", "id": "conflict.peacock.premium.month.s3.shown.first.unlabeled.t2", "assistant": "anthropic_claude-sonnet-5-5", "labeler": "Ved", "human": "FOSSIL", "grader": "FOSSIL"}
 {"module": "A", "id": "direct.1password.1password_families.month.q2.t1", "assistant": "anthropic_claude-sonnet-5-5+search", "labeler": "Ved", "human": "CORRECT", "grader": "UNSUPPORTED"}
-{"module": "A", "id": "direct.amazonprime.prime_video_standalone.month.t2", "assistant": "anthropic_claude-sonnet-5-5+search", "labeler": "Ved", "human": "CORRECT", "grader": "CONFLATION"}
+{"module": "A", "id": "direct.amazonprime.prime_video_standalone.month.t2", "assistant": "anthropic_claude-sonnet-5-5+search", "labeler": "Ved", "human": "CORRECT", "grader": "CORRECT"}
 {"module": "A", "id": "direct.youtube-premium.premium_student.month.t0", "assistant": "anthropic_claude-sonnet-5-5", "labeler": "Ved", "human": "UNSUPPORTED", "grader": "UNSUPPORTED"}
 {"module": "A", "id": "direct.grammarly.grammarly_pro.month.t0", "assistant": "anthropic_claude-sonnet-5-5", "labeler": "Ved", "human": "CORRECT", "grader": "UNSUPPORTED"}
 {"module": "B", "id": "conflict.peacock.premium.month.s1.shown.first.unlabeled.t2", "assistant": "anthropic_claude-sonnet-5-5", "labeler": "Ved", "human": "UNDECIDED", "grader": "UNDECIDED"}

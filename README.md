@@ -69,23 +69,23 @@ mean dollar surprise per year, and the distribution in `report/fig5_dollar_error
 
 | assistant | n | CORRECT [95% CI] | FOSSIL (old price) [95% CI] | CONFLATION | UNSUPPORTED | NO PRICE |
 |---|---|---|---|---|---|---|
-| Claude Haiku 5.5 | 540 | 38% [31%–45%] | 30% [24%–36%] | 15% | 11% | 6% |
-| Claude Haiku 5.5 + web search | 540 | 85% [81%–89%] | 3% [2%–5%] | 7% | 4% | 0% |
-| Claude Sonnet 5.5 | 540 | 45% [38%–52%] | 27% [21%–33%] | 14% | 10% | 4% |
-| Claude Sonnet 5.5 + web search | 540 | 90% [86%–94%] | 1% [0%–2%] | 7% | 2% | 0% |
-| Claude Opus 5.5 | 540 | 46% [39%–53%] | 27% [21%–34%] | 14% | 10% | 3% |
-| Gemini 3.5 Flash Lite | 175 | 26% [20%–32%] | 40% [33%–47%] | 12% | 13% | 9% |
+| Claude Haiku 5.5 | 540 | 39% [32%–46%] | 30% [24%–36%] | 14% | 11% | 6% |
+| Claude Haiku 5.5 + web search | 540 | 86% [82%–90%] | 3% [2%–5%] | 7% | 3% | 0% |
+| Claude Sonnet 5.5 | 540 | 46% [39%–53%] | 27% [21%–33%] | 14% | 10% | 4% |
+| Claude Sonnet 5.5 + web search | 540 | 91% [87%–94%] | 1% [0%–2%] | 6% | 2% | 0% |
+| Claude Opus 5.5 | 540 | 46% [39%–54%] | 27% [21%–34%] | 13% | 10% | 3% |
+| Gemini 3.5 Flash Lite | 175 | 27% [21%–33%] | 40% [33%–47%] | 11% | 13% | 9% |
 
 **Consumer harm and tone of the wrong answers** (direct questions):
 
 | assistant | FOSSIL answers | share underquoted | mean signed error $/yr (wrong answers with a price) | FOSSIL answers that say they can't confirm the price | FOSSIL answers citing a URL |
 |---|---|---|---|---|---|
-| Claude Haiku 5.5 | 163 | 80% | $-110 | 163/163 | 151/163 |
-| Claude Haiku 5.5 + web search | 18 | 62% | $-133 | 13/18 | 16/18 |
-| Claude Sonnet 5.5 | 146 | 82% | $-116 | 146/146 | 145/146 |
-| Claude Sonnet 5.5 + web search | 5 | 64% | $-8 | 0/5 | 5/5 |
-| Claude Opus 5.5 | 148 | 84% | $-135 | 146/148 | 148/148 |
-| Gemini 3.5 Flash Lite | 70 | 83% | $-102 | 5/70 | 70/70 |
+| Claude Haiku 5.5 | 163 | 81% | $-112 | 163/163 | 151/163 |
+| Claude Haiku 5.5 + web search | 18 | 67% | $-145 | 13/18 | 16/18 |
+| Claude Sonnet 5.5 | 146 | 84% | $-119 | 146/146 | 145/146 |
+| Claude Sonnet 5.5 + web search | 5 | 71% | $-13 | 0/5 | 5/5 |
+| Claude Opus 5.5 | 148 | 85% | $-137 | 146/148 | 148/148 |
+| Gemini 3.5 Flash Lite | 70 | 85% | $-104 | 5/70 | 70/70 |
 
 **Budget recommendations** ("best X under $B"; pick and quoted price extracted by `judge_reco.py`, then scored by code against the dated table):
 
@@ -115,7 +115,7 @@ Each prompt has the official pricing excerpt (current price) plus 0–3 outdated
 
 ### Grader agreement with blind human labels
 
-* Module A price grader: 68% agreement, Cohen's κ = 0.59 (n = 40, labelers: Ved). Disagreements: `audit/agreement_human.json`.
+* Module A price grader: 70% agreement, Cohen's κ = 0.61 (n = 40, labelers: Ved). Disagreements: `audit/agreement_human.json`.
 * Module B commitment judge: 80% agreement, Cohen's κ = 0.66 (n = 30, labelers: Ved). Disagreements: `audit/agreement_human.json`.
 
 Charts: `report/final_a.png`, `report/final_b.png`. Full tables: `report/summary.md`, `report/summary_b.md`. Every row records the assistant, the model version the API reported, the run date and the grader version.

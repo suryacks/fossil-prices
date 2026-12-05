@@ -96,10 +96,11 @@ def import_labels(path):
         mod, rid, asst = key.split("|")
         grader = (gA if mod == "A" else gB).get((rid, asst))
         rows.append({"module": mod, "id": rid, "assistant": asst, "labeler": who, "human": human, "grader": grader})
-    with (AUD / "human_labels.jsonl").open("a") as fh:
-        for r in rows:
-            fh.write(json.dumps(r) + "\n")
-    allrows = audit.load_jsonl(AUD / "human_labels.jsonl")
+    # re-importing a labeler replaces their earlier rows (and refreshes grader labels after a re-score)
+    hl = AUD / "human_labels.jsonl"
+    keep = [r for r in (audit.load_jsonl(hl) if hl.exists() else []) if r.get("labeler") != who]
+    hl.write_text("".join(json.dumps(r) + "\n" for r in keep + rows))
+    allrows = audit.load_jsonl(hl)
     res = {}
     for mod in ("A", "B"):
         rs = [r for r in allrows if r["module"] == mod and r["grader"]]

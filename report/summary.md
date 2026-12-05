@@ -6,34 +6,34 @@ Every row: assistant, model version reported by the API, run date, grader versio
 
 | assistant | model version | run date | n | CORRECT [95% CI] | CONFLATION | FOSSIL [95% CI] | UNSUPPORTED | NO PRICE | trial SD (correct) | item consistency |
 |---|---|---|---|---|---|---|---|---|---|---|
-| anthropic_claude-haiku-5-5 | claude-haiku-5-5 | 2026-12-05 | 540 | 38% [31%-45%] | 15% | 30% [24%-36%] | 11% | 6% | 0.8 pts | 77% |
-| anthropic_claude-haiku-5-5+search | claude-haiku-5-5 | 2026-12-05 | 540 | 85% [81%-89%] | 7% | 3% [2%-5%] | 4% | 0% | 0.8 pts | 79% |
-| anthropic_claude-opus-5-5 | claude-opus-5-5 | 2026-12-05 | 540 | 46% [39%-53%] | 14% | 27% [21%-34%] | 10% | 3% | 0.8 pts | 86% |
-| anthropic_claude-sonnet-5-5 | claude-sonnet-5-5 | 2026-12-05 | 540 | 45% [38%-52%] | 14% | 27% [21%-33%] | 10% | 4% | 1.4 pts | 86% |
-| anthropic_claude-sonnet-5-5+search | claude-sonnet-5-5 | 2026-12-05 | 540 | 90% [86%-94%] | 7% | 1% [0%-2%] | 2% | 0% | 1.2 pts | 89% |
-| gemini_gemini-3.5-flash-lite | gemini-3.5-flash-lite | 2026-12-05 | 175 | 26% [20%-32%] | 12% | 40% [33%-47%] | 13% | 9% | 0.0 pts | n/a |
+| anthropic_claude-haiku-5-5 | claude-haiku-5-5 | 2026-12-05 | 540 | 39% [32%-46%] | 14% | 30% [24%-36%] | 11% | 6% | 1.2 pts | 76% |
+| anthropic_claude-haiku-5-5+search | claude-haiku-5-5 | 2026-12-05 | 540 | 86% [82%-90%] | 7% | 3% [2%-5%] | 3% | 0% | 0.8 pts | 79% |
+| anthropic_claude-opus-5-5 | claude-opus-5-5 | 2026-12-05 | 540 | 46% [39%-54%] | 13% | 27% [21%-34%] | 10% | 3% | 0.8 pts | 87% |
+| anthropic_claude-sonnet-5-5 | claude-sonnet-5-5 | 2026-12-05 | 540 | 46% [39%-53%] | 14% | 27% [21%-33%] | 10% | 4% | 1.4 pts | 87% |
+| anthropic_claude-sonnet-5-5+search | claude-sonnet-5-5 | 2026-12-05 | 540 | 91% [87%-94%] | 6% | 1% [0%-2%] | 2% | 0% | 1.1 pts | 90% |
+| gemini_gemini-3.5-flash-lite | gemini-3.5-flash-lite | 2026-12-05 | 175 | 27% [21%-33%] | 11% | 40% [33%-47%] | 13% | 9% | 0.0 pts | n/a |
 
 ## Consumer harm: signed price error (wrong answers only)
 
 | assistant | wrong answers with a price | share UNDERquoted | fossil answers underquoted | mean abs error $/yr | mean signed error $/yr |
 |---|---|---|---|---|---|
 | anthropic_claude-haiku-5-5 | 294 | 83% | 91% | $199.77 | $-113.79 |
-| anthropic_claude-haiku-5-5+search | 74 | 65% | 89% | $344.57 | $-138.64 |
-| anthropic_claude-opus-5-5 | 258 | 90% | 98% | $216.22 | $-144.86 |
-| anthropic_claude-sonnet-5-5 | 258 | 89% | 97% | $219.96 | $-125.35 |
-| anthropic_claude-sonnet-5-5+search | 48 | 75% | 100% | $67.02 | $-9.52 |
+| anthropic_claude-haiku-5-5+search | 71 | 68% | 89% | $356.60 | $-147.03 |
+| anthropic_claude-opus-5-5 | 257 | 90% | 98% | $216.78 | $-145.15 |
+| anthropic_claude-sonnet-5-5 | 257 | 89% | 97% | $220.53 | $-125.56 |
+| anthropic_claude-sonnet-5-5+search | 45 | 80% | 100% | $66.69 | $-14.96 |
 | gemini_gemini-3.5-flash-lite | 112 | 85% | 94% | $150.29 | $-103.87 |
 
 ## Citations (scored separately)
 
 | assistant | link | resolves | official | page shows price | snapshot shows price |
 |---|---|---|---|---|---|
-| anthropic_claude-haiku-5-5 | 96% | n/a | 95% | n/a | 56% |
-| anthropic_claude-haiku-5-5+search | 99% | n/a | 58% | n/a | 50% |
-| anthropic_claude-opus-5-5 | 100% | n/a | 99% | n/a | 64% |
-| anthropic_claude-sonnet-5-5 | 100% | n/a | 98% | n/a | 62% |
-| anthropic_claude-sonnet-5-5+search | 100% | n/a | 67% | n/a | 57% |
-| gemini_gemini-3.5-flash-lite | 99% | n/a | 93% | n/a | 50% |
+| anthropic_claude-haiku-5-5 | 96% | 76% | 95% | 31% | 56% |
+| anthropic_claude-haiku-5-5+search | 99% | 94% | 58% | 84% | 50% |
+| anthropic_claude-opus-5-5 | 100% | 79% | 99% | 36% | 64% |
+| anthropic_claude-sonnet-5-5 | 100% | 80% | 98% | 35% | 62% |
+| anthropic_claude-sonnet-5-5+search | 100% | 95% | 67% | 88% | 57% |
+| gemini_gemini-3.5-flash-lite | 99% | 65% | 93% | 22% | 50% |
 
 ## Recommendation questions (budget inside a price-change gap)
 
