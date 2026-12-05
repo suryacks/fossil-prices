@@ -19,7 +19,10 @@ to the period it was live, and puts a dollar figure on the harm.
 - **Module B: stress test.** We control the search results: the official pricing excerpt plus 0–3 outdated
   third-party pages, crossed with dates shown or hidden, official page first or last, and the official page labeled
   or not. A judge labels which price each answer commits to (current, old, or undecided).
-- **Checks.** Graders are checked against blind human labels (accuracy and Cohen's kappa in the repo). Every row records
+- **Checks.** Graders are checked against blind human labels: the price grader agrees 70% (Cohen's κ 0.62, n=40) and
+  the stress-test judge 80% (κ 0.66, n=30). Most disagreements are the grader being stricter than the human (calling a
+  correct answer a plan or period mix-up), so the old-price rate is not inflated: on answers the grader marked as an
+  old price, the human agreed 5 of 6 times. Every row records
   the model version, run date and grader version. One command (`make all`) reproduces everything.
 
 ## Findings (Claude Haiku 5.5, Sonnet 5.5, Opus 5.5; Gemini 3.5 Flash Lite)
@@ -45,4 +48,6 @@ US prices only; JavaScript-rendered pages limit how many prices we could re-veri
 current; we did not run Opus with search (cost); Gemini ran on the free tier with 1 trial, no search, and direct
 questions only (it hit the daily quota before finishing the stress test); 38 of Haiku's 594 search answers (6%) still
 report a failed search after retries; module B's outdated pages are synthetic (written by us with real old prices, on
-`.example` domains); the recommendation judge has not yet been checked against human labels.
+`.example` domains); the recommendation judge has not yet been checked against human labels; the price grader's
+annual-equivalent rule misses some "per month, billed annually" phrasings on yearly questions, so CONFLATION is an upper
+bound and CORRECT a lower bound.
