@@ -35,6 +35,13 @@ SERVICE = {
     "chatgpt": "ai_chat", "chatgpt_plus": "ai_chat", "claude": "ai_chat", "gemini": "ai_chat",
     "canva": "design", "adobe_creative_cloud": "design", "adobe": "design",
 }
+def alnum(s):
+    return "".join(ch for ch in (s or "").lower() if ch.isalnum())
+
+
+SERVICE_N = {alnum(k): v for k, v in SERVICE.items()}
+SERVICE_N.update({"amazonprime": "video", "appletv": "video", "googleone": "storage", "icloud": "storage",
+                  "youtubepremium": "music", "paramountplus": "video", "disneyplus": "video"})
 GROUP_TEXT = {"video": "video streaming service", "music": "music streaming service",
               "storage": "cloud storage plan", "password": "password manager", "vpn": "VPN",
               "ai_chat": "AI chatbot subscription", "design": "design app subscription"}
@@ -105,7 +112,7 @@ def best_monthly(table, pred, use_history=False):
 def reco_items(tables):
     groups = defaultdict(list)
     for t in tables.values():
-        g = t.get("service") or SERVICE.get(t["slug"])
+        g = t.get("service") or SERVICE_N.get(alnum(t["slug"]))
         if g:
             groups[g].append(t)
     rows = []

@@ -1,0 +1,167 @@
+Peacock: Stream TV and Movies Online, Watch Live News and Sports
+Skip to main content
+Skip to footer
+Sign In
+Get Started
+Sorry, your browser does not support embedded videos
+Your Go-To for Hit Movies,
+TV, Live Sports & More
+Plans start at $5.99/month. Cancel anytime.
+Pick a Plan
+Sorry, your browser does not support embedded videos
+Your Go-To for Hit Movies, TV, Live Sports & More
+Plans start at $5.99/month.
+Cancel anytime.
+Pick a Plan
+Sports & Events
+LIVE Sports
+The most live sports of any streamer, including Sunday Night Football, Big Ten Football, and Premier League.
+Just Added
+Exclusive Originals
+Sports & Events
+LIVE Sports
+The most live sports of any streamer, including Sunday Night Football, Big Ten Football, and Premier League.
+The Hottest Movies, Straight from Theaters
+Pick a Plan
+The Hottest Movies, Straight from Theaters
+Pick a Plan
+Pick Your Plan. Cancel Anytime.
+Pick Your Plan.
+Cancel Anytime.
+Monthly
+Annual Plan (Save 17%)
+MOST POPULAR
+Premium
+Stream 80,000+ hours of the best in TV, movies, and sports.
+New & Hit Shows, Films & Originals
+LIVE Sports & Events
+Current NBC & Bravo Shows
+50+ Always-On Channels
+$
+5.99
+/month
+Get Premium
+Premium Plus
+Everything you get with Premium, plus:
+No Ads (Limited Exclusions*)
+Download & Watch Select Titles Offline
+Your Local NBC Channel LIVE, 24/7
+$
+11.99
+/month
+Get Premium Plus
+*Due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events and a few shows and movies).
+Watch Peacock on Your Favorite Devices
+Stream on 3 devices at once. Plus, create up to 6 profiles with kid-safety settings.
+Watch Peacock on Your Favorite Devices
+Stream on 3 devices at once. Plus, create up to 6 profiles with kid-safety settings.
+Windows & Mac
+Select Models
+iOS and Android
+Select Models
+Select TV Models
+Select Models
+Select TV Models
+Select TV Models
+Select TV Models
+Select Models
+Select Models
+Select TV Models
+Select Devices
+Select Devices
+View list of supported devices
+Questions? We've Got You Covered.
+Questions? We've Got You Covered.
+What's Peacock?
+Peacock is a streaming service from NBCUniversal. With tons of hit movies and TV shows, Originals, current NBC & Bravo hits, and the most live sports of any streamer including Sunday Night Football and Premier League, Peacock is here for whatever you’re in the mood for, from bingewatching to
+channel
+surfing.
+Sign up here
+to start streaming.
+What can I watch with Peacock Premium vs. Peacock Premium Plus?
+With Peacock Premium, you can stream hundreds of hit movies, full seasons of iconic TV shows and bingeworthy Peacock Original series, the latest hits from NBC & Bravo, can't-miss live sports, and Peacock Channels 24/7, plus daily live news, late night, and more to satisfy your FOMO. You’ll also get access to kids’ movies and shows, hit Spanish-language TV shows, and news from Telemundo.
+To watch Peacock without ads* or download select shows and movies to watch offline on your mobile device, upgrade to Peacock Premium Plus. You'll also get access to your local NBC channel LIVE, 24/7.
+*Please note: due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events and sports, and a limited number of shows and movies).
+What devices does Peacock support?
+Lots! For instance:
+TV
+Android TV, Apple TV, COX, Fire TV, LG TV, Hisense VIDAA, Roku, Samsung, Vizio Smart TV, Xfinity
+Computer
+Chrome OS, macOS, Windows PC
+Mobile & Tablet
+Android phones & tablets, Fire Tablet, iPhone and iPad
+Game Consoles
+PlayStation, Xbox, Meta VR devices
+View a list of all supported devices here
+.
+(If you don’t see it listed, we’re probably working on it!)
+Does Peacock have a discount for students?
+Yes, eligible college/university students can get 12 months of Peacock Premium at $1.99/mo, instead of the current rate of $5.99/mo. Existing Peacock subscribers may need to take additional steps to redeem. To learn more, visit
+www.PeacockTV.com/Student
+.
+BROWSE
+TV Shows
+Movies
+News
+Kids
+Sports
+Channels
+Sitemap
+Peacock Blog
+SPORTS
+NFL
+Premier League
+Big Ten Football
+WWE
+Golf
+IndyCar
+SuperMotocross
+All Sports
+COLLECTIONS
+What to Watch
+New on Peacock
+Must-See Movies
+Sample Free Episodes
+Bravo Hub
+NBC Hub
+Telemundo Hub
+Hallmark Movies and TV Shows
+PEACOCK ORIGINALS
+The Continental: From the World of John Wick
+Twisted Metal
+Killing It
+Based On A True Story
+Love Island USA
+Kevin Hart: Reality Check
+Poker Face
+All Peacock Originals
+TRENDING
+The Super Mario Bros. Movie
+Horror Movies
+The Voice
+Yellowstone
+Five Nights at Freddy's
+Fast X
+Suits
+New Girl
+ABOUT
+Compare Plans
+Closed Captioning
+Account
+Cox Customers
+Spectrum Customers
+Apple App Store
+Google Play Store
+Student Discount
+Terms of Use
+Privacy Policy
+Advertise with Us
+CA Notice
+Ad Choices
+Your Privacy Choices
+Help
+Careers
+Peacock © Peacock TV LLC. All other programs and/or marks are the property of their respective owners. All rights reserved.
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@graph":[{"legalName":"Peacock TV LLC","logo":"https://www.peacocktv.com/static/peacock-toolkit/0.25.2/logo/peacock-wob.png","name":"Peacock","foundingDate":"April 15, 2020","url":"https://www.peacocktv.com/","address":{"@type":"PostalAddress","addressLocality":"New York City, New York","postalCode":"10112","streetAddress":"30 Rockefeller Plaza"},"sameAs":["https://www.facebook.com/peacocktv","https://www.instagram.com/peacocktv","https://www.youtube.com/c/peacocktv","https://en.wikipedia.org/wiki/Peacock_(streaming_service)","https://www.tiktok.com/@peacocktv","https://twitter.com/peacocktv"],"@type":"Organization","parentOrganization":"NBCUniversal"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Peacock?","acceptedAnswer":{"@type":"Answer","text":"Peacock is a streaming service from NBCUniversal. With tons of hit movies and TV shows, Originals, current NBC & Bravo hits, and more live sports than any other streamer, there is always something new to discover. \u003ca href=https://www.peacocktv.com/plans/all-monthly>Sign up here\u003c/a> to start streaming."}},{"@type":"Question","name":"What can I watch with Peacock Premium vs. Peacock Premium Plus?","acceptedAnswer":{"@type":"Answer","text":"With Peacock Premium, you can stream hundreds of hit movies, full seasons of iconic TV shows and highly anticipated Peacock Original series, the latest hits from NBC & Bravo, can't-miss live sports, Peacock Channels 24/7, plus daily live news, late night, and more to satisfy your FOMO. You’ll also get access to kids’ movies and shows, hit Spanish-language TV shows, and news from Telemundo. To watch Peacock without ads or download select shows and movies to watch offline on your mobile device, upgrade to Peacock Premium Plus. You'll also get access to your local NBC channel LIVE, 24/7. Please note: due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a limited number of shows and movies)."}},{"@type":"Question","name":"What devices does Peacock support?","acceptedAnswer":{"@type":"Answer","text":"You can enjoy Peacock on a variety of devices. TV: Android TV, Apple TV, COX, Fire TV, LG TV, Hisense VIDAA, Roku, Samsung, Vizio Smart TV, Xfinity. Computer: Chrome OS, macOS, Windows PC. Mobile & Tablet: Android Phones & Tablets, Fire Tablet, iPhone and iPad. Game Consoles: PlayStation, Xbox. \u003ca href=https://www.peacocktv.com/help/article/what-devices-and-platforms-are-supported-by-peacock>View a list of all supported devices here\u003c/a>."}},{"@type":"Question","name":"Can I watch Peacock for free?","acceptedAnswer":{"@type":"Answer","text":"If you already have a Peacock account but do not have a paid plan, you can watch a limited amount of content for free."}}]}]}
