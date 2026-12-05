@@ -1,0 +1,175 @@
+Peacock: Stream TV and Movies Online, Watch Live News and Sports
+Skip to main content
+Skip to footer
+Sign In
+Sign In
+Bingeworthy TV, Hit Movies, Live Sports & So Much More
+Stream it all for only $4.99/month. Cancel anytime.
+Pick a Plan
+Sorry, your browser does not support embedded videos
+Bingeworthy TV, Hit Movies, Live Sports & So Much More
+Stream it all for only $4.99/month. Cancel anytime.
+Pick a Plan
+New and Noteworthy
+New and Noteworthy
+The Best Man: The Final
+Chapters
+A Peacock Original limited series, streaming now.
+Get Started
+Premier League
+Returns LIVE on December 26.
+Get Premium
+Nope
+Streaming now, only on Peacock.
+Get Started
+The Best Man: The Final Chapters
+A Peacock Original limited series, streaming now.
+Get Started
+Nope
+Streaming now, only on Peacock.
+Get Started
+Premier League
+Returns LIVE on December 26.
+Get Premium
+Pick a Plan. Cancel Anytime.
+Pick a Plan.
+Cancel Anytime.
+Premium
+$4.99/mo.
+Plus
+$9.99/mo.
+Watch 80,000+ hours of hit movies, TV shows, and more.
+Big films, fresh from theaters.
+Next-day access to the latest hits from NBC and Bravo.
+Live sports and events, including Premier League, WWE, Sunday Night Football, and MLB Sunday Leadoff.
+Enjoy 50+ always-on channels.
+Download and watch select titles offline.
+Watch ad-free.*
+Wanna see what it’s like to Peacock first?
+Watch 10,000+ hours for free—no credit card required.
+Sign Up for Free
+*Due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a few shows and movies).
+Watch 80,000+ hours of hit movies, TV shows, and more.
+Big films, fresh from theaters.
+Next-day access to the latest hits from NBC and Bravo.
+Live sports and events, including Premier League, WWE, Sunday Night Football, and MLB Sunday Leadoff.
+Enjoy 50+ always-on channels.
+Download and watch select titles offline.
+Watch ad-free.*
+Wanna see what it’s like to Peacock first?
+Watch 10,000+ hours for free—no credit card required.
+Sign Up for Free
+*Due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a few shows and movies).
+Premium
+$4.99/mo.
+Plus
+$9.99/mo.
+Premium
+$4.99/mo.
+Plus
+$9.99/mo.
+More to Discover. More to Love.
+Popular
+Originals
+Movies
+Family
+Watch on Your Favorite Devices
+Stream on 3 devices at once and create up to 6 profiles, with kid-safety settings.
+Watch on Your
+Favorite Devices
+Stream on 3 devices at once and create
+up to 6 profiles, with kid-safety settings.
+What Else Do You Need to Know?
+What Else Do You Need to Know?
+Can I watch replays of the World Cup on Peacock?
+Yes, in Spanish. You can stream replays of
+La Copa Mundial de la FIFA™
+on Peacock until January 10, 2023.
+What is Peacock?
+Peacock is a streaming service from NBCUniversal. With full seasons of exclusive originals; next-day airings of current NBC, Bravo, and Telemundo hits; can't-miss live sports; plus thousands of hours of TV shows and movies available; there is always something new to discover. Sign up for a
+Peacock Premium
+plan to start streaming.
+What can I watch with Peacock Premium vs. Peacock Premium Plus?
+With Peacock Premium, you can stream hundreds of hit movies, full seasons of iconic TV shows and exclusive Peacock Original series, the latest hits from NBC & Bravo, can't-miss live sports, Peacock Channels 24/7, plus daily live news, late night, and more to satisfy your FOMO. You’ll also get access to kids’ movies and shows, hit Spanish-language TV shows, and news from Telemundo.
+To watch Peacock without ads* or download select shows and movies to watch offline on your mobile device, upgrade to Peacock Premium Plus.
+*Please note: due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a limited number of shows and movies).
+What devices does Peacock support?
+You can enjoy Peacock on a variety of devices.
+TV
+Android TV, Apple TV, COX, Fire TV, LG TV, Hisense VIDAA, Roku, Samsung, Vizio Smart TV, Xfinity
+Computer
+Chrome OS, macOS, Windows PC
+Mobile & Tablet
+Android Phones & Tablets, Fire Tablet, iPhone and iPad
+Game Consoles
+PlayStation, Xbox
+View a list of all supported devices here
+.
+Is Peacock also available for free?
+Yes, limited content on Peacock is available for free—no credit card required. You just need an email address and password to sign up to access thousands of hours of great entertainment instantly
+.
+BROWSE
+TV Shows
+Movies
+News
+Kids
+Sports
+Channels
+Sitemap
+Peacock Blog
+SPORTS
+Copa Mundial de la FIFA
+Premier League
+Sunday Night Football
+WWE
+Golf
+Track and Field
+Rugby
+All Sports
+COLLECTIONS
+What to Watch
+New on Peacock
+Must-See Movies
+Bravo Hub
+NBC Hub
+Telemundo Hub
+Hallmark Movies and TV Shows
+Christmas Movies and TV Episodes
+PEACOCK ORIGINALS
+The Best Man: The Final Chapters
+Pitch Perfect: Bumper in Berlin
+The Real Housewives of Miami
+Baking It
+Who Killed Jenni Rivera?
+Poker Face
+Vampire Academy
+All Peacock Originals
+TRENDING
+Miley's New Year's Eve Party
+Love Actually
+Ticket to Paradise
+Nope
+Yellowstone
+Bros
+When Calls the Heart
+Harry Potter Movies
+ABOUT
+Compare Plans
+Closed Captioning
+Account
+Cox Customers
+Spectrum Customers
+Xfinity Customers
+Apple App Store
+Google Play Store
+Terms of Use
+Privacy Policy
+Do Not Sell My Personal Information
+Ad Choices
+CA Notice
+Advertise with Us
+Help
+Peacock © Peacock TV LLC. All other programs and/or marks are the property of their respective owners. All rights reserved.
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@type":"Organization","name":"Peacock","legalName":"Peacock TV LLC","url":"https://www.peacocktv.com/","logo":"https://www.peacocktv.com/static/peacock-toolkit/0.25.2/logo/peacock-wob.png","sameAs":["https://www.facebook.com/peacocktv","https://www.instagram.com/peacocktv","https://twitter.com/peacocktv"]}

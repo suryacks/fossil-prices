@@ -1,0 +1,178 @@
+{
+  "product": "Canva",
+  "slug": "canva",
+  "category": "software_tools",
+  "aliases": [
+    "Canva",
+    "Canva Pro",
+    "Canva Teams",
+    "Canva Business",
+    "Canva Free"
+  ],
+  "domains": [
+    "canva.com"
+  ],
+  "pricing_url": "https://www.canva.com/pricing/",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/canva/current.html",
+    "snapshot_txt": "catalog/snapshots/canva/current.txt",
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://www.canva.com/pricing/ (yearly view via r.jina.ai; curl got 403. Monthly view captured with Claude in Chrome after toggling Monthly: current_monthly.txt)",
+    "plans": [
+      {
+        "plan": "Canva Free",
+        "plan_aliases": [
+          "Free"
+        ],
+        "period": "year",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "US$0\n\n/year for one person",
+        "verified": true
+      },
+      {
+        "plan": "Canva Pro",
+        "plan_aliases": [
+          "Pro"
+        ],
+        "period": "year",
+        "price_usd": 144.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "US$144\n\n/year for one person",
+        "verified": true
+      },
+      {
+        "plan": "Canva Pro",
+        "plan_aliases": [
+          "Pro"
+        ],
+        "period": "month",
+        "price_usd": 18.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "US$\n18\n/month for one person",
+        "evidence_txt": "catalog/snapshots/canva/current_monthly.txt",
+        "verified": true
+      },
+      {
+        "plan": "Canva Business",
+        "plan_aliases": [
+          "Business",
+          "Canva Teams (former name)"
+        ],
+        "period": "year",
+        "price_usd": 250.0,
+        "seats": 1,
+        "price_basis": "per person",
+        "with_ads": false,
+        "evidence": "US$250/year per person",
+        "verified": true
+      },
+      {
+        "plan": "Canva Business",
+        "plan_aliases": [
+          "Business"
+        ],
+        "period": "month",
+        "price_usd": 25.0,
+        "seats": 1,
+        "price_basis": "per person",
+        "with_ads": false,
+        "evidence": "US$\n25\n/month per person",
+        "evidence_txt": "catalog/snapshots/canva/current_monthly.txt",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Canva Pro",
+      "period": "year",
+      "price_usd": 120.0,
+      "seats": 1,
+      "first_seen": "2024-08-13",
+      "last_seen": "2025-10-31",
+      "evidence": "US$\n120\n/year for one person",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251031054541/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20240813033126/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20241113193439/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20250328080713/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20250617204841/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20250709185954/https://www.canva.com/pricing/"
+      ],
+      "snapshot_txt": "catalog/snapshots/canva/wayback_20251031054541.txt",
+      "verified": true
+    },
+    {
+      "plan": "Canva Pro",
+      "period": "year",
+      "price_usd": 119.99,
+      "seats": 5,
+      "first_seen": "2022-01-02",
+      "last_seen": "2022-01-02",
+      "evidence": "Canva Pro is $119.99 when paid annually or $12.99 paid monthly, for up to 5 people.",
+      "note": "In 2022 Pro covered up to 5 people; extra members cost $60.00/year ($5.00/month) on a yearly plan, or $7.00/month on a monthly plan.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102185230/https://www.canva.com/pricing/"
+      ],
+      "snapshot_txt": "catalog/snapshots/canva/wayback_20220102185230.txt",
+      "verified": true
+    },
+    {
+      "plan": "Canva Pro",
+      "period": "month",
+      "price_usd": 12.99,
+      "seats": 5,
+      "first_seen": "2022-01-02",
+      "last_seen": "2022-01-02",
+      "evidence": "Canva Pro is $119.99 when paid annually or $12.99 paid monthly, for up to 5 people.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102185230/https://www.canva.com/pricing/"
+      ],
+      "snapshot_txt": "catalog/snapshots/canva/wayback_20220102185230.txt",
+      "verified": true
+    },
+    {
+      "plan": "Canva Teams",
+      "period": "year",
+      "price_usd": 100.0,
+      "seats": 1,
+      "price_basis": "per person, minimum 3 people (US$300/year)",
+      "retired": true,
+      "first_seen": "2024-08-13",
+      "last_seen": "2025-07-09",
+      "evidence": "US$100\n/year per person",
+      "note": "Renamed or replaced by Canva Business, which appears in the 2025-10-31 snapshot.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250709185954/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20240813033126/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20241113193439/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20250328080713/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20250617204841/https://www.canva.com/pricing/"
+      ],
+      "snapshot_txt": "catalog/snapshots/canva/wayback_20250709185954.txt",
+      "verified": true
+    },
+    {
+      "plan": "Canva Business",
+      "period": "year",
+      "price_usd": 200.0,
+      "seats": 1,
+      "price_basis": "per person",
+      "first_seen": "2025-10-31",
+      "last_seen": "2025-10-31",
+      "evidence": "US$200/year per person",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251031054541/https://www.canva.com/pricing/"
+      ],
+      "snapshot_txt": "catalog/snapshots/canva/wayback_20251031054541.txt",
+      "verified": true
+    }
+  ],
+  "notes": "Price increases: Pro went from US$120/yr to US$144/yr, and Business from US$200/yr to US$250/yr, after 2025-10-31 (the last US-dollar Wayback snapshot). Every Wayback capture of /pricing/ after that date is either a non-US currency (EUR, BDT) or an empty JS shell, so the change date cannot be narrowed further (sometime between 2025-10-31 and 2026-12-05). Canva Teams (US$100/yr per person, minimum 3) was replaced by Canva Business between 2025-07-09 and 2025-10-31. Many Wayback captures from 2022-07 to 2024-04 are 'Please update your browser' shells with no prices, so the change from Pro $119.99/yr for 5 people (2022-01) to $120/yr for one person (by 2024-08) is not bracketed. Historical monthly prices for 2024-2025 are not in the saved snapshots (default yearly view), so there is no monthly history for those years. The Free plan has no ads statement on the page, so with_ads is null. Prices exclude tax."
+}

@@ -1,0 +1,40 @@
+{
+  "product": "Apple TV",
+  "slug": "appletv",
+  "category": "streaming",
+  "aliases": [
+    "Apple TV",
+    "Apple TV+",
+    "Apple TV Plus"
+  ],
+  "domains": [
+    "apple.com",
+    "tv.apple.com"
+  ],
+  "pricing_url": "https://www.apple.com/apple-tv-plus/",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:07:50Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.apple.com/apple-tv-plus/",
+    "plans": [
+      {
+        "plan": "Apple TV",
+        "plan_aliases": [
+          "Apple TV+",
+          "Monthly"
+        ],
+        "period": "month",
+        "price_usd": 14.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "7-day free trial for new subscribers only. $14.99/month after trial.",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/appletv/current.html",
+    "snapshot_txt": "catalog/snapshots/appletv/current.txt"
+  },
+  "history": [],
+  "notes": "apple.com/apple-tv-plus redirects to apple.com/apple-tv/ (service renamed Apple TV). seats=6 assumes Family Sharing (up to six people; page refers to Family Sharing but count not verified here). Apple TV and Peacock bundle from $17.99/month and Apple One from $21.95/month omitted. History not collected (time; lower priority product)."
+}

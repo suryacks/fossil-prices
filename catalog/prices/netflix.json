@@ -205,13 +205,17 @@
       "price_usd": 7.99,
       "evidence": "Standard with ads\n: $7.99 / month",
       "wayback_urls": [
+        "https://web.archive.org/web/20250201093649/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20250303194821/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250408132332/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250701084407/https://help.netflix.com/en/node/24926",
-        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926"
+        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251102041221/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251202052331/https://help.netflix.com/en/node/24926"
       ],
-      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250408132332.txt",
-      "first_seen": "2025-04-08",
-      "last_seen": "2025-10-01",
+      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250201093649.txt",
+      "first_seen": "2025-02-01",
+      "last_seen": "2025-12-02",
       "verified": true
     },
     {
@@ -220,13 +224,17 @@
       "price_usd": 17.99,
       "evidence": "Standard\n: $17.99 / month",
       "wayback_urls": [
+        "https://web.archive.org/web/20250201093649/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20250303194821/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250408132332/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250701084407/https://help.netflix.com/en/node/24926",
-        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926"
+        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251102041221/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251202052331/https://help.netflix.com/en/node/24926"
       ],
-      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250408132332.txt",
-      "first_seen": "2025-04-08",
-      "last_seen": "2025-10-01",
+      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250201093649.txt",
+      "first_seen": "2025-02-01",
+      "last_seen": "2025-12-02",
       "verified": true
     },
     {
@@ -235,15 +243,19 @@
       "price_usd": 24.99,
       "evidence": "Premium\n: $24.99 / month",
       "wayback_urls": [
+        "https://web.archive.org/web/20250201093649/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20250303194821/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250408132332/https://help.netflix.com/en/node/24926",
         "https://web.archive.org/web/20250701084407/https://help.netflix.com/en/node/24926",
-        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926"
+        "https://web.archive.org/web/20251001063505/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251102041221/https://help.netflix.com/en/node/24926",
+        "https://web.archive.org/web/20251202052331/https://help.netflix.com/en/node/24926"
       ],
-      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250408132332.txt",
-      "first_seen": "2025-04-08",
-      "last_seen": "2025-10-01",
+      "snapshot_txt": "catalog/snapshots/netflix/wayback_20250201093649.txt",
+      "first_seen": "2025-02-01",
+      "last_seen": "2025-12-02",
       "verified": true
     }
   ],
-  "notes": "seats = simultaneous streams (2/2/4) from Netflix plan descriptions, not verified per plan. Extra member add-on today: $7.99/month with ads or $9.99/month without ads. History from Wayback snapshots of the same help page (monthly CDX captures from 2022-01-13; some captures show only the country selector and were skipped). Brackets: Jan 2022 price rise between 2022-01-13 and 2022-02-01; Basic with ads launched Nov 2022 (renamed Standard with ads by 2023-07); Basic (no ads) no longer listed between 2023-07-05 and 2023-08-01; Premium 19.99->22.99 between 2023-10-03 and 2023-11-01; 2025 rise between 2025-01-01 and 2025-04-08; 2026 rise between 2025-10-01 and 2026-04-01 (finer bisection pending: Wayback intermittently refusing connections). Extra-member add-on price history ($7.99 -> $6.99/$8.99 -> $7.99/$9.99) not recorded as plans."
+  "notes": "seats = simultaneous streams (2/2/4) from Netflix plan descriptions, not verified per plan. Extra member add-on today: $7.99/month with ads or $9.99/month without ads. History from Wayback snapshots of the same help page (monthly CDX captures from 2022-01-13; some captures show only the country selector and were skipped). Brackets: Jan 2022 price rise between 2022-01-13 and 2022-02-01; Basic with ads launched Nov 2022 (renamed Standard with ads by 2023-07); Basic (no ads) no longer listed between 2023-07-05 and 2023-08-01; Premium 19.99->22.99 between 2023-10-03 and 2023-11-01; 2025 rise between 2025-01-01 and 2025-02-01; 2026 rise between 2025-12-02 and 2026-04-01 (Jan-Mar 2026 captures show non-US/no-country variants, so not narrower). Extra-member add-on price history ($7.99 -> $6.99/$8.99 -> $7.99/$9.99) not recorded as plans."
 }

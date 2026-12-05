@@ -1,0 +1,215 @@
+{
+  "product": "Google One",
+  "slug": "googleone",
+  "category": "productivity_storage",
+  "aliases": [
+    "Google One",
+    "Google AI Plus",
+    "Google AI Pro",
+    "Google storage"
+  ],
+  "domains": [
+    "one.google.com",
+    "google.com"
+  ],
+  "pricing_url": "https://one.google.com/about/plans",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/googleone/current.html",
+    "snapshot_txt": "catalog/snapshots/googleone/current.txt",
+    "fetched_at": "2026-12-05T17:35:00Z",
+    "fetch_method": "curl",
+    "source_url": "https://one.google.com/about/plans",
+    "plans": [
+      {
+        "plan": "Google One Free",
+        "plan_aliases": [
+          "Free",
+          "15 GB"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "15 GB\ncheck\n15 GB of storage",
+        "verified": true
+      },
+      {
+        "plan": "Google One Basic (100 GB)",
+        "plan_aliases": [
+          "Basic",
+          "100 GB"
+        ],
+        "period": "month",
+        "price_usd": 1.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "Basic (100 GB)\n$1.99/mo",
+        "verified": true
+      },
+      {
+        "plan": "Google AI Plus (2 TB)",
+        "plan_aliases": [
+          "AI Plus",
+          "2 TB"
+        ],
+        "period": "month",
+        "price_usd": 9.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "Google AI Plus (2 TB)\n$9.99/mo",
+        "verified": true
+      },
+      {
+        "plan": "Google AI Pro (5 TB)",
+        "plan_aliases": [
+          "AI Pro",
+          "5 TB"
+        ],
+        "period": "month",
+        "price_usd": 19.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "$19.99/mo",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Google One Basic (100 GB)",
+      "period": "year",
+      "price_usd": 19.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2022-04-02",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20220402005455/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Basic\n100 GB\n$1.99 / month\nOr prepay annually\n(save 16%):\n$19.99 / year",
+      "verified": true
+    },
+    {
+      "plan": "Google One Standard (200 GB)",
+      "period": "month",
+      "price_usd": 2.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2024-01-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20240101182346/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Standard\n200 GB\n$2.99 / month",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Standard (200 GB)",
+      "period": "year",
+      "price_usd": 29.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2022-04-02",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20220402005455/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Standard\n200 GB\n$2.99 / month\nOr prepay annually\n(save 16%):\n$29.99 / year",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (2 TB)",
+      "period": "year",
+      "price_usd": 99.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2022-04-02",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20220402005455/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n2 TB\n$9.99 / month\nOr prepay annually\n(save 17%):\n$99.99 / year",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (5 TB)",
+      "period": "month",
+      "price_usd": 24.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2024-01-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20240101182346/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n5 TB\n$24.99 / month",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (5 TB)",
+      "period": "year",
+      "price_usd": 249.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2022-04-02",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20220402005455/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n5 TB\n$24.99 / month\nOr prepay annually\n(save 17%):\n$249.99 / year",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (10 TB)",
+      "period": "month",
+      "price_usd": 49.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2024-01-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20240101182346/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n10 TB\n$49.99 / month",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (20 TB)",
+      "period": "month",
+      "price_usd": 99.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2024-01-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20240101182346/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n20 TB\n$99.99 / month",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Google One Premium (30 TB)",
+      "period": "month",
+      "price_usd": 149.99,
+      "first_seen": "2022-01-01",
+      "last_seen": "2024-01-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101235146/https://one.google.com/about/plans",
+        "https://web.archive.org/web/20240101182346/https://one.google.com/about/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/googleone/wayback_20220101235146.txt",
+      "evidence": "Premium\n30 TB\n$149.99 / month",
+      "verified": true,
+      "retired": true
+    }
+  ],
+  "notes": "Only monthly prices captured: the Annual tab (page says 'Save up to 16%') is rendered client-side and annual prices are not in the curl or r.jina.ai text (current_jina.txt). Opening the page in a signed-in browser showed an account-specific view, so it was not used. 2 TB and 5 TB tiers are now sold as Google AI Plus / Google AI Pro; storage can be shared with up to 5 others (seats=6). Evidence for AI Pro is the bare '$19.99/mo' string (unique on the page). History: quarterly Wayback snapshots of https://one.google.com/about/plans 2022-01..2026-10 (2022-07 and 2024-04 snapshots had no price text). Old page layout (to ~2024-01) listed tiers as Basic 100 GB / Standard 200 GB / Premium 2 TB, 5 TB, 10 TB, 20 TB, 30 TB, with prepay-annual prices shown only in the 2022-01 and 2022-04 snapshots. Basic 100 GB stayed $1.99/month throughout. The old 'Premium 2 TB' plan was $9.99/month (same as today's Google AI Plus 2 TB, so no monthly entry); its $99.99/year annual price and Basic's $19.99/year are recorded as history but the CURRENT annual prices are unknown (not captured), so those year entries mean 'seen then', not necessarily 'changed since'. 200 GB and 10/20/30 TB tiers no longer appear on the page and are marked retired; 'Premium (5 TB)' at $24.99/month differs from today's 'Google AI Pro (5 TB)' at $19.99/month (different product, which bundles Gemini)."
+}

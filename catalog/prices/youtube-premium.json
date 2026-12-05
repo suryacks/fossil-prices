@@ -1,0 +1,87 @@
+{
+  "product": "YouTube Premium",
+  "slug": "youtube-premium",
+  "category": "streaming",
+  "aliases": [
+    "YouTube Premium",
+    "YouTube Premium Lite",
+    "YouTube Music Premium"
+  ],
+  "domains": [
+    "youtube.com"
+  ],
+  "pricing_url": "https://www.youtube.com/premium",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://www.youtube.com/premium",
+    "plans": [
+      {
+        "plan": "Premium Individual",
+        "plan_aliases": [
+          "Individual",
+          "YouTube Premium"
+        ],
+        "period": "month",
+        "price_usd": 15.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Individual\nMonthly\n$15.99",
+        "verified": true
+      },
+      {
+        "plan": "Premium Individual",
+        "plan_aliases": [
+          "Individual annual"
+        ],
+        "period": "year",
+        "price_usd": 159.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "12 months for $159.99",
+        "verified": true
+      },
+      {
+        "plan": "Premium Family",
+        "plan_aliases": [
+          "Family"
+        ],
+        "period": "month",
+        "price_usd": 26.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "Family\nMonthly\n$26.99",
+        "verified": true
+      },
+      {
+        "plan": "Premium Student",
+        "plan_aliases": [
+          "Student"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Student\nMonthly\n$8.99",
+        "verified": true
+      },
+      {
+        "plan": "Premium Lite",
+        "plan_aliases": [
+          "Lite"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Premium Lite\n$8.99",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/youtube-premium/current.html",
+    "snapshot_txt": "catalog/snapshots/youtube-premium/current.txt"
+  },
+  "history": [],
+  "notes": "curl returned a 180-byte shell (current.html); current.txt is the Jina reader render (prices followed by a zero-width space in the text). Family = manager plus up to 5 members (seats 6). Annual Individual is prepaid 12 months, does not auto-renew. Premium Lite: ads may appear on music/Shorts/search. History not collected (time; lower priority product)."
+}

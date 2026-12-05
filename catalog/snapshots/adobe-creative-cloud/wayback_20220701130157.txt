@@ -1,0 +1,244 @@
+Compare pricing & plans | Adobe Creative Cloud Photography Plan
+Photo
+Try for free
+Not sure which plan to choose? Find out in just 60 seconds.
+Take the quiz
+Photography
+(20GB)
+US$9.99
+/mo
+Free trial
+Buy now
+Photography
+(1TB)
+US$19.99
+/mo
+Free trial
+Buy now
+Lightroom
+(1TB)
+US$9.99
+/mo
+Free trial
+Buy now
+Compare photography plans
+APPS AND SERVICES
+Lightroom
+Lightroom Classic
+Photoshop on desktop
+Photoshop on iPad
+Adobe Spark
+Adobe Portfolio
+Cloud photo storage
+20GB
+1TB
+1TB
+Compare pricing and features to find the plan that’s right for you.
+Table FPO - Individual
+Photography plan (20GB)
+Edit and transform your photos with Lightroom and Photoshop.
+(Starter storage included.)
+US$9.99
+/mo
+Free trial
+Buy now
+Photography plan (1TB)
+Edit and transform your photos with Lightroom and Photoshop.
+US$19.99
+/mo
+Free trial
+Buy now
+Lightroom plan (1TB)
+Powerful photo editing, anywhere you are.
+US$9.99
+/mo
+Free trial
+Buy now
+Lightroom
+Edit, organize, store, and share your full-resolution photos anywhere.
+•
+•
+•
+Lightroom Classic
+The desktop-focused app for editing and organizing your photos.
+•
+•
+Photoshop on desktop
+The imaging app with advanced editing and compositing features for transforming your photos.
+•
+•
+Photoshop on iPad
+Edit, composite, and create beautiful images, graphics and art on your iPad.
+•
+•
+Lightroom Mobile
+The power of Lightroom in a mobile app allows you to capture, edit, and organize your photos on-the-go.
+•
+•
+•
+Adobe Portfolio
+Build your own website.
+•
+•
+•
+Cloud photo storage
+20GB: Approx. 4,000 JPEGs
+1TB: Approx. 20,000 raw DSLR images or 200,000 JPEGs
+20GB
+1TB
+1TB
+Frequently asked questions.
+Lightroom is cloud-based so you can work across desktop, mobile, and web with all your images automatically stored and synced in the cloud. Lightroom Classic is desktop-focused and best for those who prefer to store their images on a local hard drive.
+Upgrade a 20GB plan to 1TB or boost your total storage to 3TB, 10TB, or 15TB, starting at
+US$9.99/mo
+per terabyte. To purchase more storage, call
+800-915-9451.
+To upgrade your existing plan, log in to your Adobe ID account and select Plans & Products > Manage plans > Switch plan. For more information, see
+Change your Creative Cloud plan
+.
+Free Trial
+Free Trial
+Language Navigation
+Language Navigation
+Choose your region
+Selecting a region changes the language and/or content on Adobe.com.
+Americas
+Argentina
+Brasil
+Canada - English
+Canada - Français
+Chile
+Colombia
+Latinoamérica
+México
+Perú
+United States
+Europe, Middle East and Africa
+Africa - English
+Belgique - Français
+Belgium - English
+België - Nederlands
+Cyprus - English
+Danmark
+Deutschland
+Eesti
+España
+France
+Greece - English
+Ireland
+Israel - English
+Italia
+Latvija
+Lietuva
+Luxembourg - Deutsch
+Luxembourg - English
+Luxembourg - Français
+Magyarország
+Malta - English
+Middle East and North Africa - English
+Nederland
+Norge
+Polska
+Portugal
+România
+Saudi Arabia - English
+Schweiz
+Slovenija
+Slovensko
+Suisse
+Suomi
+Sverige
+Svizzera
+Türkiye
+United Arab Emirates - English
+United Kingdom
+Österreich
+Česká republika
+България
+Россия
+Україна
+ישראל - עברית
+الإمارات العربية المتحدة
+الشرق الأوسط وشمال أفريقيا - اللغة العربية
+المملكة العربية السعودية
+Asia Pacific
+Australia
+Hong Kong S.A.R. of China
+India
+Indonesia - English
+Malaysia - English
+New Zealand
+Philippines - English
+Southeast Asia (Includes Indonesia, Malaysia, Philippines, and Vietnam) - English
+Thailand - English
+Vietnam - English
+ประเทศไทย
+中国
+中國香港特別行政區
+台灣地區
+日本
+한국
+Singapore
+Free Trial
+Free Trial
+Free Trial
+Free Trial
+Free Trial
+Free Trial
+
+=== JSON BLOBS ===
+
+            [{
+  "@context": "https://schema.org/",
+  "@type": "FAQPage",
+  "inlanguage":"en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the key differences between Lightroom and Lightroom Classic?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lightroom is cloud-based so you can work across desktop, mobile, and web with all your images automatically stored and synced in the cloud. Lightroom Classic is desktop-focused and best for those who prefer to store their images on a local hard drive.</a>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Whatâ€™s the price of the Adobe Creative Cloud All Apps plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Upgrade a 20GB plan to 1TB or boost your total storage to 3TB, 10TB, or 15TB, starting at US$9.99/mo per terabyte. To purchase more storage, call 800-915-9451.<br> To upgrade your existing plan, log in to your Adobe ID account and select Plans & Products > Manage plans > Switch plan. For more information, see <a href='https://account.adobe.com/plans'>Change your Creative Cloud plan.</a>"
+      }
+    }
+  ]
+},
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.adobe.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Adobe Creative Cloud",
+      "item": "https://www.adobe.com/creativecloud.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Photography",
+      "item": "https://www.adobe.com/creativecloud/photography.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Compare pricing & plans"
+    }
+  ]
+}]
+
+        

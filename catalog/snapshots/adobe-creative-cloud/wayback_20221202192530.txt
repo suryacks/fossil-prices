@@ -1,0 +1,251 @@
+Adobe Creative Cloud All Apps
+Adobe Creative Cloud
+Explore
+Photo
+Graphic Design
+Illustration
+Video
+UI UX
+3D & AR
+Social Media
+Compare Plans
+Learn & Support
+Free Trial
+Buy now
+Last chance: Cyber Monday savings. Get over 25% off.
+Save big on the ultimate creative toolkit with Photoshop, Illustrator, Premiere Pro, Acrobat Pro, and more. Ends Dec 4. First year only.
+See terms.
+Save now
+Here’s what’s included.
+All Apps includes
+over 20 Creative Cloud apps
+and services. So you can make amazing designs, videos, marketing materials, and more. And keep on growing creatively and building your skills.
+Photoshop
+Create gorgeous images, rich graphics, and incredible art.
+Illustrator
+Create beautiful designs, icons, and more — then use them anyplace at any size.
+Acrobat Pro
+Create, edit, sign, and manage your PDFs — quickly, easily, anywhere.
+Premiere Pro
+Create everything from social clips to feature films with the leading video editor.
+InDesign
+Create and publish books, digital magazines, eBooks, posters, and interactive PDFs.
+Adobe Express
+Quickly and easily make standout content from thousands of beautiful templates.
+Photoshop
+Create gorgeous images, rich graphics, and incredible art.
+Photoshop Lightroom
+Edit photos from anywhere you are with easy ways to adjust exposure, color, and more.
+Photoshop Lightroom Classic
+Make your best photos even better with editing tools designed for your desktop.
+Photoshop Express
+Quickly edit, collage, and retouch photos so they stand out on social and everywhere else.
+Photoshop Camera
+Amp up your photos with the intelligent camera app that suggests the best lenses and filters for you.
+Photoshop
+Create gorgeous images, rich graphics, and incredible art.
+Illustrator
+Create beautiful designs, icons, and more — then use them anyplace at any size.
+InDesign
+Create and publish books, digital magazines, eBooks, posters, and interactive PDFs.
+Acrobat Pro
+Create, edit, sign, and manage your PDFs — quickly, easily, anywhere.
+Adobe Express
+Quickly and easily make standout content from thousands of beautiful templates.
+Adobe Fonts
+Bold, italic, cursive, or all caps — find the perfect typeface for any project with 20,000+ fonts to explore.
+Premiere Pro
+Create everything from social clips to feature films with the leading video editor.
+After Effects
+Easily add titles, transitions, and more to your movies with the visual effects and motion graphics app the pros use.
+Audition
+Create, mix, and add sound effects to your movies, social posts, and podcasts.
+Animate
+Design animations for cartoons, banners, games, and the web.
+Character Animator
+Use your expressions and movements to bring your characters to life in real time.
+Media Encoder
+Easily encode audio and video in whatever format you need.
+Photoshop
+Create gorgeous images, rich graphics, and incredible art.
+Illustrator
+Create beautiful designs, icons, and more — then use them anyplace at any size.
+InDesign
+Create and publish books, digital magazines, eBooks, posters, and interactive PDFs.
+Acrobat Pro
+Create, edit, sign, and manage your PDFs — quickly, easily, anywhere.
+Premiere Pro
+Create everything from social clips to feature films with the leading video editor.
+Adobe Express
+Quickly and easily make standout content from thousands of beautiful templates.
+Adobe Fonts
+Bold, italic, cursive, or all caps — find the perfect typeface for any project with 20,000+ fonts to explore.
+CC Libraries
+Gather and share logos, images, and brand elements.
+Behance
+Show your stuff and see what others in the community are doing.
+Adobe Portfolio
+Design your own websites in minutes.
+stickypromobar
+stickypromobar
+Creative Cloud All Apps
+Buy now
+Free Trial
+Free Trial
+Michelle Phan
+Michelle Phan
+cc-see-whats-included
+cc-see-whats-included
+Language Navigation
+Language Navigation
+Choose your region
+Selecting a region changes the language and/or content on Adobe.com.
+Americas
+Argentina
+Brasil
+Canada - English
+Canada - Français
+Chile
+Colombia
+Latinoamérica
+México
+Perú
+United States
+Europe, Middle East and Africa
+Africa - English
+Belgique - Français
+Belgium - English
+België - Nederlands
+Cyprus - English
+Danmark
+Deutschland
+Eesti
+España
+France
+Greece - English
+Ireland
+Israel - English
+Italia
+Latvija
+Lietuva
+Luxembourg - Deutsch
+Luxembourg - English
+Luxembourg - Français
+Magyarország
+Malta - English
+Middle East and North Africa - English
+Nederland
+Norge
+Polska
+Portugal
+România
+Saudi Arabia - English
+Schweiz
+Slovenija
+Slovensko
+Suisse
+Suomi
+Sverige
+Svizzera
+Türkiye
+United Arab Emirates - English
+United Kingdom
+Österreich
+Česká republika
+България
+Россия
+Україна
+ישראל - עברית
+الإمارات العربية المتحدة
+الشرق الأوسط وشمال أفريقيا - اللغة العربية
+المملكة العربية السعودية
+Asia Pacific
+Australia
+Hong Kong S.A.R. of China
+India
+Indonesia
+Indonesia - English
+Malaysia
+Malaysia - English
+New Zealand
+Philippines - English
+Pilipinas
+Singapore
+Thailand - English
+Vietnam - English
+Việt Nam
+भारत
+ประเทศไทย
+中国
+中國香港特別行政區
+台灣地區
+日本
+한국
+promo-modal-text-image
+promo-modal-text-image
+Last chance: Cyber Monday savings. Get over 25% off.
+Save big on Creative Cloud All Apps, the ultimate creative toolkit with Photoshop, Illustrator, Premiere Pro, Acrobat Pro, and more. Ends Dec 4.
+US$54.99/mo
+US$39.99/mo
+. First year only.
+See terms.
+Save now
+
+=== JSON BLOBS ===
+
+            [{
+  "@context": "https://schema.org/",
+  "@type": "FAQPage",
+  "inlanguage":"en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is included in the Adobe Creative Cloud All Apps plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Creative Cloud All Apps plan has 20+ creative apps, including Photoshop, Illustrator, Premiere Pro, After Effects, InDesign, and Acrobat. You also get templates, cloud storage, and thousands of Adobe Fonts.<a href='https://www.adobe.com/creativecloud/plans.html'>View the full list of Creative Cloud apps and perks.</a>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the price of the Adobe Creative Cloud All Apps plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Adobe Creative Cloud All Apps plan starts at US$54.99/mo with options for monthly or annual payment plans. See which <a href='https://www.adobe.com/creativecloud/plans.html'>Creative Cloud plan</a> is right for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between buying the Adobe Creative Cloud All Apps plan and Adobe Creative Cloud single product plans, like Photoshop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Adobe Creative Cloud All Apps plan has more than 20 creative applications, including Photoshop, to grow your creative skillset. If you're considering purchasing more than two applications, the Creative Cloud All Apps plan savings add up quickly. It's the easiest way to get your favorite creative apps in one subscription at a great price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many devices can be used with Adobe Creative Cloud All Apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your subscription lets you activate each of the 20+ Creative Cloud apps across desktop, mobile, and web on up to two devices (or virtual machines) at a time, but you may not use the <a href='https://helpx.adobe.com/download-install/using/install-apps-number-of-computers.html'>same app</a> on the two devices simultaneously."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will all the apps in Creative Cloud All Apps download at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You control which of the 20+ Creative Cloud apps you download, when you download each one, and which devices you install them on. <br> Start your Creative Cloud downloads by installing the Creative Cloud Desktop app or by <a href='https://creativecloud.adobe.com/'>logging into Creative Cloud home</a> on the web. You can install the mobile app from your app store. From the login screen you'll be able to download your Creative Cloud apps for desktop, web, and mobile. Use your Creative Cloud app to keep programs up to date, manage your cloud documents, sync files, access and search your libraries, find fonts, learn new skills, and more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the system requirements for Creative Cloud All Apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe partners with hardware and software providers to take advantage of the most current and up-to-date technologies for mobile devices, desktops, and web browsers. Apps in the Creative Cloud All Apps plan work with the latest operating systems for macOS, Windows, iOS, and Android, and two prior versions. View the <a href='https://helpx.adobe.com/creative-cloud/system-requirements.html'>system requirements.</a>"
+      }
+    }
+  ]
+}]
+        

@@ -1,10 +1,7 @@
-Unsupported client – Canva
-Please update your browser
-It seems you are using an old or unsupported browser. To continue enjoying Canva, please update to a recent version of one of the following browsers:
-Chrome
-Firefox
-Safari
-(macOS only)
-Edge
-Alternatively click here to get Canva for Android or iOS.
-Or click here to learn more about Canva.
+429 Too Many Requests
+Too many requests
+Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the performance of the Wayback Machine.
+We recognize this might be a false positive designation, that you might be a normal human and browser just trying to use our service. We apologize if that is the case.
+Please know we are actively working to provide better service to humans and block high-volume robotic traffic that is overloading our systems. We wish that was an easier task.
+Please email info@archive.org with your OS/Browser and external IP address and the code H2 if you would like us to look into this further.
+If you would like us to look into this further, please email info@archive.org with your OS/Browser and this reference:

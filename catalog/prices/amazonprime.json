@@ -1,0 +1,177 @@
+{
+  "product": "Amazon Prime",
+  "slug": "amazonprime",
+  "category": "streaming",
+  "aliases": [
+    "Amazon Prime",
+    "Prime",
+    "Prime membership",
+    "Prime Student",
+    "Prime for Young Adults",
+    "Prime Access"
+  ],
+  "domains": [
+    "amazon.com"
+  ],
+  "pricing_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/amazonprime/current.html",
+    "snapshot_txt": "catalog/snapshots/amazonprime/current.txt",
+    "fetched_at": "2026-12-05T17:25:00Z",
+    "fetch_method": "help-page",
+    "source_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+    "plans": [
+      {
+        "plan": "Amazon Prime",
+        "plan_aliases": [
+          "Prime",
+          "Prime monthly"
+        ],
+        "period": "month",
+        "price_usd": 14.99,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "$14.99 per month\n*   $139 per year",
+        "verified": true
+      },
+      {
+        "plan": "Amazon Prime",
+        "plan_aliases": [
+          "Prime",
+          "Prime annual"
+        ],
+        "period": "year",
+        "price_usd": 139.0,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "$139 per year",
+        "verified": true
+      },
+      {
+        "plan": "Prime for Young Adults",
+        "plan_aliases": [
+          "Prime Student",
+          "Young Adult",
+          "Student"
+        ],
+        "period": "month",
+        "price_usd": 7.49,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "$7.49 per month",
+        "verified": true
+      },
+      {
+        "plan": "Prime for Young Adults",
+        "plan_aliases": [
+          "Prime Student",
+          "Young Adult",
+          "Student"
+        ],
+        "period": "year",
+        "price_usd": 69.0,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "$69 per year",
+        "verified": true
+      },
+      {
+        "plan": "Prime Access",
+        "plan_aliases": [
+          "Prime EBT",
+          "Prime discounted (government assistance)"
+        ],
+        "period": "month",
+        "price_usd": 6.99,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "verify your eligibility to pay $6.99 per month",
+        "verified": true
+      },
+      {
+        "plan": "Prime Video (standalone)",
+        "plan_aliases": [
+          "Prime Video membership"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "Prime Video membership is $8.99 per month",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Amazon Prime",
+      "period": "month",
+      "price_usd": 12.99,
+      "first_seen": "2022-01-29",
+      "last_seen": "2022-02-13",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220129205533/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+        "https://web.archive.org/web/20220213042715/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+      ],
+      "snapshot_txt": "catalog/snapshots/amazonprime/wayback_20220129205533.txt",
+      "evidence": "Amazon Prime membership fees are: \n$12.99 per month",
+      "verified": true
+    },
+    {
+      "plan": "Amazon Prime",
+      "period": "year",
+      "price_usd": 119.0,
+      "first_seen": "2022-01-29",
+      "last_seen": "2022-02-13",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220129205533/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+        "https://web.archive.org/web/20220213042715/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+      ],
+      "snapshot_txt": "catalog/snapshots/amazonprime/wayback_20220129205533.txt",
+      "evidence": "Amazon Prime membership fees are: \n$12.99 per month (plus taxes)\n$119 per year",
+      "verified": true
+    },
+    {
+      "plan": "Prime for Young Adults",
+      "period": "month",
+      "price_usd": 6.49,
+      "first_seen": "2022-02-13",
+      "last_seen": "2022-02-13",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220213042715/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+      ],
+      "snapshot_txt": "catalog/snapshots/amazonprime/wayback_20220213042715.txt",
+      "evidence": "Current Amazon Prime Student membership pricing (visit \nwww.amazon.com/joinstudent\n): \n$6.49 per month",
+      "verified": true
+    },
+    {
+      "plan": "Prime for Young Adults",
+      "period": "year",
+      "price_usd": 59.0,
+      "first_seen": "2022-02-13",
+      "last_seen": "2022-02-13",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220213042715/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+      ],
+      "snapshot_txt": "catalog/snapshots/amazonprime/wayback_20220213042715.txt",
+      "evidence": "Current Amazon Prime Student membership pricing (visit \nwww.amazon.com/joinstudent\n): \n$6.49 per month\n$59 per year",
+      "verified": true
+    },
+    {
+      "plan": "Prime Access",
+      "period": "month",
+      "price_usd": 5.99,
+      "first_seen": "2022-01-29",
+      "last_seen": "2022-02-13",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220129205533/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+        "https://web.archive.org/web/20220213042715/https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+      ],
+      "snapshot_txt": "catalog/snapshots/amazonprime/wayback_20220129205533.txt",
+      "evidence": "government assistance recipients can get a Prime membership discount. Visit \namazon.com/qualify\n and verify your eligibility to pay $5.99 per month",
+      "verified": true
+    }
+  ],
+  "notes": "amazon.com throttles direct curl (current_main.txt holds the throttle message), so the official help page 'The Amazon Prime Membership Fee' and https://www.amazon.com/amazonprime were rendered through r.jina.ai: current.txt = help page text with the amazonprime page text appended; current.html = r.jina.ai HTML rendering of the help page. The help page also lists 'Prime Shipping Only Plan (Invitation only) $14.99 per month' (not included). Prime Video standalone membership is $8.99/month (ads status not stated on this page). Prime Student was renamed Prime for Young Adults; history is labelled with the current name. US price increase: old prices seen in Wayback snapshots 2022-01-29 and 2022-02-13 (the 2022-01-29 page words them as Amazon Prime membership fees are), last seen 2022-02-13, new prices first seen 2022-03-14 (a CDX query for 2022-02-14..03-13 returned no snapshots to narrow it). Before: Prime $12.99/month and $119/year; Student $6.49/month and $59/year; Prime Access $5.99/month. Student prices first appear on the page in the 2022-02-13 snapshot. No other changes in snapshots through 2026-11-13 (2025-12, 2026-03, 2026-04 and 2026-06 snapshots had no price text; 2024-08 snapshot failed to fetch). wayback_20210930170509.* is an extra pre-2022 snapshot, not used. Prices before tax."
+}

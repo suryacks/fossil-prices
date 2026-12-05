@@ -1,0 +1,40 @@
+Adobe Photoshop pricing & membership plans | Adobe
+https://main--cc--adobecom.hlx.page/cc-shared/assets/img/product-icons/svg/photoshop.svg | Photoshop
+{{photoshop}}
+Compare {{photoshop}} plans.
+Get {{photoshop}} by itself or as part of a multi-app plan. The choice is yours.
+style
+static links
+background
+{{individuals}}
+{{students-and-teachers}}
+{{teams}}
+active tab
+1
+id
+mini-compare-plans
+https://main-cc-adobecom.hlx.page/cc-shared/fragments/merch/products/photoshop/compare-plans/table/individual/default
+tab
+mini-compare-plans, 1
+style
+two merch cards, center
+background
+https://main-cc-adobecom.hlx.page/cc-shared/fragments/merch/products/photoshop/compare-plans/table/edu/default
+tab
+mini-compare-plans, 2
+style
+two merch cards, center
+background
+https://main--cc--adobecom.hlx.page/cc-shared/fragments/merch/products/photoshop/compare-plans/table/business/default
+tab
+mini-compare-plans, 3
+style
+two merch cards, center
+background
+https://main--cc--adobecom.hlx.page/cc-shared/fragments/products/photoshop/photoshop-plans-faq
+style
+xl spacing, static links
+{{home}}
+{{adobe-cc}}
+{{adobe-photoshop}}
+Compare plans and pricing

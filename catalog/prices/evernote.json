@@ -1,0 +1,125 @@
+{
+  "product": "Evernote",
+  "slug": "evernote",
+  "category": "productivity_storage",
+  "aliases": [
+    "Evernote",
+    "Evernote Starter",
+    "Evernote Advanced",
+    "Evernote Personal",
+    "Evernote Professional"
+  ],
+  "domains": [
+    "evernote.com"
+  ],
+  "pricing_url": "https://evernote.com/compare-plans",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/evernote/current.html",
+    "snapshot_txt": "catalog/snapshots/evernote/current_jina.txt",
+    "fetched_at": "2026-12-05T17:40:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://evernote.com/compare-plans",
+    "plans": [
+      {
+        "plan": "Evernote Free",
+        "plan_aliases": [
+          "Free"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "$0",
+        "verified": true
+      },
+      {
+        "plan": "Evernote Starter",
+        "plan_aliases": [
+          "Starter",
+          "Personal"
+        ],
+        "period": "year",
+        "price_usd": 99.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Starter\n\n$8.25/ month\n\nPay $99.00 / year",
+        "verified": true
+      },
+      {
+        "plan": "Evernote Advanced",
+        "plan_aliases": [
+          "Advanced",
+          "Professional"
+        ],
+        "period": "year",
+        "price_usd": 249.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Advanced\n\n$20.83/ month\n\nPay $249.99 / year",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Evernote Personal",
+      "period": "year",
+      "price_usd": 129.99,
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-07-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001071906/https://evernote.com/compare-plans",
+        "https://web.archive.org/web/20240701034852/https://evernote.com/compare-plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/evernote/wayback_20231001071906.txt",
+      "evidence": "Personal\n$\n14.99\n$\n10.83\n / \nMonth\nPay\n$\n129.99",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Evernote Personal",
+      "period": "month",
+      "price_usd": 14.99,
+      "first_seen": "2023-10-01",
+      "last_seen": "2023-10-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001071906/https://evernote.com/compare-plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/evernote/wayback_20231001071906.txt",
+      "evidence": "Personal\n$\n14.99",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Evernote Professional",
+      "period": "year",
+      "price_usd": 169.99,
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-07-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001071906/https://evernote.com/compare-plans",
+        "https://web.archive.org/web/20240701034852/https://evernote.com/compare-plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/evernote/wayback_20231001071906.txt",
+      "evidence": "Professional\n$\n17.99\n$\n14.17\n / \nMonth\nPay\n$\n169.99",
+      "verified": true,
+      "retired": true
+    },
+    {
+      "plan": "Evernote Professional",
+      "period": "month",
+      "price_usd": 17.99,
+      "first_seen": "2023-10-01",
+      "last_seen": "2023-10-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001071906/https://evernote.com/compare-plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/evernote/wayback_20231001071906.txt",
+      "evidence": "Professional\n$\n17.99",
+      "verified": true,
+      "retired": true
+    }
+  ],
+  "notes": "Plain curl text (current.txt) has no prices (JS-rendered); prices come from the r.jina.ai rendering saved as current_jina.txt (snapshot_txt points there). Page shows yearly billing only ($8.25/month = $99.00/year Starter; $20.83/month = $249.99/year Advanced); monthly-billing prices are not shown, so no period=month entries for paid plans. Teams/Enterprise ('from $10/ month / seat', talk to sales) excluded. Free plan evidence is the bare '$0'. History: quarterly Wayback snapshots of https://evernote.com/compare-plans 2022-01..2026-10. Prices are rendered client-side, so most snapshots (2022-01..2023-07 and 2024-10 onward) contain no price text; only 2023-10..2024-07 show prices. In those, the individual plans were Personal ($14.99/month or $129.99/year) and Professional ($17.99/month or $169.99/year); monthly prices appear only in the 2023-10 snapshot. Both plan names are gone from the current page (now Starter $99.00/year and Advanced $249.99/year), so they are recorded as retired. Teams at $249.99/year (2024) is a business plan and was not recorded. The 2022 snapshots mention a promo ('Save 50% on Personal') but no readable prices. Attempts to render archived pages through r.jina.ai were refused (rate limit), so the rename/price-change date between 2024-07 and today is not bracketed."
+}

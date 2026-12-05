@@ -1,0 +1,52 @@
+Compare pricing & plans | Adobe Creative Cloud Photography Plan
+Not sure which apps are best for you?
+Take a minute. We'll help you figure it out.
+Get started
+Compare plans and pricing to find the one that’s right for you.
+https://main--cc--adobecom.hlx.page/cc-shared/assets/img/product-icons/svg/lightroom.svg | {{lightroom}}
+{{lightroom-1tb}}
+PRICE - ABM - Lightroom plan with 1TB
+{{small-tax-incl-label}}
+Edit photos that look just the way you want, anywhere you are.
+CTA {{buy-now}}
+CTA {{free-trial}}
+https://main--cc--adobecom.hlx.page/cc-shared/assets/img/product-icons/svg/lightroom.svg | {{lightroom}}
+https://main--cc--adobecom.hlx.page/cc-shared/assets/img/product-icons/svg/photoshop.svg | Photoshop
+Photography (1TB)
+PRICE - ABM - Creative Cloud Photography plan with 1TB
+{{small-tax-incl-label}}
+Get both {{lightroom}} and Photoshop plus 1TB of cloud storage
+CTA {{buy-now}}
+CTA {{free-trial}}
+https://main--cc--adobecom.hlx.page/cc-shared/assets/img/product-icons/svg/creative-cloud.svg | Creative Cloud
+{{creative-cloud-pro}}
+PRICE - ABM - Creative Cloud All Apps 100GB
+{{small-tax-incl-label}}
+20+ creative apps, including {{lightroom}}, plus {{adobe-firefly}} creative AI for images, video, and audio.
+CTA {{buy-now}}
+CTA {{free-trial}}
+ADDON-PRICING-AFTER
+{{annual-paid-monthly}}
+{{annual-paid-monthly}}
+{{annual-paid-monthly}}
+{{lightroom}}
+Edit photos on any device with cloud storage, and enjoy easy-to-use sliders, presets, and in-app tutorials.
+{{lightroom-classic}}
+Edit and store your images on desktop.
+Photoshop on desktop
+Transform your photos for social posts, banners, beautiful websites, and more.
+Photoshop on iPad
+Create gorgeous images and graphics with many of the same features you use on desktop.
+{{lightroom}} for mobile
+Capture, edit, and organize your photos on the go with the power of {{lightroom}} in a mobile app.
+{{lightroom}} for web
+Edit, organize, and share your photos with the power of {{lightroom}} in a browser.
+Adobe Portfolio
+Build your own website and share your best work.
+Cloud photo storage
+1TB
+1TB
+100GB
+style
+l spacing, static-links, l-button
+https://main--cc--adobecom.hlx.page/cc-shared/fragments/creativecloud/photography/compare-plans/faqs

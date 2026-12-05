@@ -69,6 +69,191 @@
     "snapshot_html": "catalog/snapshots/spotify/current.html",
     "snapshot_txt": "catalog/snapshots/spotify/current.txt"
   },
-  "history": [],
-  "notes": "Intro offers: Individual $0 for 3 months, Student $0 for 1 month (new Premium users only; offer ends Dec 31, 2026). Audiobooks Access plan listed without a price in the snapshot (omitted). Free ad-supported tier exists (no price). History pending (Wayback Machine refusing connections from this IP)."
+  "history": [
+    {
+      "plan": "Premium Individual",
+      "period": "month",
+      "price_usd": 9.99,
+      "evidence": "Individual\n$9.99/month after offer period",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101162340/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20220401101952/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20220701151739/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20221001212439/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230101025050/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230401135022/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230702222748/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20220101162340.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Duo",
+      "period": "month",
+      "price_usd": 12.99,
+      "evidence": "Duo\n$12.99/month after offer period",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101162340/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20220401101952/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20220701151739/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20221001212439/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230101025050/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230401135022/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230702222748/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20220101162340.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Family",
+      "period": "month",
+      "price_usd": 15.99,
+      "evidence": "Family\n$15.99/month after offer period",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101162340/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20220401101952/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20221001212439/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230401135022/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230702222748/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20220101162340.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Student",
+      "period": "month",
+      "price_usd": 4.99,
+      "evidence": "Student\n$4.99/month after offer period",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101162340/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20230702222748/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20220101162340.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Individual",
+      "period": "month",
+      "price_usd": 10.99,
+      "evidence": "Free for 1 month, then $10.99 per month after.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001191229/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240101180833/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240402084240/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20231001191229.txt",
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-04-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Duo",
+      "period": "month",
+      "price_usd": 14.99,
+      "evidence": "Free for 1 month, then $14.99 per month after.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001191229/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240101180833/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240402084240/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20231001191229.txt",
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-04-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Family",
+      "period": "month",
+      "price_usd": 16.99,
+      "evidence": "Free for 1 month, then $16.99 per month after.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001191229/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240101180833/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240402084240/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20231001191229.txt",
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-04-02",
+      "verified": true
+    },
+    {
+      "plan": "Premium Student",
+      "period": "month",
+      "price_usd": 5.99,
+      "evidence": "Free for 1 month, then $5.99 per month after.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001191229/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240402084240/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20240701190423/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20241001054212/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250401021959/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250705202917/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20251001050641/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20231001191229.txt",
+      "first_seen": "2023-10-01",
+      "last_seen": "2025-10-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Individual",
+      "period": "month",
+      "price_usd": 11.99,
+      "evidence": "$11.99 / month after",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240701190423/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20241001054212/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250401021959/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250705202917/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20251001050641/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20240701190423.txt",
+      "first_seen": "2024-07-01",
+      "last_seen": "2025-10-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Duo",
+      "period": "month",
+      "price_usd": 16.99,
+      "evidence": "Duo\n$16.99 / month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240701190423/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20241001054212/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250401021959/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250705202917/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20251001050641/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20240701190423.txt",
+      "first_seen": "2024-07-01",
+      "last_seen": "2025-10-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Family",
+      "period": "month",
+      "price_usd": 19.99,
+      "evidence": "Family\n$19.99 / month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240701190423/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20241001054212/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250401021959/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20250705202917/https://www.spotify.com/us/premium/",
+        "https://web.archive.org/web/20251001050641/https://www.spotify.com/us/premium/"
+      ],
+      "snapshot_txt": "catalog/snapshots/spotify/wayback_20240701190423.txt",
+      "first_seen": "2024-07-01",
+      "last_seen": "2025-10-01",
+      "verified": true
+    }
+  ],
+  "notes": "Intro offers: Individual $0 for 3 months, Student $0 for 1 month (new Premium users only; offer ends Dec 31, 2026). Audiobooks Access is listed today without a price ($9.99 / month in 2024-2025 snapshots; not recorded as history because there is no current price to compare). Free ad-supported tier exists. History from monthly Wayback captures of the same URL sampled every 3 months; brackets: 2023 rise between 2023-07-02 and 2023-10-01, 2024 rise (Individual/Duo/Family) between 2024-04-02 and 2024-07-01, 2026 rise (all four plans) between 2025-10-01 and 2026-04-02 (2025-01 and 2026-01 captures were empty shells). Bisection inside these windows was queued but may not have completed."
 }

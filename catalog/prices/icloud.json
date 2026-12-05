@@ -1,0 +1,87 @@
+{
+  "product": "iCloud+",
+  "slug": "icloud",
+  "category": "productivity_storage",
+  "aliases": [
+    "iCloud+",
+    "iCloud",
+    "iCloud storage"
+  ],
+  "domains": [
+    "apple.com",
+    "support.apple.com"
+  ],
+  "pricing_url": "https://support.apple.com/en-us/108047",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/icloud/current.html",
+    "snapshot_txt": "catalog/snapshots/icloud/current.txt",
+    "fetched_at": "2026-12-05T17:35:00Z",
+    "fetch_method": "help-page",
+    "source_url": "https://support.apple.com/en-us/108047",
+    "plans": [
+      {
+        "plan": "iCloud+ 50 GB",
+        "plan_aliases": [
+          "50 GB"
+        ],
+        "period": "month",
+        "price_usd": 0.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "United States\n4\n (USD)\n$0.99\n$2.99\n$9.99\n$29.99\n$59.99",
+        "verified": true
+      },
+      {
+        "plan": "iCloud+ 200 GB",
+        "plan_aliases": [
+          "200 GB"
+        ],
+        "period": "month",
+        "price_usd": 2.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "United States\n4\n (USD)\n$0.99\n$2.99\n$9.99\n$29.99\n$59.99",
+        "verified": true
+      },
+      {
+        "plan": "iCloud+ 2 TB",
+        "plan_aliases": [
+          "2 TB"
+        ],
+        "period": "month",
+        "price_usd": 9.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "United States\n4\n (USD)\n$0.99\n$2.99\n$9.99\n$29.99\n$59.99",
+        "verified": true
+      },
+      {
+        "plan": "iCloud+ 6 TB",
+        "plan_aliases": [
+          "6 TB"
+        ],
+        "period": "month",
+        "price_usd": 29.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "United States\n4\n (USD)\n$0.99\n$2.99\n$9.99\n$29.99\n$59.99",
+        "verified": true
+      },
+      {
+        "plan": "iCloud+ 12 TB",
+        "plan_aliases": [
+          "12 TB"
+        ],
+        "period": "month",
+        "price_usd": 59.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "United States\n4\n (USD)\n$0.99\n$2.99\n$9.99\n$29.99\n$59.99",
+        "verified": true
+      }
+    ]
+  },
+  "history": [],
+  "notes": "Source is Apple's official support page 'iCloud+ plans and pricing' (country table). All five US prices share one evidence string: the United States row of the table (the '4' after the country name is a footnote marker). Monthly plans only (Apple sells iCloud+ monthly). Family Sharing lets up to 6 people share a plan (seats=6, from Apple policy, not stated in the evidence row). History: checked 21 quarterly Wayback snapshots of the US row (old URL https://support.apple.com/en-us/HT201238 2022-01..2024-04, current URL 108047 2024-07..2026-10). US prices were unchanged throughout: 50GB $0.99, 200GB $2.99, 2TB $9.99; 6TB $29.99 and 12TB $59.99 first appear in the 2023-10-04 snapshot at the current prices. So history is empty by rule (only differing prices are recorded)."
+}

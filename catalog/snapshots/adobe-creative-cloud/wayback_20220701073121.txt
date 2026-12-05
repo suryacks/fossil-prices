@@ -1,0 +1,172 @@
+Adobe Creative Cloud All Apps
+Adobe Creative Cloud
+Explore
+Photo
+Graphic Design
+Illustration
+Video
+UI UX
+3D & AR
+Social Media
+Compare Plans
+Learn & Support
+Free Trial
+Buy now
+Creative Cloud All Apps
+One creative toolkit. Endless possibilities.
+For beginners and experts alike, get the tools you need for all kinds of creative work, including 20+ apps, fonts, templates, and more. Only
+US$54.99/mo
+.
+Start free trial
+Buy now
+“If it wasn’t for Creative Cloud, I don’t think I’d be here … I feel like I can create anything with it. And in a way I did with everything I’ve created up to this point, my businesses, my content, my career.”
+– Michelle Phan, Creator
+Play the video
+Free Trial
+Free Trial
+Michelle Phan
+Michelle Phan
+cc-see-whats-included
+cc-see-whats-included
+Language Navigation
+Language Navigation
+Choose your region
+Selecting a region changes the language and/or content on Adobe.com.
+Americas
+Argentina
+Brasil
+Canada - English
+Canada - Français
+Chile
+Colombia
+Latinoamérica
+México
+Perú
+United States
+Europe, Middle East and Africa
+Africa - English
+Belgique - Français
+Belgium - English
+België - Nederlands
+Cyprus - English
+Danmark
+Deutschland
+Eesti
+España
+France
+Greece - English
+Ireland
+Israel - English
+Italia
+Latvija
+Lietuva
+Luxembourg - Deutsch
+Luxembourg - English
+Luxembourg - Français
+Magyarország
+Malta - English
+Middle East and North Africa - English
+Nederland
+Norge
+Polska
+Portugal
+România
+Saudi Arabia - English
+Schweiz
+Slovenija
+Slovensko
+Suisse
+Suomi
+Sverige
+Svizzera
+Türkiye
+United Arab Emirates - English
+United Kingdom
+Österreich
+Česká republika
+България
+Россия
+Україна
+ישראל - עברית
+الإمارات العربية المتحدة
+الشرق الأوسط وشمال أفريقيا - اللغة العربية
+المملكة العربية السعودية
+Asia Pacific
+Australia
+Hong Kong S.A.R. of China
+India
+Indonesia - English
+Malaysia - English
+New Zealand
+Philippines - English
+Southeast Asia (Includes Indonesia, Malaysia, Philippines, and Vietnam) - English
+Thailand - English
+Vietnam - English
+ประเทศไทย
+中国
+中國香港特別行政區
+台灣地區
+日本
+한국
+Singapore
+Free Trial
+Free Trial
+
+=== JSON BLOBS ===
+
+            [{
+  "@context": "https://schema.org/",
+  "@type": "FAQPage",
+  "inlanguage":"en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is included in the Adobe Creative Cloud All Apps plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Creative Cloud All Apps plan has 20+ creative apps, including Photoshop, Illustrator, Premiere Pro, After Effects, InDesign, and Acrobat. You also get templates, cloud storage, and thousands of Adobe Fonts.<a href='https://www.adobe.com/creativecloud/plans.html'>View the full list of Creative Cloud apps and perks.</a>"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the price of the Adobe Creative Cloud All Apps plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Adobe Creative Cloud All Apps plan starts at US$54.99/mo with options for monthly or annual payment plans. See which <a href='https://www.adobe.com/creativecloud/plans.html'>Creative Cloud plan</a> is right for you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between buying the Adobe Creative Cloud All Apps plan and Adobe Creative Cloud single product plans, like Photoshop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Adobe Creative Cloud All Apps plan has more than 20 creative applications, including Photoshop, to grow your creative skillset. If you're considering purchasing more than two applications, the Creative Cloud All Apps plan savings add up quickly. It's the easiest way to get your favorite creative apps in one subscription at a great price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many devices can be used with Adobe Creative Cloud All Apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your subscription lets you activate each of the 20+ Creative Cloud apps across desktop, mobile, and web on up to two devices (or virtual machines) at a time, but you may not use the <a href='https://helpx.adobe.com/download-install/using/install-apps-number-of-computers.html'>same app</a> on the two devices simultaneously."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will all the apps in Creative Cloud All Apps download at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You control which of the 20+ Creative Cloud apps you download, when you download each one, and which devices you install them on. <br> Start your Creative Cloud downloads by installing the Creative Cloud Desktop app or by <a href='https://creativecloud.adobe.com/'>logging into Creative Cloud home</a> on the web. You can install the mobile app from your app store. From the login screen you'll be able to download your Creative Cloud apps for desktop, web, and mobile. Use your Creative Cloud app to keep programs up to date, manage your cloud documents, sync files, access and search your libraries, find fonts, learn new skills, and more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the system requirements for Creative Cloud All Apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adobe partners with hardware and software providers to take advantage of the most current and up-to-date technologies for mobile devices, desktops, and web browsers. Apps in the Creative Cloud All Apps plan work with the latest operating systems for macOS, Windows, iOS, and Android, and two prior versions. View the <a href='https://helpx.adobe.com/creative-cloud/system-requirements.html'>system requirements.</a>"
+      }
+    }
+  ]
+}]
+        

@@ -1,0 +1,267 @@
+Compare plans and get started for free | Evernote
+Evernote
+Get the app
+Download
+AI Features
+Explore
+Solutions
+Why Evernote
+Note Taking
+Self organizing
+Productivity
+Features
+Collaboration
+Web Clipper
+Advanced search
+Document scanning
+Personalization
+Tasks
+Calendar
+Ecosystem AI
+AI Transcribe
+AI Rewrite
+AI Text To Speech
+AI Meeting Note Taker
+AI Diagrams
+AI Detector
+Ecosystem Productivity
+PDF Editor
+PDF Converter
+Online Notepad
+Word Counter
+Citation Generator
+Plans
+Enterprise
+Log in
+Download
+Start for free
+AI Features
+Explore
+Why Evernote
+Note Taking
+Collaboration
+Web Clipper
+Advanced search
+Document scanning
+Personalization
+Tasks
+Calendar
+Self organizing
+Productivity
+AI Transcribe
+PDF Editor
+PDF Converter
+AI Rewrite
+AI Text To Speech
+AI Meeting Note Taker
+Online Notepad
+AI Diagrams
+AI Detector
+Word Counter
+Citation Generator
+Plans
+Enterprise
+Download
+Log in
+Which Evernote 
+is right for me?
+Compare plans
+Plan
+Free
+Start now
+Starter
+Choose
+Advanced
+Choose
+Enterprise
+Choose
+Notes
+50
+1000
+Unlimited
+Custom
+Notebooks
+1
+20
+Unlimited
+ *
+Custom
+Spaces
+5
+10
+Unlimited
+Custom
+Tags
+20
+100
+Unlimited
+Custom
+Sync across devices
+1 device
+3 devices
+Unlimited
+ *
+Custom
+Storage
+1GB
+5GB
+Unlimited
+Custom
+Apps for iOS, Android, Web, Windows, and Mac
+Core Features
+Tasks
+Add dates, set reminders, assign tasks to others
+Evernote Calendar
+Access and create events
+External calendars
+Connect your Google or Microsoft Office calendars
+1
+5
+5
+Custom
+Attachments
+Upload documents, images, and audio recordings directly to your notes
+200
+1000
+Unlimited
+Custom
+Advanced search
+Find anything in your account with Boolean, geographic, and filtered searches
+Advanced organization
+Add tags and reminders to notes
+Offline notes
+Access your notes from anywhere
+Easy sharing
+Email content into Evernote, export notes and notebooks as PDFs
+AI Features
+AI Assistant
+Search, organize, and enrich your notes from a chat.
+Semantic Search
+Find related notes based on their content.
+AI Transcribe
+Record, summaries and transcript your meetings.
+AI Edit
+Use AI to write, summarize, tidy, and translate your notes
+AI Cleanup
+Make your notes cleaner and neater. Available only on mobile.
+Integrations
+Google (Gmail, Drive, Calendar)
+Microsoft Outlook (Email, Calendar)
+Slack
+Security
+Two-factor authentication
+In-note encryption (Mac & Windows)
+Support
+Help & Learning center
+Community forum
+File a support ticket
+Enterprise
+Maintain business data ownership
+Control all the information in your account
+Centralized account administration & user management
+Access information on billing, users, and permissions
+User activity history with detailed logs
+Get complete oversight of your team's usage history
+Single Sign-On (SSO)
+Use existing credentials for a faster log in experience
+*With the exception of safeguard limits applied to ensure performance and prevent abuse.
+Frequently Asked Questions
+How long is the free trial for paid plans?
+Unless otherwise specified, free trials of Evernote last for 7 days. If you cancel before the trial ends, your credit card will not be charged
+How do I switch plans?
+To upgrade your plan from Free to Starter or Advanced:
+Go to your 
+account settings in Evernote Web
+, then click ‘Manage Subscription’ on the ‘Account Summary’ page.
+Select the plan you wish to upgrade to (Starter or Advanced).
+Enter your credit card or PayPal information and choose a billing frequency (monthly or yearly).
+To upgrade your plan from Starter to Advanced:
+Go to your 
+account settings in Evernote Web
+, then click ‘Evernote Starter’ at the top of the ‘Account Summary’ page.
+Select the Advanced plan.
+Enter your credit card or PayPal information and choose a billing frequency (monthly or yearly).
+The process for downgrading your plan to Free depends on your payment method. For detailed instructions, please see 
+this Help & Learning article
+.
+Note: If you are subscribed to Evernote through iTunes or Google Play, you will need to manage your subscription through them.
+How do I change my payment method?
+To change your payment method:
+Go to your 
+account settings in Evernote Web
+, then click ‘Billing’ on the left side of the page.
+Click ‘Update’ next to your existing payment method.
+Enter your new credit card or PayPal information.
+Click 'Update.'
+Note: If you subscribed to Evernote through iTunes or Google Play, you will need to manage your subscription through them.
+Do you offer a student discount?
+Yes! Eligible college students can get 40% off a one-year subscription to Evernote Starter. 
+Learn more
+.
+Is there a free trial of Evernote Enterprise?
+You can try Enterprise free for 30 days. Visit our 
+Enterprise trial page
+ to get started.
+I have an Evernote account. How do I upgrade to the Enterprise plan?
+To upgrade to Enterprise, please 
+contact sales
+. They’ll be glad to get you up and running and answer any further questions you might have.
+How do I change my payment method?
+To change your payment method:
+Go to your account settings in Evernote Web, then click ‘Billing’ on the left side of the page
+Click ‘Update’ next to your existing payment method
+Enter your new credit card information
+Click ‘Update.’
+I'm a student. Should I get Evernote Enterprise for my work group?
+While you can use Evernote Enterprise with your group, our Advanced plan also features easy ways to share information with others. Visit our 
+Student Discount page
+ to see if Evernote Advanced is right for you.
+Choose a language:
+English
+Solutions
+Why Evernote
+Note taking
+Self organization
+Productivity
+Enterprise
+Students
+Compare plans
+Explore
+AI features
+Collaboration
+Web Clipper
+Advanced search
+Document scanning
+Personalization
+Calendar
+Tasks
+Integrations
+Sitemap
+Resources
+Evernote news
+Product Updates
+Release Notes
+Help & learning
+Templates
+Forum
+Find an Expert
+Developers
+Contact us
+Careers
+About Bending Spoons
+Get Started
+Sign up for free
+Log in
+Download
+Choose a language:
+English
+© 
+2026
+Bending Spoons US Inc. All rights reserved.
+Cookie Preferences
+Security
+Legal
+Privacy
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@type":"Organization","name":"Evernote","url":"https://evernote.com","logo":"https://evernote.com/images/evernote-logo-serp.png","sameAs":["https://twitter.com/evernote","https://www.facebook.com/evernote","https://www.linkedin.com/company/evernote","https://www.instagram.com/evernote"]}

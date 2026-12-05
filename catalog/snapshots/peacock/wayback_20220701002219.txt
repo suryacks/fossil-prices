@@ -1,0 +1,187 @@
+Peacock: Stream TV and Movies Online, Watch Live News and Sports
+Skip to main content
+Skip to footer
+Join Peacock
+Account
+Help
+Sign in
+Sign In
+Join Now
+Sign In
+Live Sports. News. Bingeworthy TV.
+Hundreds of Movies. Current Hits. Streaming Now.
+Enter your email to start watching
+Watch for Free
+Plans start at Free—no credit card required.
+Live Sports. News. Bingeworthy TV.
+Hundreds of Movies. Current Hits. Streaming Now.
+Enter your email to start watching
+Watch for Free
+Plans start at Free—no credit card required.
+New and Noteworthy
+Don’t let these moments fly by.
+New and Noteworthy
+The Real Housewives Ultimate Girls Trip: Ex-Wives Club
+Pack your bags for a new twist on the
+Peacock original series.
+Watch Episode 1 for Free
+WWE Money in the Bank
+High-risk, high-reward. LIVE Saturday, July 2 at 8pm ET.
+Get Premium
+Downton Abbey: A New Era
+The legacy continues. Streaming now.
+Get Premium
+The Real Housewives Ultimate
+Girls Trip: Ex-Wives Club
+Pack your bags for a new twist on the Peacock
+original series.
+Watch Episode 1 for Free
+Downton Abbey: A New Era
+The legacy continues. Streaming now.
+Get Premium
+WWE Money in the Bank
+High-risk, high-reward. LIVE Saturday, July 2 at 8pm ET.
+Get Premium
+A Plan for Everyone. Pick Yours.
+Change plans anytime.
+A Plan For Everyone.
+Pick Yours.
+Free
+Limited Ads
+Watch Free
+Premium
+Limited Ads
+$4.99/mo.
+Plus
+Ad-Free*
+$9.99/mo.
+Watch 40,000+ hours of hit movies, TV shows, and more.
+Enjoy 50+ always-on  channels.
+Unlock all 60,000+ hours of hit movies, TV shows, and more.
+All our live sports and events, including Premier League, WWE, Sunday Night Football, and MLB Sunday Leadoff.
+Next-day access to current NBC and Bravo hits.
+Download and watch select titles offline.
+Watch ad-free.*
+*Due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a few shows and movies).
+Watch 40,000+ hours of hit movies, TV shows, and more.
+Enjoy 50+ always-on channels.
+Unlock all 60,000+ hours of hit movies, TV shows, and more.
+All our live sports and events, including Premier League, WWE, Sunday Night Football, and MLB Sunday Leadoff.
+Next-day access to current NBC and Bravo hits.
+Download and watch select titles offline.
+Watch ad-free.*
+*Due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a few shows and movies).
+Premium
+$4.99/mo.
+Free
+Watch Free
+Plus
+$9.99/mo.
+Premium
+$4.99/mo.
+Free
+Watch Free
+Plus
+$9.99/mo.
+Fun for the Whole Flock
+Popular
+Originals
+Movies
+Family
+Enter your email to start watching
+Watch for Free
+See What It’s Like to Peacock.
+Watch on your favorite devices. Share with friends and family.
+See What It’s Like
+to Peacock.
+Questions?
+Is Peacock really available for free?
+Yes, Peacock is really free! No credit card required. You just need an email address and password to sign up to access thousands of hours of great entertainment instantly. Once you're signed up, you can start watching Peacock right away. No strings attached. No expiring trial period. It's just free.
+What is Peacock Premium?
+Peacock Premium is a paid plan that unlocks everything on Peacock. In addition to Peacock Premium, we also have an ad-free* plan called Peacock Premium Plus. You can subscribe to either plan on a monthly or annual basis. (Prepaying for an annual plan saves you 17% per year compared to a monthly plan.)
+*Please note: due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a limited number of shows and movies).
+What can I watch with Peacock vs. Peacock Premium?
+With Peacock, you can stream hundreds of hit movies, iconic TV shows, current NBC hits, and Peacock Channels 24/7, plus daily live news, late night, and pop culture to satisfy your FOMO. You’ll also get access to live sports, kids’ movies and shows, hit Spanish-language TV shows and news from Telemundo—all for free.
+With Peacock Premium, you can unlock full seasons of hit shows and exclusive Peacock Original series; next-day airings of current NBC, Bravo, and Telemundo hits; can't-miss live sports like Premier League; and every movie and show available on Peacock. There is always something new to discover with Peacock Premium.
+To watch Peacock without ads* or download select shows and movies to watch offline on your mobile device, upgrade to Peacock Premium Plus.
+*Please note: due to streaming rights, a small amount of programming will still contain ads (Peacock channels, events, and a limited number of shows and movies).
+What devices does Peacock support?
+You can enjoy Peacock on a variety of devices.
+TV
+Android TV, Apple TV, COX, Fire TV, LG TV, Hisense VIDAA,
+Roku
+, Samsung, Vizio
+, Xfinity
+Computer
+Chrome OS, macOS, Windows PC
+Mobile & Tablet
+Android Phones & Tablets, Fire Tablet, iPhone and iPad
+Game Consoles
+PlayStation, Xbox
+View a list of all supported devices here
+.
+BROWSE
+TV Shows
+Movies
+News
+Latino
+Kids
+Sports
+Channels
+Sitemap
+SPORTS
+Sunday Night Football
+WWE
+MLB Sunday Leadoff
+Golf
+Pro Motocross
+IndyCar
+Horse Racing
+All Sports
+COLLECTIONS
+What to Watch
+Bravo Hub
+Must-See Movies
+WWE Hub
+Free on Peacock
+New on Peacock
+Leaving Soon
+Best TV Shows to Binge
+PEACOCK ORIGINALS
+Love Island
+The Resort
+Rutherford Falls
+Queer as Folk
+Girls5eva
+The Real Housewives Ultimate Girls Trip: Ex-Wives Club
+Below Deck Down Under
+All Peacock Originals
+TRENDING
+Downton Abbey: A New Era
+Macy's 4th of July Fireworks Spectacular
+The Northman
+Ambulance
+Yellowstone
+Saturday Night Live
+The Office
+Modern Family
+ABOUT
+Compare Plans
+Closed Captioning
+Account
+Cox Customers
+Spectrum Customers
+Xfinity Customers
+Apple App Store
+Google Play Store
+Terms of Use
+Privacy Policy
+Do Not Sell My Personal Information
+CA Notice
+Ad Choices
+Advertise with Us
+Help
+Peacock © Peacock TV LLC. All other programs and/or marks are the property of their respective owners. All rights reserved.
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@type":"Organization","name":"Peacock","legalName":"Peacock TV LLC","url":"https://www.peacocktv.com/","logo":"https://www.peacocktv.com/static/peacock-toolkit/0.25.2/logo/peacock-wob.png","sameAs":["https://www.facebook.com/peacocktv","https://www.instagram.com/peacocktv","https://twitter.com/peacocktv"]}

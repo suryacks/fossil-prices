@@ -1,0 +1,52 @@
+{
+  "product": "Paramount+",
+  "slug": "paramountplus",
+  "category": "streaming",
+  "aliases": [
+    "Paramount+",
+    "Paramount Plus",
+    "Paramount+ Essential",
+    "Paramount+ Premium"
+  ],
+  "domains": [
+    "paramountplus.com"
+  ],
+  "pricing_url": "https://www.paramountplus.com/",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:07:40Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.paramountplus.com/",
+    "plans": [
+      {
+        "plan": "Paramount+ Essential",
+        "plan_aliases": [
+          "Essential"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": 3,
+        "with_ads": true,
+        "evidence": "Plans start at $8.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Paramount+ Premium",
+        "plan_aliases": [
+          "Premium",
+          "Paramount+ with SHOWTIME"
+        ],
+        "period": "month",
+        "price_usd": 13.99,
+        "seats": 3,
+        "with_ads": false,
+        "evidence": "ad free* for $13.99/month",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/paramountplus/current.html",
+    "snapshot_txt": "catalog/snapshots/paramountplus/current.txt"
+  },
+  "history": [],
+  "notes": "Annual prices sit behind a MONTHLY/ANNUAL toggle that is not in the server HTML or the Jina render, so annual plans are omitted. seats=3 from 'Stream on up to 3 devices at the same time' (page FAQ, not plan-specific). Premium is ad free except Live TV. History not collected (time; lower priority product)."
+}

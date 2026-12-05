@@ -1,0 +1,157 @@
+Plans & Pricing to Upgrade Your Cloud Storage - Google One
+menu
+One
+Overview
+Google AI
+Plans & pricing
+Sign in
+One
+Overview
+Google AI
+Plans & pricing
+Sign in
+Choose the Google One plan that's right for you
+All Google accounts come with up to 15 GB of storage, which is included as part of the total storage offered in other Google One plans. Cancel anytime. By subscribing, you agree to terms for 
+Google One
+, 
+AI credits
+, and 
+YouTube
+, which may include cooling off rights and trader details. *Age limits, language availability, system requirements, and other 
+restrictions
+ may apply. See how 
+Google handles data
+.
+Monthly
+Annual
+Save up to 
+16%
+15 GB
+check
+15 GB of storage
+Recommended
+Basic (100 GB)
+$1.99/mo
+Get started
+Share storage with up to 5 others
+check
+100 GB total storage for Google Photos, Drive & Gmail
+Premium (2 TB)
+$9.99/mo
+Get started
+Share storage with up to 5 others
+Get access to new and powerful features
+check
+2 TB total storage for Google Photos, Drive & Gmail
+check
+Gemini app with 3.1 Pro & limited access to Veo 3.1*
+check
+Flow with higher access to Veo 3.1
+check
+Whisk with Veo 3
+check
+200 monthly AI credits
+check
+NotebookLM with more access
+check
+Gemini in Gmail, Calendar & Meet
+check
+More benefits across Google
+Google AI Pro (5 TB)
+$19.99/mo
+Get started
+Share storage with up to 5 others
+Get access to new and powerful features
+check
+5 TB total storage for Google Photos, Drive & Gmail
+check
+Google Home Premium Standard
+check
+Gemini app with 3.1 Pro & limited access to Veo 3.1*
+check
+Flow with higher access to Veo 3.1
+check
+Whisk with Veo 3
+check
+1,000 monthly AI credits
+check
+NotebookLM with higher access
+check
+Gemini in Gmail, Docs, Vids & more
+check
+More benefits across Google
+Manage your plan with the Google One app
+Check your storage, explore features, and take advantage of member benefits all in one place.
+Privacy
+Terms
+About Google
+Google products
+help
+Help
+Select a language
+Select a language
+Select a language
+Afrikaans
+Bahasa Indonesia
+Bahasa Melayu
+Català
+Čeština
+Dansk
+Deutsch
+Eesti
+English
+English (United Kingdom)
+Español
+Español (Latinoamérica)
+Euskara
+Filipino
+Français
+Français (Canada)
+Galego
+Hrvatski
+Isizulu
+Íslenska
+Italiano
+Kiswahili
+Latviešu
+Lietuvių
+Magyar
+Nederlands
+Norsk
+Polski
+Português (Brasil)
+Português (Portugal)
+Română
+Slovenčina
+Slovenščina
+Suomi
+Svenska
+Tiếng Việt
+Türkçe
+Ελληνικά
+Български
+Русский
+Српски
+Українська
+‫עברית‬
+‫اردو‬
+‫العربية‬
+‫فارسی‬
+አማርኛ
+मराठी
+हिन्दी
+বাংলা
+ગુજરાતી
+தமிழ்
+తెలుగు
+ಕನ್ನಡ
+മലയാളം
+ไทย
+한국어
+中文 (香港)
+中文（简体中文）
+中文（繁體中文）
+日本語
+
+=== JSON BLOBS ===
+{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Google Account - Free 15 GB Storage", "description": "Every Google Account comes with 15 GB of free cloud storage that is shared across Google Drive, Gmail, and Google Photos. This allows you to back up important data from your phone, including photos, contacts, and messages. You can also use the storage manager to help you clean up space in your Google Account.", "serviceType": "Digital Subscription Service", "provider":{"@type": "Organization", "name": "Google One"}, "offers":{"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://one.google.com/about/plans", "availability": "https://schema.org/OnlineOnly"}},{"@type": "Service", "name": "Google One Basic", "description": "The Google One Basic plan offers 100 GB of cloud storage to use across Google Drive, Gmail, and Google Photos. It's ideal for personal use, allowing you to store photos, videos, and important documents. This plan also includes the ability to share your storage with up to 5 other people.", "serviceType": "Digital Subscription Service", "provider":{"@type": "Organization", "name": "Google One"}, "offers":{"@type": "Offer", "price": "1.99", "priceCurrency": "USD", "url": "https://one.google.com/about/plans", "availability": "https://schema.org/OnlineOnly", "priceSpecification":{"@type": "PriceSpecification", "price": "1.99", "priceCurrency": "USD", "valueAddedTaxIncluded": "false"}}},{"@type": "Service", "name": "Google One Premium", "description": "The Google One Premium plan is designed for power users and professionals, providing 2 TB of storage. In addition to the benefits of the lower-tiered plans, it includes access to Google Workspace premium features in Gmail, Docs, and Meet, as well as access to Google AI Premium tools for content generation and organization.", "serviceType": "Digital Subscription Service", "provider":{"@type": "Organization", "name": "Google One"}, "offers":{"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "url": "https://one.google.com/about/plans", "availability": "https://schema.org/OnlineOnly", "priceSpecification":{"@type": "PriceSpecification", "price": "9.99", "priceCurrency": "USD", "valueAddedTaxIncluded": "false"}}},{"@type": "Service", "name": "Google AI Pro", "description": "The Google AI Pro plan provides access to Gemini 2.5 Pro and Veo, along with 2 TB of storage. It also includes features like Flow for video creation, higher limits in Whisk for image-to-video creation, and enhanced capabilities in NotebookLM. Additionally, users get access to Gemini in applications like Gmail, Docs, and Vids.", "serviceType": "Digital Subscription Service", "provider":{"@type": "Organization", "name": "Google One"}, "offers":{"@type": "Offer", "price": "19.99", "priceCurrency": "USD", "url": "https://one.google.com/ai", "availability": "https://schema.org/OnlineOnly", "priceSpecification":{"@type": "PriceSpecification", "price": "19.99", "priceCurrency": "USD", "valueAddedTaxIncluded": "false"}}},{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Google One", "item": "https://one.google.com/"},{"@type": "ListItem", "position": 2, "name": "About", "item": "https://one.google.com/about/"},{"@type": "ListItem", "position": 3, "name": "Plans", "item": "https://one.google.com/about/plans?g1_landing_page=0"}]},{"@type": "Organization", "@id": "https://one.google.com/#organization", "name": "Google", "alternateName": [ "Google One" ], "url": "https://one.google.com/about/", "logo": "https://www.gstatic.com/subscriptions/img/Google_One_logo_74ce5e25301c195dc769224f0e6978a4.png"}]}

@@ -1,0 +1,38 @@
+[Source: Chrome page text (Claude in Chrome get_page_text, <main>) of https://www.canva.com/pricing/ after toggling billing to Monthly, captured 2026-12-05 ~17:25Z. First 2500 chars of the page text.]
+Title: Canva Pricing: Compare Free, Pro, Business and Enterprise plans
+URL: https://www.canva.com/pricing/
+Plans and pricing
+Individuals and business
+Education
+Monthly
+Yearly
+Save from 16%
+Individuals
+Free
+Design anything and bring your ideas to life. No cost, just creativity.
+US$
+0
+/month for one person
+Get started
+Individuals
+Pro
+Unlock premium content, more powerful design tools, and AI features.
+US$
+18
+/month for one person
+Get started
+With Pro, unlock:
+100GB of cloud storage
+Recommended
+Individuals and teams
+Business
+Create content faster, market smarter, and grow your business with advanced tools.
+US$
+25
+/month per person
+Get started
+Contact Sales
+Organizations
+Enterprise
+Let’s talk
+Prices exclude applicable tax.
