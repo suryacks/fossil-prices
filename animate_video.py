@@ -383,8 +383,13 @@ def scene_chart_a(cv, t, D):
             x = cx + (j - 1) * (bw + 10) + 5
             t0 = 1.2 + 0.3 * i + 0.5 * j
             if v is None:
-                cv.text((x + bw / 2, B - 24), "not run", F("r", 24), fill=INK2,
-                        alpha=ease(prog(t, t0, t0 + 0.6)), anchor="mm")
+                sv = D["fossil"].get("claude-sonnet-5-5|1")
+                why = {"claude-opus-5-5": ["skipped:", "Sonnet + search", f"already ~{sv:.0f}%" if sv is not None else ""],
+                       "gemini-3.5-flash-lite": ["skipped:", "free tier has", "no search"]}.get(m, ["not run"])
+                why = [w for w in why if w]
+                for li, w in enumerate(why):
+                    cv.text((x + 6, B - 24 - 30 * (len(why) - 1 - li)), w, F("r", 23), fill=INK2,
+                            alpha=ease(prog(t, t0, t0 + 0.6)), anchor="lm")
                 continue
             p = eout(prog(t, t0, t0 + 1.6))
             h = (B - T) * v / ymax * p
@@ -394,6 +399,9 @@ def scene_chart_a(cv, t, D):
                 cv.layer(1, lambda d, x=x, col=col: d.rectangle((x, B - 6, x + bw, B), fill=col))
             if p > 0.02:
                 cv.text((x + bw / 2, B - h - 26), f"{v * p:.0f}%", F("b", 40), alpha=clamp(p * 3), anchor="mm")
+    if "claude-opus-5-5|1" not in D["fossil"] and "claude-opus-5-5|1" in D.get("reco_pick", {}):
+        cv.text((L, B + 92), "Opus + search was run on the budget questions instead (next slide).", F("r", 24),
+                fill=INK2, alpha=ease(prog(t, 3.0, 3.6)), anchor="lm")
     a2 = ease(prog(t, 0.5, 1.2))
     ns = [D["fossil"][f"{m}|0"] for m in models if f"{m}|0" in D["fossil"]]
     cv.text((120, 215), f"Without search, every model quotes dead prices {min(ns):.0f}–{max(ns):.0f}% of the time. "
