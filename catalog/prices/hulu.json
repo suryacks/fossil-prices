@@ -1,0 +1,69 @@
+{
+  "product": "Hulu",
+  "slug": "hulu",
+  "category": "streaming",
+  "aliases": [
+    "Hulu",
+    "Hulu (With Ads)",
+    "Hulu (No Ads)",
+    "Disney+, Hulu Bundle",
+    "Hulu + Live TV"
+  ],
+  "domains": [
+    "hulu.com",
+    "help.hulu.com"
+  ],
+  "pricing_url": "https://www.hulu.com/welcome",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:06:45Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.hulu.com/welcome",
+    "plans": [
+      {
+        "plan": "Disney+, Hulu Bundle Basic",
+        "plan_aliases": [
+          "Disney+, Hulu Bundle",
+          "Hulu with ads",
+          "Basic"
+        ],
+        "period": "month",
+        "price_usd": 12.99,
+        "seats": 2,
+        "with_ads": true,
+        "evidence": "Disney+, Hulu Bundle\n$12.99 / MONTH",
+        "verified": true
+      },
+      {
+        "plan": "Disney+, Hulu Bundle Premium",
+        "plan_aliases": [
+          "Hulu no ads",
+          "Premium"
+        ],
+        "period": "month",
+        "price_usd": 21.99,
+        "seats": 2,
+        "with_ads": false,
+        "evidence": "Disney+, Hulu Bundle Premium\n$21.99 / MONTH",
+        "verified": true
+      },
+      {
+        "plan": "Hulu (With Ads) + Live TV",
+        "plan_aliases": [
+          "Hulu + Live TV",
+          "Live TV"
+        ],
+        "period": "month",
+        "price_usd": 99.99,
+        "seats": null,
+        "with_ads": true,
+        "evidence": "Hulu (With Ads) + Live TV plan $99.99/mo.",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/hulu/current.html",
+    "snapshot_txt": "catalog/snapshots/hulu/current.txt"
+  },
+  "history": [],
+  "notes": "The 2026 hulu.com/welcome plan picker sells Hulu only as Disney+, Hulu bundles (no standalone Hulu price card); its Monthly price comparison shows regular combined prices $24.98/mo (Basic) and $42.98/mo (Premium). seats=2 from 'Watch on 2 different screens at the same time' (Hulu side). Student bundle $6.49/month. Add-ons: Entertainment $7.99, Sports $9.99, Espanol $4.99 per month. ESPN bundles $35.99/$44.99 omitted. help.hulu.com plans-and-prices article is JS-rendered and did not render (curl, Jina, Chrome). History pending (Wayback Machine refusing connections)."
+}

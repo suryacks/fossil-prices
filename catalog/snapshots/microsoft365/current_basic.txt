@@ -1,0 +1,484 @@
+ 
+Microsoft 365 for Individuals User Guide | Microsoft 365
+   This is the Trace Id: 68620ee41955effd45a2a2236da98a07 
+Skip to main content
+Microsoft 365
+Explore Microsoft 365 apps
+Pricing for individuals
+Microsoft 365 Personal
+Microsoft 365 Family
+Microsoft 365 Premium
+Microsoft 365 Pro
+Student discount pricing
+Pricing for business
+Microsoft 365 Business Standard with Copilot
+Microsoft 365 Business Premium with Copilot
+For small business
+For schools
+For government
+Pricing for enterprise
+Microsoft 365 E3
+Microsoft 365 E5
+Microsoft 365 E7
+For enterprise
+For frontline workers
+For nonprofits
+For government
+Pricing for Copilot
+Explore Copilot
+Explore Copilot for individuals
+Copilot pricing for individuals
+Explore Copilot for business
+Copilot pricing for business
+Explore Copilot for enterprise
+Copilot pricing for enterprise
+Microsoft Teams
+Word
+Excel
+PowerPoint
+Outlook
+OneDrive
+SharePoint
+Planner
+See all apps and services
+Microsoft Office
+Windows 365
+Microsoft Viva
+Microsoft Edge
+Microsoft Agent 365
+Plans and pricing
+Customer stories
+Trust Center
+What's new
+Blog and community
+Frontier program
+Product Roadmap
+Getting started
+Learning Center
+Templates
+Rollout and adoption
+Setup and install
+Deployment assistance
+Self-help resources
+Billing support
+Community
+Contact Microsoft Support
+FAQ
+Self-help resources
+Admin self-help
+Support plans
+Find a partner
+Contact Sales
+Community
+Self-help resources
+Account management
+Educator Center
+Community
+Contact Microsoft Support
+Request support
+FAQ
+Become a partner
+Partner resources
+See all support
+Buy now
+Welcome to Microsoft 365 for Individuals
+ Your user guide to get started quickly with Microsoft 365 and Copilot in Microsoft 365 apps. Please pick the subscription you need help with. 
+ Microsoft 365 Basic 
+ Microsoft 365 Personal or Family 
+ Microsoft 365 Premium 
+ Office 2024 
+Welcome to Microsoft 365 for Individuals
+ Your user guide to get started quickly with Microsoft 365 and Copilot in Microsoft 365 apps. Please pick the subscription you need help with. 
+ Microsoft 365 Basic 
+ Microsoft 365 Personal or Family 
+ Microsoft 365 Premium 
+ Office 2024 
+ Dropdown label 
+ Popular topics 
+ Set up your subscription 
+ Compare plans 
+ FAQ 
+ Popular topics 
+Choose a topic to get started
+ Use this quick setup guide to sign in, install your apps, back up, and protect your files.  
+Set up your subscription
+Getting started
+Previous
+Next
+ Set up your subscription 
+Set up Microsoft 365 Basic
+Install OneDrive
+Use cloud storage backup
+Set up your email and calendar
+Previous
+Next
+01/
+Install OneDrive on your desktop
+ If you have Windows 11, OneDrive is already installed on your PC. If you're using another version of Windows or a Mac, 
+install OneDrive
+ to get started. 
+02/
+Install OneDrive on mobile device
+For Android, search and download the OneDrive app from the Play Store.
+For iOS, search and download the OneDrive app from the App Store.
+Or, scan the QR code to download.
+01/
+Back up your device’s files and folders
+Back up 
+your computer files to OneDrive
+Learn how to 
+sync files
+ between your computer and the cloud
+02/
+Back up your phone’s camera roll
+See instructions for 
+Android
+ and 
+iOS
+ camera roll backup
+For Samsung Gallery users, 
+follow these steps
+01/
+Download and install Outlook
+Download the app
+ on Windows, Mac, iOS, or Android 
+Go to outlook.com on your web browser 
+02/
+Add your email accounts
+Follow instructions
+ to add your Outlook.com, Hotmail.com, Gmail, Yahoo, iCloud, work or school account to the Outlook app. 
+Back to tabs
+ Getting started 
+Start using your subscription
+Find the right app for your needs
+Also available for free users
+Tips and tricks
+Previous
+Next
+01/
+Create your best work in Word, every time
+Begin with a ready-made template designed for your needs 
+Go from draft to polished writing faster with built‑in editing tools 
+Make progress together in real-time with seamless editing tools
+Get started with Word
+02/
+Dive into data and insights with Excel
+Build spreadsheets to organize your data
+Run calculations on large amounts of data and dig deeper to find summaries, trends and patterns
+Add tables and charts to help visualize your data
+Share and work with others, wherever they are
+Get started with Excel
+03/
+Showcase your ideas in PowerPoint
+Create compelling presentations that include images, videos, transitions, and animations 
+Select from hundreds of templates to help you get started 
+Add video and animation 
+Get started with PowerPoint
+04/
+Organize your day with Outlook
+Send and receive emails from multiple accounts in one place
+Organize your email to focus on what matters most
+Manage your calendar, meetings, and appointments
+Get started with Outlook
+05/
+Capture and sync notes in OneNote
+Capture ideas quickly and organize them
+Add photos, videos, or files to your notes
+Sketch, annotate, and highlight using digital ink
+Create to-do lists to stay on top of your tasks
+Get started with OneNote
+06/
+Manage files from OneDrive
+Keep your photos, files, videos automatically backed up and available on all your devices
+Access and edit your files from anywhere
+Quickly find the files that matter to you
+Get started with OneDrive
+01/
+Microsoft Copilot
+Your everyday AI companion is available to give advice, inspiration, and help when you need a hand. Access on desktop, mobile, Web, and the Microsoft Edge browser.
+Get help on Copilot
+02/
+Copilot Voice and Vision
+ You can have a voice conversation with Copilot on mobile, web or desktop, with a transcript provided afterwards. Turn on Vision to share your screen or camera feed and get answers during your voice conversation. Limits apply. 
+Get help on Copilot Voice
+Get help on Copilot Vision
+03/
+Microsoft Teams
+ Seamlessly meet and chat with others and share files online from anywhere. 
+Get help on Microsoft Teams
+04/
+Microsoft Forms
+ Create surveys, quizzes, and polls and see results easily as they come in. 
+Get help on Microsoft Forms
+Start using Microsoft Forms
+01/
+Run the Accessibility Checker
+Make sure your content in Word, Excel, PowerPoint, and Outlook is easy for people to read and edit.
+Learn more
+02/
+Rehearse your slide show with Speaker Coach
+ Prepare in private to give more effective presentations. Speaker Coach evaluates your pacing, pitch, and your use of filler words, and more. 
+Learn more
+03/
+Create sections and subpages in your OneNote
+ Keep your information organized and structured—perfect for planners. 
+Learn more
+04/
+Share files and folders in OneDrive
+ Create sharing links and manage permissions for files, folders, and photos. 
+Learn more
+05/
+Color-code your calendar in Outlook
+ Color categories help you more easily recognize and organize related items. Apply them to meetings, appointments, emails, and contacts, and more. 
+Learn more
+Back to tabs
+Back to tabs
+ Compare Plans 
+Compare Microsoft 365 Plans
+Compare plans
+  Microsoft 365 Basic  
+$19.99
+/year
+Buy now
+Or buy at $1.99/month
+  Microsoft 365 Personal  
+ Originally starting from $99.99 now starting from $69.99 
+$99.99
+$69.99
+/year
+Buy now
+Or buy at $6.99/month
+  Microsoft 365 Family  
+$129.99
+/year
+Buy now
+Or buy at $12.99/month
+  Microsoft 365 Premium  
+ Originally starting from $199.99 now starting from $139.99 
+$199.99
+$139.99
+/year
+Buy now
+Or buy at $13.99/month
+General benefits
+Number of users
+1 person
+1 person
+1 to 6 people (AI for subscription owner only)
+1 to 6 people (AI for subscription owner only)
+Number of accounts
+1
+1
+1 to 6
+1 to 6
+Use on PCs, Macs, phones & tablets – up to 5 devices at once per person
+Web, iOS, and Android only
+Included
+Included
+Included
+Secure cloud storage
+100 GB
+1 TB
+Up to 6 TB (1 TB per person)
+Up to 6 TB (1 TB per person)
+Copilot access
+Word, Excel,
+1
+ PowerPoint, Outlook and OneNote desktop apps with Microsoft Copilot
+2
+Included
+Included
+Included
+Select Copilot features including AI-generated audio to transform content into engaging listening experiences (English only) and visual AI assistance to answer questions from your screen or camera
+2
+Higher usage than free
+Higher usage than free
+Extensive usage
+AI agents to perform complex tasks for you like creating source-cited research reports and performing data analysis with visualization
+2
+Included
+Access to advanced Copilot features currently exclusive to Premium subscribers
+2
+Included
+Use Copilot in select apps with work files in a secure way
+3
+AI image creation in Copilot chat
+Higher usage than free
+Higher usage than free
+Extensive usage
+Apps and services included
+Word
+Use free on web, iOS, and Android only
+Included
+Included
+Excel
+Use free on web, iOS, and Android only
+Included
+Included
+Included
+PowerPoint
+Use free on web, iOS, and Android only
+Included
+Included
+Included
+Outlook secure, ad-free inbox with 100 GB mailbox storage per user
+4
+Included
+Included
+Included
+Included
+OneNote
+Use free on web, iOS, and Android only
+Included
+Included
+Included
+Microsoft Defender
+Included
+Included
+Included
+Microsoft Editor
+Included
+Included
+Included
+Included
+Microsoft Teams all-day video calling and Copilot
+Included
+Included
+Included
+Access (PC only)
+Included
+Included
+Included
+Other
+trigger row cell 2
+trigger row cell 3
+Ongoing technical support
+Included
+Included
+Included
+Included
+Previous Slide
+Next Slide
+ Frequently asked questions 
+Expand all
+Collapse all
+01/
+How do I know if my PC or Mac can run Microsoft 365?
+ Microsoft 365 is compatible with PC, Mac, Android, and iOS. See 
+system requirements
+ for compatible versions of your devices, and for other feature requirements. 
+02/
+What happened to the OneDrive 100 GB standalone subscription?
+ We wanted to make premium subscription benefits available to even more people at a great price. With this, the OneDrive 100 GB Standalone plan became Microsoft 365 Basic on January 30, 2023. The OneDrive 100 GB Standalone plan is no longer available for purchase. All existing OneDrive 100 GB Standalone plan subscribers were transitioned to the Microsoft 365 Basic plan with no action required. 
+03/
+Is internet access required for Microsoft 365?
+ Internet access is required to install and activate all the latest releases of apps and services included in all Microsoft 365 subscription plans. Note that if you are an existing subscriber, you do not need to reinstall or purchase another subscription.
+ For Microsoft 365 plans, internet access is also needed to manage your subscription account, for example to install Office apps on other PCs or to change billing options. Internet access is also required to access documents stored on OneDrive, unless you install the OneDrive desktop app.
+ If you need to use Word, Excel, or PowerPoint, you will need internet access as you can only use the web versions of the app. 
+04/
+What is the difference between Microsoft 365 Basic and Microsoft 365 Business Basic?
+ Microsoft 365 Basic is a personal plan created for one person, with benefits including 100 GB of extra cloud storage that can be used across Outlook, OneDrive, and other Microsoft 365 apps. With Microsoft 365 Basic, you'll also get ad-free email with Outlook and access to support experts for help with Microsoft 365 and Windows 11. The Microsoft 365 Business Basic plan is for commercial use with benefits including 1 TB of cloud storage per user, business-class email (name@yourbusiness.com), customer management tools, and call, chat, and meeting functionality for up to 300 people with Microsoft Teams. Learn more about Microsoft 365 Basic and Microsoft 365 Business Basic. 
+05/
+How does Microsoft storage work?
+ Cloud storage with your Microsoft account is shared across your files and photos in OneDrive, attachments in Outlook.com and your Microsoft 365 apps. Your Outlook.com email storage is separate from your Microsoft cloud storage. To increase your storage quotas, you can buy Microsoft 365 Basic or another Microsoft 365 subscription. For more details about Microsoft storage and cloud storage plans, go 
+here
+. 
+ Get started 
+Use Microsoft 365 apps on the web
+Word
+ Create content that you can be proud of with powerful collaboration and editing tools, wherever you are. 
+Open now
+Excel
+ Simplify complex data into easy-to-read spreadsheets. 
+Open now
+PowerPoint
+ Easily create presentations that stand out. 
+Open now
+Outlook
+ Manage your email, calendar, tasks, and contacts all in one place. 
+Open now
+OneNote
+ Take notes anywhere by typing, writing, sketching, or recording audio. 
+Open now
+OneDrive
+ Securely save and share your files and photos wherever you are. 
+Open now
+ [1] 
+ Copilot in Excel requires AutoSave to be enabled, meaning the file must be saved to OneDrive; it doesn't function with unsaved files. 
+ [2] 
+ AI features are not available in Microsoft 365 Basic. AI usage limits apply. 
+Learn more
+. Minimum age limits may apply to use of AI features. 
+Details
+. App availability varies by device/language. Features vary by platform. 
+ [3] 
+ Employer must have an enterprise subscription that includes Microsoft 365 desktop apps and have multi account access enabled (excludes government tenants). Applies to select AI features in Word, Excel, PowerPoint and Outlook desktop apps and in select mobile apps. 
+See details
+ [4] 
+ Mailbox storage includes Outlook.com email, attachments, calendar items, and contacts. Learn more about Microsoft storage and cloud storage plans. For more information: aka.ms/microsoft-storage. 
+ Follow Microsoft Copilot 
+Surface Laptop Ultra
+Surface Pro
+Surface Laptop
+Surface RTX Spark Dev Box
+Explore Copilot
+Explore Microsoft products
+Windows 11 apps
+Account profile
+Download Center
+Microsoft Store support
+Returns
+Order tracking
+Certified Refurbished
+Why buy from Microsoft Store
+Flexible Payments
+Microsoft in education
+Devices for education
+Microsoft Teams for Education
+Microsoft 365 Education
+How to buy for your school
+Educator training and development
+Deals for students and parents
+AI for education
+Microsoft AI
+Microsoft Security
+Dynamics 365
+Microsoft 365
+Microsoft Power Platform
+Microsoft Teams
+Microsoft Copilot
+Small Business
+Azure
+Microsoft Developer
+Microsoft Learn
+Support for AI marketplace apps
+Microsoft Tech Community
+Microsoft Marketplace
+Software companies
+Visual Studio
+Careers
+About Microsoft
+Company news
+Privacy at Microsoft
+Investors
+Diversity and inclusion
+Accessibility
+Sustainability
+English (United States)
+Your Privacy Choices Opt-Out Icon
+Your Privacy Choices
+Consumer Health Privacy
+Sitemap
+Contact Microsoft
+Privacy 
+Manage cookies
+Terms of use
+Trademarks
+Safety & eco
+Recycling
+About our ads
+ 
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.microsoft.com/en-us/microsoft-365/basic#webpage","url":"https://www.microsoft.com/en-us/microsoft-365/basic","name":"Microsoft 365 for Individuals User Guide | Microsoft 365","description":"Get started with Microsoft 365 personal subscriptions and Copilot in Microsoft 365 apps. Compare plans, features, and options to find the right fit for you.","inLanguage":"en-US","dateModified":"2026-10-15T07:50:45.965Z"}]}
+{"cookieMaxAgeSeconds":1800,"isInScope":true,"fieldMap":{"/companyProfile/company_name":{"metaName1ds":"awa-db_coname","metaNameTarget":"db_coname"},"/companyProfile/web_site":{"metaName1ds":"awa-db_website","metaNameTarget":"db_website"},"/companyProfile/company_status":{"metaName1ds":"awa-db_acctstatus","metaNameTarget":"db_acctstatus"},"/companyProfile/company_type":{"metaName1ds":"awa-db_bustype","metaNameTarget":"db_bustype"},"/companyProfile/audience":{"metaName1ds":"awa-db_aud","metaNameTarget":"db_aud"},"/companyProfile/audience_segment":{"metaName1ds":"awa-db_audseg","metaNameTarget":"db_audseg"},"/companyProfile/industry":{"metaName1ds":"awa-db_ind","metaNameTarget":"db_ind"},"/companyProfile/sub_industry":{"metaName1ds":"awa-db_indsub","metaNameTarget":"db_indsub"},"/companyProfile/employee_range":{"metaName1ds":"awa-db_emprange","metaNameTarget":"db_emprange"},"/companyProfile/watch_list/TPID":{"metaName1ds":"awa-db_wl_tpid","metaNameTarget":"db_wl_tpid"},"/companyProfile/watch_list/revenue_range":{"metaName1ds":"awa-db_revenuerange","metaNameTarget":"db_revenuerange"},"/companyProfile/watch_list/employee_count":{"metaName1ds":"awa-db_wl_company_size","metaNameTarget":"db_wl_company_size"}},"targetModes":["targetPageParamsAll","getOffer"],"targetMboxName":"target-global-mbox"}

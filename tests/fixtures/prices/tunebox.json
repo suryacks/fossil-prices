@@ -1,0 +1,77 @@
+{
+ "product": "TuneBox",
+ "category": "streaming",
+ "aliases": [
+  "Tune Box"
+ ],
+ "domains": [
+  "tunebox.example"
+ ],
+ "pricing_url": "https://tunebox.example/premium",
+ "current": {
+  "plans": [
+   {
+    "plan": "Individual",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 11.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$11.99"
+   },
+   {
+    "plan": "Family",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 19.99,
+    "seats": 6,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$19.99"
+   },
+   {
+    "plan": "Individual",
+    "plan_aliases": [],
+    "period": "year",
+    "price_usd": 119.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$119.99"
+   }
+  ],
+  "snapshot_txt": "tests/fixtures/snapshots/tunebox.txt",
+  "source_url": "https://tunebox.example/premium"
+ },
+ "history": [
+  {
+   "plan": "Individual",
+   "period": "month",
+   "price_usd": 10.99,
+   "first_seen": "2023-07-01",
+   "last_seen": "2025-05-30",
+   "wayback_urls": [
+    "https://web.archive.org/web/20230701000000/https://example.com/"
+   ],
+   "evidence": "$10.99",
+   "verified": true
+  },
+  {
+   "plan": "Family",
+   "period": "month",
+   "price_usd": 16.99,
+   "first_seen": "2022-01-01",
+   "last_seen": "2025-05-30",
+   "wayback_urls": [
+    "https://web.archive.org/web/20220101000000/https://example.com/"
+   ],
+   "evidence": "$16.99",
+   "verified": true
+  }
+ ],
+ "slug": "tunebox",
+ "as_of": "2026-12-05",
+ "notes": "FICTIONAL test fixture, not real prices",
+ "service": "music"
+}

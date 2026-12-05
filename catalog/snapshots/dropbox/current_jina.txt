@@ -1,0 +1,138 @@
+Title: Find Your Dropbox Plan | Get 30 Days Free Trial
+
+URL Source: https://www.dropbox.com/plans
+
+Markdown Content:
+[Skip to main content](https://www.dropbox.com/plans#main-content)
+
+*   [Business](https://www.dropbox.com/enterprise)
+*   [Pricing](https://www.dropbox.com/plans)
+
+*   [Contact sales](https://www.dropbox.com/contact-sales)
+
+From secure storage to AI that can organize your files and find answers fast, there’s a Dropbox plan for you
+
+Best value
+
+New AI features
+
+New AI features
+
+~~$9.99~~$7.99 / month*
+
+$19.20 / user / month
+
+Get 3 free months. Offer ends December 8.
+
+Get 3 free months. Offer ends December 8.
+
+Best value
+
+Best value
+
+Best value
+
+New AI features
+
+New AI features
+
+~~$24~~$19.20 / user / month*
+
+$19.20 / user / month
+
+Get 3 free months. Offer ends December 8.
+
+Get 3 free months. Offer ends December 8.
+
+*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.
+
+Basic Free
+
+2 GB to store and share your files
+
+Enterprise Contact us for pricing
+
+Customize to your business with enterprise-grade security, integrations with best-in-class security solutions, and live support from dedicated experts
+
+A table comparing the different Dropbox plans| Plan name | Plus | Standard | Advanced |
+| --- | --- | --- | --- |
+| Plan description |  |  |  |
+| Price | ~~$9.99~~$7.99 / month | ~~$15~~$12 / user / month | ~~$24~~$19.20 / user / month |
+| Billing structure |  |  |  |
+| Link for getting started | [Buy now](https://www.dropbox.com/buy/plus?is_plus_only=True&code=BFCM2026_3MONTHSFREE) | [Try for free](https://www.dropbox.com/checkout?key=try_fss_std_nml_3_pt&code=BFCM2026_3MONTHSFREE)[or buy now](https://www.dropbox.com/checkout?key=fss_standard_nml_3&code=BFCM2026_3MONTHSFREE) | [Try for free](https://www.dropbox.com/checkout?key=try_fss_advanced_pt&products=102&code=BFCM2026_3MONTHSFREE)[or buy now](https://www.dropbox.com/checkout?key=fss_advanced&code=BFCM2026_3MONTHSFREE) |
+| Dropbox core features |
+| Users | For 1 person | For 1 person or more | For 3 people or more |
+| Storage | 2,000 GB of storage | Starts at 3,000 GB for the team | Starts at 15,000 GB for the team |
+| Best-in-class sync technology |  |  |  |
+| Easy and secure sharing |  |  |  |
+| Anytime, anywhere access |  |  |  |
+| Connect unlimited devices |  |  |  |
+| 256-bit AES and SSL/TLS encryption |  |  |  |
+| Content and accident protection |
+| Backup |  |  |  |
+| Account recovery and version history | 30-day history | 180-day history | 1-year history |
+| Restore deleted files | 30-day history | 180-day history | 1-year history |
+| Multi-factor authentication |  |  |  |
+| Document scanning |  |  |  |
+| Remote device wipe |  |  |  |
+| Watermarking | - |  |  |
+| Account transfer tool | - |  |  |
+| Granular permissions | - |  |  |
+| Enable HIPAA compliance | - |  |  |
+| Device approvals | - |  |  |
+| Data classification | - | - |  |
+| Ransomware detection and recovery | - | - |  |
+| Suspicious activity alerts | - | - |  |
+| End-to-end encryption | - | - |  |
+| Advanced Key Management | - | - |  |
+| Video tools |
+| Video transcripts and closed captions |  |  |  |
+| Video editing |  |  |  |
+| Video commenting | - |  |  |
+| Creative review and approvals with Dropbox Replay | 4 file uploads, live review, versions, and video collaboration | 4 file uploads, live review, versions, and video collaboration | 4 file uploads, live review, versions, and video collaboration |
+| Productivity tools |
+| Integrated cloud content |  |  |  |
+| Online documents and note taking |  |  |  |
+| Web previews and comments |  |  |  |
+| Plus button |  |  |  |
+| PDF editing |  | Advanced editing, includes editing existing text | Advanced editing, includes editing existing text |
+| Annotate and sign PDFs |  |  |  |
+| Image editing |  |  |  |
+| Image search |  |  |  |
+| Full text search |  |  |  |
+| File locking | - |  |  |
+| Viewer history | - |  |  |
+| Collaborative sharing |
+| Shared links |  |  |  |
+| Advanced link settings | - |  |  |
+| Disable downloads | - |  |  |
+| Custom expiration dates | - |  |  |
+| Password-protected links | - |  |  |
+| One-way transfer |
+| File and folder transfer | Deliver up to 50 GB | Deliver up to 100 GB | Deliver up to 100 GB |
+| Incoming transfer requests |  |  |  |
+| Transfer analytics |  |  |  |
+| Custom expiration dates | - |  |  |
+| Password-protected transfers | - |  |  |
+| Branded transfers | - |  |  |
+| eSignature |
+| Unlimited self-signing |  |  |  |
+| Signature requests | 3 per month | 3 per month | 3 per month |
+| Advanced security and privacy |  |  |  |
+| Team management |
+| Admin console | - |  |  |
+| Multi-team admin login | - |  |  |
+| Centralized billing | - |  |  |
+| Company managed groups | - |  |  |
+| Unlimited API access to security platform partners | - |  |  |
+| Unlimited API access to productivity platform partners |  |  |  |
+| 1 billion API calls/month for data transport partners | - |  |  |
+| Tiered admin roles | - | - |  |
+| Sign in as user | - | - |  |
+| Audit logs with file event tracking | - | - |  |
+| Single sign-on (SSO) integrations | - | - |  |
+| Invite enforcement | - | - |  |
+| Support |
+| Priority email support |  |  |  |
+| Live chat support |  |  |  |
+| Phone support during business hours | - |  |  |

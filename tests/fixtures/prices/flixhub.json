@@ -1,0 +1,53 @@
+{
+ "product": "FlixHub",
+ "category": "streaming",
+ "aliases": [],
+ "domains": [
+  "flixhub.example"
+ ],
+ "pricing_url": "https://flixhub.example/plans",
+ "current": {
+  "plans": [
+   {
+    "plan": "Ad-Free",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 14.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$14.99"
+   },
+   {
+    "plan": "With Ads",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 9.99,
+    "seats": 1,
+    "with_ads": true,
+    "verified": true,
+    "evidence": "$9.99"
+   }
+  ],
+  "snapshot_txt": "tests/fixtures/snapshots/flixhub.txt",
+  "source_url": "https://flixhub.example/plans"
+ },
+ "history": [
+  {
+   "plan": "Ad-Free",
+   "period": "month",
+   "price_usd": 12.99,
+   "first_seen": "2022-03-01",
+   "last_seen": "2024-09-30",
+   "wayback_urls": [
+    "https://web.archive.org/web/20220301000000/https://example.com/"
+   ],
+   "evidence": "$12.99",
+   "verified": true
+  }
+ ],
+ "slug": "flixhub",
+ "as_of": "2026-12-05",
+ "notes": "FICTIONAL test fixture, not real prices",
+ "service": "video"
+}

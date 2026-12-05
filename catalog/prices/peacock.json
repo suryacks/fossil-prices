@@ -1,0 +1,99 @@
+{
+  "product": "Peacock",
+  "slug": "peacock",
+  "category": "streaming",
+  "aliases": [
+    "Peacock",
+    "Peacock TV",
+    "Peacock Premium",
+    "Peacock Premium Plus"
+  ],
+  "domains": [
+    "peacocktv.com"
+  ],
+  "pricing_url": "https://www.peacocktv.com/",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:06:30Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.peacocktv.com/",
+    "plans": [
+      {
+        "plan": "Select",
+        "plan_aliases": [
+          "Peacock Select"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": null,
+        "with_ads": true,
+        "evidence": "Excludes Sports, Movies, Live Programming & Peacock Originals\nMONTHLY\n$8.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Select",
+        "plan_aliases": [
+          "Peacock Select"
+        ],
+        "period": "year",
+        "price_usd": 89.99,
+        "seats": null,
+        "with_ads": true,
+        "evidence": "Get 12 months for the Price of 10\n$89.99/year",
+        "verified": true
+      },
+      {
+        "plan": "Premium",
+        "plan_aliases": [
+          "Peacock Premium"
+        ],
+        "period": "month",
+        "price_usd": 12.99,
+        "seats": null,
+        "with_ads": true,
+        "evidence": "Hit Movies & Peacock Originals\nMONTHLY\n$12.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Premium",
+        "plan_aliases": [
+          "Peacock Premium"
+        ],
+        "period": "year",
+        "price_usd": 129.99,
+        "seats": null,
+        "with_ads": true,
+        "evidence": "Get 12 Months for the Price of 10\n$129.99/year",
+        "verified": true
+      },
+      {
+        "plan": "Premium Plus",
+        "plan_aliases": [
+          "Peacock Premium Plus"
+        ],
+        "period": "month",
+        "price_usd": 19.99,
+        "seats": null,
+        "with_ads": false,
+        "evidence": "MONTHLY\n$19.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Premium Plus",
+        "plan_aliases": [
+          "Peacock Premium Plus"
+        ],
+        "period": "year",
+        "price_usd": 199.99,
+        "seats": null,
+        "with_ads": false,
+        "evidence": "Get 12 Months for the Price of 10\n$199.99/year",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/peacock/current.html",
+    "snapshot_txt": "catalog/snapshots/peacock/current.txt"
+  },
+  "history": [],
+  "notes": "Plans read from the homepage plan picker (peacocktv.com/plans 404s; /plans/all-monthly redirects to /plans/base without prices). Premium Plus is no ads with limited exceptions. Student offer: Premium $6.99/mo for 12 months. Bundles at $17.99/month and $22.99/month appear in page JSON (omitted). seats null: simultaneous-stream counts not stated on the page. History pending (Wayback Machine refusing connections)."
+}

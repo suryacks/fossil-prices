@@ -1,0 +1,191 @@
+{
+  "product": "Microsoft 365",
+  "slug": "microsoft365",
+  "category": "productivity_storage",
+  "aliases": [
+    "Microsoft 365",
+    "Office 365",
+    "M365",
+    "Microsoft 365 Personal",
+    "Microsoft 365 Family",
+    "Microsoft 365 Basic",
+    "Microsoft 365 Premium"
+  ],
+  "domains": [
+    "microsoft.com"
+  ],
+  "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/microsoft365/current.html",
+    "snapshot_txt": "catalog/snapshots/microsoft365/current.txt",
+    "fetched_at": "2026-12-05T17:05:00Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+    "plans": [
+      {
+        "plan": "Microsoft 365 Personal",
+        "plan_aliases": [
+          "Personal",
+          "M365 Personal"
+        ],
+        "period": "month",
+        "price_usd": 9.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "$9.99\n $6.99/first month",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Personal",
+        "plan_aliases": [
+          "Personal",
+          "M365 Personal"
+        ],
+        "period": "year",
+        "price_usd": 99.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "$99.99\n $69.99/first year",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Family",
+        "plan_aliases": [
+          "Family",
+          "M365 Family"
+        ],
+        "period": "month",
+        "price_usd": 12.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "Microsoft 365 Family\n$12.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Family",
+        "plan_aliases": [
+          "Family",
+          "M365 Family"
+        ],
+        "period": "year",
+        "price_usd": 129.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "$12.99/month\n$129.99/year",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Premium",
+        "plan_aliases": [
+          "Premium",
+          "M365 Premium"
+        ],
+        "period": "month",
+        "price_usd": 19.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "$19.99\n $13.99/first month",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Premium",
+        "plan_aliases": [
+          "Premium",
+          "M365 Premium"
+        ],
+        "period": "year",
+        "price_usd": 199.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "$199.99\n $139.99/first year",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Basic",
+        "plan_aliases": [
+          "Basic",
+          "M365 Basic"
+        ],
+        "period": "month",
+        "price_usd": 1.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Or buy at $1.99/month",
+        "verified": true
+      },
+      {
+        "plan": "Microsoft 365 Basic",
+        "plan_aliases": [
+          "Basic",
+          "M365 Basic"
+        ],
+        "period": "year",
+        "price_usd": 19.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Microsoft 365 Basic  \n$19.99\n/year",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Microsoft 365 Personal",
+      "period": "month",
+      "price_usd": 6.99,
+      "first_seen": "2022-01-02",
+      "last_seen": "2025-01-16",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102234902/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "https://web.archive.org/web/20250116005249/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ],
+      "snapshot_txt": "catalog/snapshots/microsoft365/wayback_20220102234902.txt",
+      "evidence": "$6.99/month",
+      "verified": true
+    },
+    {
+      "plan": "Microsoft 365 Personal",
+      "period": "year",
+      "price_usd": 69.99,
+      "first_seen": "2022-01-02",
+      "last_seen": "2025-01-16",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102234902/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "https://web.archive.org/web/20250116005249/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ],
+      "snapshot_txt": "catalog/snapshots/microsoft365/wayback_20220102234902.txt",
+      "evidence": "Microsoft 365 Personal\n$69.99/year",
+      "verified": true
+    },
+    {
+      "plan": "Microsoft 365 Family",
+      "period": "month",
+      "price_usd": 9.99,
+      "first_seen": "2022-01-02",
+      "last_seen": "2025-01-16",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102234902/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "https://web.archive.org/web/20250116005249/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ],
+      "snapshot_txt": "catalog/snapshots/microsoft365/wayback_20220102234902.txt",
+      "evidence": "$9.99/month",
+      "verified": true
+    },
+    {
+      "plan": "Microsoft 365 Family",
+      "period": "year",
+      "price_usd": 99.99,
+      "first_seen": "2022-01-02",
+      "last_seen": "2025-01-16",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220102234902/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+        "https://web.archive.org/web/20250116005249/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+      ],
+      "snapshot_txt": "catalog/snapshots/microsoft365/wayback_20220102234902.txt",
+      "evidence": "Microsoft 365 Family\n$99.99/year",
+      "verified": true
+    }
+  ],
+  "notes": "Current prices are the regular (renewal) prices. On 2026-12-05 the page shows a limited-time first-term offer: Personal $6.99/first month or $69.99/first year; Premium $13.99/first month or $139.99/first year (Family has no offer). Microsoft 365 Basic is not on the compare page; its current price comes from https://www.microsoft.com/en-us/microsoft-365/basic, whose text is appended to current.txt (raw HTML: current_basic.html). Family covers up to 6 people. Microsoft 365 Premium first appears on the compare page in the 2025-11-01 snapshot (at $19.99/month, $199.99/year), so it has no price history. US Personal/Family price increase: last old price seen in snapshot 2025-01-16, first new price seen 2025-01-17 (Personal $6.99->$9.99/mo, $69.99->$99.99/yr; Family $9.99->$12.99/mo, $99.99->$129.99/yr). History scanned monthly Wayback snapshots 2022-01 through 2026-12 (2026-11 snapshot failed to fetch) plus 2025-01-15/16/17 for bisection. The 2026-12-03 snapshot shows the current limited-time Personal offer ($69.99/year first year); it is a promo, not a regular-price change, so it is not recorded as history. Basic history ($1.99/$19.99) not tracked: Basic was not on the compare page."
+}

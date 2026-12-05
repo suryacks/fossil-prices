@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+cache/
+mock_out/
+audit/claims_sheet.csv
+# leftovers from an earlier design (not part of this eval)
+catalog/SCHEMA.md
+catalog/vpn.json
+catalog/password_manager.json
+catalog/cloud_backup.json
+catalog/snapshots/vpn/
+catalog/snapshots/password_manager/
+catalog/snapshots/cloud_backup/

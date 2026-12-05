@@ -1,0 +1,13 @@
+# One model spec per line. Lines whose provider has no key in .env are skipped.
+# gemini:auto resolves to the newest stable gemini-X-flash your key can see.
+gemini:auto
+gemini:auto+search
+# Vercel AI Gateway (one key, many vendors). Check ids with: curl https://ai-gateway.vercel.sh/v1/models
+gateway:openai/gpt-5-mini
+gateway:anthropic/claude-sonnet-4.5
+gateway:meta/llama-4-maverick
+gateway:perplexity/sonar
+# Direct vendor keys, if present
+openai:gpt-4.1-mini
+openai:gpt-4o-search-preview
+anthropic:claude-sonnet-4-5

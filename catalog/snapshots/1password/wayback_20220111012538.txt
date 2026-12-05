@@ -1,0 +1,184 @@
+Pricing & free trial | 1Password
+🍪 We use cookies to provide necessary functionality and improve your experience. Read our
+Cookie Policy
+.
+OK
+Your browser is out of date. For the best experience, upgrade your browser now.
+Menu
+Home
+Tour
+Families
+Business
+Developers
+Pricing
+Security
+Support
+Blog
+Sign in
+Sign in
+Try 1Password FREE
+Find the
+1Password
+that’s right for you
+Personal & Family
+Team & Business
+1Password
+All the apps to secure yourself online
+$
+2
+.99
+USD per month billed annually
+Try FREE for 14 days
+Apps for Mac, iOS, Windows, Android, Linux, and Chrome OS
+Unlimited passwords, items, and 1 GB document storage
+Friendly 24/7 email support
+365 day item history to restore deleted passwords
+Travel Mode to safely cross borders
+Two-factor authentication for an extra layer of protection
+Share your sensitive information securely, with anyone
+Best value
+1Password Families
+Peace of mind for you and the whole family
+$
+4
+.99
+Per family of 5, USD per month When billed annually
+Try FREE for 14 days
+All the 1Password features, plus…
+Share with 5 family members
+from any household. Invite more for $1 each
+Invite up to 5 guests for limited sharing
+Share passwords, credit cards, secure notes, and more
+Manage what family members can see and do
+Recover accounts for locked out family members
+All 1Password accounts include
+Unlimited Devices
+Use 1Password on as many computers and devices as you own, whether at home or at work.
+1Password Watchtower
+Receive alerts for compromised websites and vulnerable passwords so you can take action to stay secure.
+Digital Wallet
+Securely store credit and debit cards, online banking information, and PayPal logins so you can fill them from any device.
+Unrivaled support
+Whenever you need it, our global team is here to help. Get free, one-on-one support from the 1Password team.
+Travel Mode
+Remove sensitive data from your devices when you cross borders, and restore access with a click when you arrive.
+Advanced Encryption
+Our security recipe starts with AES-256 bit encryption and uses multiple techniques to protect your data at rest and in transit.
+Total privacy
+Only you can access your data. We don’t use it, we don’t share it, and we don’t sell it. You’re our customer, not our product.
+Trusted by over 15 million users
+1
+2
+3
+4
+5
+I’ve used 1Password for a few years
+and it has proven time and time again how valuable it is to me. Managing my passwords across my devices is so easy with my subscription.
+Trustpilot rating
+1
+2
+3
+4
+5
+Security upgrade for all your accounts
+Don’t look at this as a standalone app, but as a significant security upgrade for all of your accounts, as well as a safe for sensitive data like bank accounts, license keys, etc.
+Trustpilot rating
+1
+2
+3
+4
+5
+Amazing!
+I highly recommend this product and this company to anyone looking for a password management solution.
+Trustpilot rating
+Rate us on Trustpilot
+Learn more about 1Password
+or contact us today to set up a demo or
+get a custom quote
+.
+1Password
+All the apps to secure yourself online
+$
+2
+.99
+USD per month billed annually
+Try FREE for 14 days
+Best value
+1Password Families
+Peace of mind for you and the whole family
+$
+4
+.99
+Per family of 5, USD per month When billed annually
+Try FREE for 14 days
+1Password
+Pricing
+Browser extensions
+Families
+Teams
+Business
+Enterprise Password Manager
+Advanced Protection
+Watchtower
+Secrets Automation
+Learn more
+Tour
+Password Generator
+Security
+Privacy
+Customers
+Password Manager
+Resources
+Webinars
+1Password University
+NEW
+Support
+Support
+Forum
+Contact Us
+Locations
+Europe
+Canada
+United States
+Company
+About
+Partnerships
+Affiliate
+Press
+Gift Cards
+We’re Hiring!
+Podcast
+Newsletter
+Legal Center
+Downloads
+macOS
+iOS
+Windows
+Android
+Linux
+Chrome OS
+Command Line
+Deutsch
+Español
+Français
+Italiano
+日本語
+한국어
+Português
+Pусский
+简体中文
+繁體中文
+🌐 English
+© 2022 1Password. All rights reserved.
+Terms of Service
+-
+Privacy Policy
+-
+Cookie Policy
+-
+Accessibility
+4711 Yonge St, 10th Floor, Toronto, Ontario, M2N 6K8, Canada.
+Find us on
+
+=== JSON BLOBS ===
+{"@context":"http://schema.org","@type":"Organization","name":"1Password","alternateName":"AgileBits Inc.","founders":[{"@type":"Person","name":"Roustem Karimov","sameAs":"https://twitter.com/roustem"},{"@type":"Person","name":"Dave Teare","sameAs":"https://twitter.com/dteare"}],"employee":[{"@type":"Person","name":"Jeff Shiner","jobTitle":"CEO","sameAs":"https://twitter.com/jeffreyshiner"}],"foundingDate":"2006","knowsAbout":[{"@type":"Thing","name":"Online Security"},{"@type":"Thing","name":"Password Management"},{"@type":"Thing","name":"1Password extension"}],"awards":["Mac App Store: Best of 2013","Macworld: Eddy Awards 2013 Winner","MacGadka & MyApple: Product of the Year 2013","iTunes: Best of 2014","iMore: Best of 2014","Apple: Best of 2015 and 2016","Embarcadero: Coolest App contest 2016","Android Central: Best Password Manager 2017","IT Pro: Best Apps of 2017","Today: Coolest Apps of 2017","Wirecutter: Best Password Manager","Ars Technica: Design Award","Mac Format: Choice Award"],"numberOfEmployees":"100+","parentOrganization":"AgileBits Inc.","Address":{"streetAddress":"4711 Yonge St, 10th Floor","addressLocality":"Toronto","addressRegion":"ON","postalCode":"M2N 6K8 ","addressCountry":"Canada"},"description":"1Password remembers your passwords all for you. Save your passwords and log in to sites with a single click. It’s that simple.","disambiguatingDescription":"1Password: Password Manager for Teams, Families, Businesses","url":"https://1password.com/","logo":"https://1password.com/img/logo-v1-min.png","sameAs":["https://www.wikipedia.org/wiki/1Password","https://www.facebook.com/1Password","https://twitter.com/1Password","https://www.linkedin.com/company/1Password","https://vimeo.com/agilebits","https://www.youtube.com/1PasswordVideos","https://www.instagram.com/1passwordofficial/","https://github.com/1Password","https://www.reddit.com/r/1Password/"]}

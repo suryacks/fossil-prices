@@ -1,0 +1,63 @@
+{
+  "product": "Netflix",
+  "slug": "netflix",
+  "category": "streaming",
+  "aliases": [
+    "Netflix"
+  ],
+  "domains": [
+    "netflix.com",
+    "help.netflix.com"
+  ],
+  "pricing_url": "https://help.netflix.com/en/node/24926",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:05:00Z",
+    "fetch_method": "help-page",
+    "source_url": "https://help.netflix.com/en/node/24926",
+    "plans": [
+      {
+        "plan": "Standard with ads",
+        "plan_aliases": [
+          "Ads",
+          "Basic with ads",
+          "Standard with ads"
+        ],
+        "period": "month",
+        "price_usd": 8.99,
+        "seats": 2,
+        "with_ads": true,
+        "evidence": "Standard with ads\n: $8.99 / month",
+        "verified": true
+      },
+      {
+        "plan": "Standard",
+        "plan_aliases": [
+          "Standard (no ads)"
+        ],
+        "period": "month",
+        "price_usd": 19.99,
+        "seats": 2,
+        "with_ads": false,
+        "evidence": "Standard\n: $19.99 / month",
+        "verified": true
+      },
+      {
+        "plan": "Premium",
+        "plan_aliases": [
+          "Premium (4K)"
+        ],
+        "period": "month",
+        "price_usd": 26.99,
+        "seats": 4,
+        "with_ads": false,
+        "evidence": "Premium\n: $26.99 / month",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/netflix/current.html",
+    "snapshot_txt": "catalog/snapshots/netflix/current.txt"
+  },
+  "history": [],
+  "notes": "seats = simultaneous streams (Standard with ads/Standard 2, Premium 4; from Netflix plan descriptions, not verified per-plan here). Extra member add-on: $7.99/month with ads or $9.99/month without ads (Standard: 1, Premium: up to 2). History pending (Wayback Machine temporarily refusing connections from this IP)."
+}

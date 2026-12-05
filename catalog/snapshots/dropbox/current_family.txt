@@ -1,0 +1,103 @@
+
+Dropbox Family Plan - Dropbox
+Skip to main content
+Back
+Solutions
+Products
+Business
+Pricing
+Contact sales
+Get app
+Sign up
+Log in
+Get started
+Solutions
+Products
+Business
+Pricing
+Contact sales
+Get app
+Get started
+The easiest way to keep everyone organized
+Centralize and secure all your family’s files and share 2,000 GB of encrypted 
+cloud storage
+. Everyone gets their own account for photos and docs, and there’s a shared place for the whole family.
+Get Dropbox Family
+A place for everyone with space for everything
+All your family info, all together in one place
+With our family plan, up to six members can share 2 TB of storage under one Dropbox account. With Dropbox Family, you and your family can securely organize and share your files--all under one bill.
+Share photos, family documents and more
+Sharing with loved ones has never been easier. All plan members can use the Family Room folder for shared content like photos, videos, and important documents while maintaining their own private accounts.
+Rest easy—all your info is secure
+Keep your family’s content safe with the latest encryption technology and robust 
+security features
+. Dropbox has been protecting data for over a decade—it’s our top priority.
+Manage what matters most
+Let us help you keep your family’s digital life organized. Store Google Docs, videos, PDFs and more-- all in one place
+Keep your family connected
+With the Family Room folder, everyone can access shared content like photos and videos, vacation or wedding planning spreadsheets, and emergency contacts when you need them the most.
+Everything at your fingertips—on any device
+You and your family can sign in from anywhere and from any device: Windows, Mac, iOS, and Android. Whether you’re at home or on the go, personal and family content is always within reach.
+One plan for everyone
+Get Dropbox Family
+Up to six members per plan
+Dropbox
+Desktop app
+Mobile app
+Integrations
+Features
+Solutions
+Security
+Early access
+Templates
+Free tools
+Products
+Plus
+Business
+Enterprise
+DocSend
+Dropbox Sign
+Reclaim.ai
+Dropbox Fax
+Plans
+Release notes
+Features
+Send large files
+Send long videos
+Cloud photo storage
+Secure file transfer
+Cloud backup
+Edit PDFs
+Electronic signatures
+Convert to PDF
+Support
+Help center
+Contact us
+Privacy & terms
+Cookie policy
+Cookies & CCPA preferences
+AI principles
+Sitemap
+Learning resources
+Resources
+Blog
+Events
+Customer stories
+Resources library
+Developers
+Community forums
+Referrals
+Reseller partners
+Integration partners
+Find a partner
+Company
+About us
+Jobs
+Investor relations
+Corporate responsibility
+
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.dropbox.com/family","name":"Dropbox Family Plan - Dropbox"}}]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dropbox","description":"Dropbox is a home for all of your work. You can store and share files, collaborate on projects and bring your best ideas to life – whether you’re working alone or as part of a team.","applicationCategory":"Productivity","aggregateRating":{"@type":"AggregateRating","ratingValue":4.8,"reviewCount":424618},"operatingSystem":"Mac OS X, Windows, Linux, Android, iOS","offers":{"@type":"Offer","category":"free","price":0,"priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"Organization","name":"Dropbox","url":"https://www.dropbox.com/","logo":"https://cfl.dropboxstatic.com/static/metaserver/static/images/logo_catalog/dropbox_opengraph_image@2x-vflwsK445.png","description":"Dropbox is a cloud storage solution, equipped with features to help you save time, improve your productivity and collaborate with others.","address":{"@type":"PostalAddress","streetAddress":"1800 Owens Street","addressLocality":"San Francisco","addressCountry":"US","addressRegion":"CA","postalCode":"94158"},"contactPoint":{"@type":"ContactPoint","telephone":"(1855)237-6726","contactType":"sales","areaServed":"US","availableLanguage":{"@type":"Language","name":"English","alternateName":"en"}},"sameAs":["https://twitter.com/Dropbox","https://www.facebook.com/Dropbox","https://www.youtube.com/user/dropbox"]}

@@ -1,0 +1,279 @@
+Compare All Dropbox Plans ‐ Dropbox
+Skip to main content
+Login
+Secure cloud storage—and so much more
+Includes Dropbox Sign, Backup, Transfer, Passwords, and Capture at no extra cost.
+Choose your billing cycle
+Billed monthly
+Billed yearly
+Best Value
+Best Value
+For individuals
+For friends & family
+Plus
+Professional
+$9.99 / month
+$11.99 / month
+2 TB (2,000 GB) • 1 user
+2 TB (2,000 GB) • Up to 6 users
+Buy now
+Unlimited device linking
+30-day file and account history
+Large file delivery with Dropbox Transfer (up to 2GB)
+3 free eSignatures per month
+Best Value
+For friends & family
+For friends & family
+Family
+Professional
+$16.99 / month
+$11.99 / month
+2 TB (2,000 GB) • Up to 6 users
+2 TB (2,000 GB) • Up to 6 users
+Buy now
+Everything in Plus, and:
+Individual accounts for up to 6 people
+Access to Family Room folder for each group sharing and coordination
+A single bill for the whole family
+Best Value
+For freelancers
+For friends & family
+Professional
+Professional
+$16.58 / month
+$11.99 / month
+3 TB (3,000 GB) • 1 user
+2 TB (2,000 GB) • Up to 6 users
+Try free for 30 days
+or buy now
+Everything in Plus, and:
+180-day file and account recovery
+Advanced sharing controls and file locking
+Large file delivery with Dropbox Transfer (up to 100GB)
+For smaller teams
+For smaller teams
+Standard
+Enterprise
+$15 / user / month
+Contact sales for pricing
+5 TB (5,000 GB) • 3+ users
+As much space as needed, once purchased • 3+ users
+Try free for 30 days
+or buy now
+Easy to use content protection and external sharing controls
+Recover files or restore your entire account for up to 180 days
+Automatically back up computers - and connected external drives - directly to the cloud
+For larger teams
+For smaller teams
+Advanced
+Enterprise
+$24 / user / month
+Contact sales for pricing
+As much space as needed, once purchased • 3+ users
+As much space as needed, once purchased • 3+ users
+Try free for 30 days
+or buy now
+Everything in Standard, and:
+Always-on security monitoring, notifications, and alerts
+Data classification for sensitive and confidential information
+Large file delivery with Dropbox Transfer (up to 100GB)
+For organizations
+For smaller teams
+Enterprise
+Enterprise
+Contact sales for pricing
+Contact sales for pricing
+As much space as needed • Customizable
+As much space as needed, once purchased • 3+ users
+Contact us
+Everything in Advanced, and:
+Enterprise-grade security and visibility tools
+Integrations with best-in-class security solutions
+Dedicated customer success manager
+Just need 2GB to store and share your files?
+Sign up for our free plan
+Compare all features
+Choose your billing cycle
+Billed monthly
+Billed yearly
+Plus
+Family
+Professional
+Standard
+Advanced
+Plus
+Family
+Professional
+Standard
+Advanced
+Plus
+Family
+Professional
+Standard
+Advanced
+A table comparing the different Dropbox plans
+Plan name
+Best Value
+Plus
+Family
+Professional
+Standard
+Advanced
+Plan description
+Price
+$9.99 / month
+$16.99 / month
+$16.58 / month
+$15 / user / month
+$24 / user / month
+Billing structure
+Link for getting started
+Buy now
+Buy now
+Try for free
+or buy now
+Try for free
+or buy now
+Try for free
+or buy now
+Dropbox core features
+Storage
+2,000 GB
+2,000 GB
+3,000 GB
+5,000 GB
+As much space as needed, once purchased
+Users
+1 user
+Up to 6 users
+1 user
+3+ users
+3+ users
+Best-in-class sync technology
+Anytime, anywhere access
+Easy and secure sharing
+256-bit AES and SSL/TLS encryption
+Dropbox Sign core features
+Legally binding eSignature requests within Dropbox
+Unlimited signing and 3 signature requests per month
+Unlimited signing and 3 signature requests per month
+Unlimited signing and 3 signature requests per month
+Unlimited signing and 3 signature requests per month
+Unlimited signing and 3 signature requests per month
+Industry-leading eSignature security and privacy standards
+Content and accident protection
+Dropbox Backup
+File recovery and version history
+30 days
+30 days
+180 days
+180 days
+1 year
+Dropbox Rewind
+30-day history
+30-day history
+180-day history
+180-day history
+1-year history
+Shared link controls
+External sharing controls and reporting
+Data classification
+Ransomware detection and recovery
+Alerts and notifications
+Dropbox Passwords
+Dropbox Vault
+Watermarking
+Account transfer tool
+Enable multi-factor authentication
+Enables HIPAA compliance
+Remote device wipe
+Device approvals
+Productivity and sharing tools
+Family Room
+Dropbox Paper
+Dropbox Capture
+120 minutes of recording time and full HD video quality
+120 minutes of recording time and full HD video quality
+Unlimited recording time, 4K video quality, and advanced video editing
+Unlimited recording time, 4K video quality, and advanced video editing
+Unlimited recording time, 4K video quality, and advanced video editing
+Dropbox Replay
+4 file uploads, live review, and video collaboration features
+4 file uploads, live review, and video collaboration features
+4 file uploads, live review, and video collaboration features
+4 file uploads, live review, and video collaboration features
+4 file uploads, live review, and video collaboration features
+Dropbox Transfer
+Send up to 2 GB per Transfer
+Send up to 2 GB per Transfer
+Send up to 100 GB per Transfer, including customization options
+Send up to 2 GB per Transfer
+Send up to 100 GB per Transfer, including customization options
+File locking
+Integrated cloud content
+Branded sharing
+Web previews and comments
+Plus button
+File requests
+Full text search
+Viewer history
+Team management
+Admin console
+Multi-team admin login
+Centralized billing
+Company managed groups
+Unlimited API access to security platform partners
+Unlimited API access to productivity platform partners
+1 billion API calls/month for data transport partners
+Tiered admin roles
+Sign in as user
+Audit logs with file event tracking
+Single sign-on (SSO) integrations
+Invite enforcement
+Support
+Priority email support
+Live chat support
+Phone support during business hours
+Dropbox
+Desktop app
+Mobile app
+Integrations
+Features
+Solutions
+Do more than store
+Security
+Advance access
+Products
+Plus
+Professional
+Business
+Enterprise
+Dropbox Sign
+DocSend
+Plans
+Product updates
+Support
+Help center
+Contact us
+Privacy & terms
+Cookie policy
+Cookies & CCPA preferences
+Sitemap
+Learning resources
+Community
+Blog
+Developers
+Community forums
+Referrals
+Reseller partners
+Integration partners
+Company
+About us
+Jobs
+Investor relations
+ESG
+Find a partner
+ 
+
+=== JSON BLOBS ===
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dropbox","description":"Dropbox is a home for all of your work. You can store and share files, collaborate on projects and bring your best ideas to life – whether you’re working alone or as part of a team.","applicationCategory":"Productivity","aggregateRating":{"@type":"AggregateRating","ratingValue":4.8,"reviewCount":341760},"operatingSystem":"Mac OS X, Windows, Linux, Android, iOS","offers":{"@type":"Offer","category":"free","price":0,"priceCurrency":"USD"}}

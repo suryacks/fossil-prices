@@ -1,0 +1,306 @@
+ChatGPT Pricing | OpenAI
+Skip to main content
+Research
+Products
+Safety
+Company
+ChatGPT
+Overview
+Team
+Enterprise
+Education
+Pricing
+Pricing
+Free
+$0
+/ month
+Explore how AI can help with everyday tasks
+Get Free
+Access to GPT-4o mini
+Standard voice mode
+Limited access to GPT-4o
+Limited access to file uploads, advanced data analysis, web browsing, and image generation
+Use custom GPTs
+Have an existing plan?  See
+billing help
+⁠
+(opens in a new window)
+Plus
+$20
+/ month
+Level up productivity and creativity with expanded access
+Get Plus
+Limits apply
+Everything in Free
+Extended limits on messaging, file uploads, advanced data analysis, and image generation
+Standard and advanced voice mode
+Limited access to o1 and o1-mini
+Opportunities to test new features
+Create and use custom GPTs
+Pro
+$200
+/ month
+Get the best of OpenAI with the highest level of access
+Get Pro
+Everything in Plus
+Unlimited* access to GPT-4o and o1
+Unlimited* access to advanced voice
+Access to o1 pro mode, which uses more compute for the best answers to the hardest questions
+*Usage must be reasonable and comply with our
+policies
+⁠
+(opens in a new window)
+Team
+$25
+per user / month billed annually
+$30
+per user / month billed monthly
+Supercharge your team’s work with a secure, collaborative workspace
+Get Team
+Higher message limits than Plus on GPT-4, GPT-4o, and tools like DALL·E, web browsing, data analysis, and more
+Limited access to o1 and o1-mini
+Standard and advanced voice mode
+Create and share GPTs with your workspace
+Admin console for workspace management
+Team data excluded from training by default.
+Learn more
+Enterprise
+Enable your workforce with enterprise-grade AI
+Contact sales
+Everything in Team
+High speed access to GPT-4, GPT-4o, GPT-4o mini, and tools like DALL·E, web browsing, data analysis, and more
+Expanded context window for longer inputs
+Enterprise data excluded from training by default & custom data retention windows.
+Learn more
+⁠
+Admin controls, domain verification, and analytics
+Enhanced support & ongoing account management
+Trusted by teams at
+Compare features across plans
+Free
+Plus
+Pro
+Team
+Enterprise
+Free
+Get Free
+Plus
+Get Plus
+Pro
+Get Pro
+Team
+Get Team
+Enterprise
+Contact sales
+Essentials
+Messages and interactions
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Chat history
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Access on web, iOS, Android
+Model Quality
+GPT-4o mini
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+Unlimited
+GPT-4o
+Limited
+Up to 5x Free
+Unlimited*
+Expanded
+Expanded
+GPT-4 access
+Standard
+Unlimited
+Expanded
+Expanded
+OpenAI o1
+Standard
+Unlimited*
+Standard
+Standard
+OpenAI o1-mini
+Standard
+Unlimited
+Standard
+Standard
+OpenAI o1 pro mode
+Response times
+Limited on bandwidth
+& availability
+Fast
+Fast
+Fast
+Fastest
+Context window
+8K
+32K
+128K
+32K
+128K
+Regular quality & speed updates as models improve
+Features
+Advanced voice
+Limited
+Unlimited*
+Advanced voice with video
+Coming soon
+Standard voice
+Memory
+Browse
+Limited
+Data analysis
+Limited
+Vision
+Limited
+File uploads
+Limited
+Discover & use GPTs
+Limited
+Create & share GPTs
+Share GPTs with your workspace
+Opportunities to test new features
+Image generation
+Limited
+Interactive tables and charts
+Sora
+Limited
+Learn more
+Expanded
+Learn more
+Privacy
+Content is used to train our models
+Opt-out available
+Learn more
+Opt-out available
+Learn more
+Opt-out available
+Learn more
+No.
+Read our Privacy commitment
+No.
+Read our Privacy commitment
+Security & Administration
+Unified billing
+Dedicated workspace
+GPTs analytics and management
+Admin console
+Bulk member management
+Admin roles
+Soc 2 Type 2 compliance
+SAML SSO
+SCIM
+Domain verification
+Granular GPT controls & group permissions
+Analytics dashboard
+Compliance API
+Customer Service
+Enhanced support
+Dedicated onboarding
+Ongoing account management
+Custom security review
+*Usage must be reasonable and comply with our
+policies
+⁠
+(opens in a new window)
+FAQ
+How does ChatGPT’s pricing work?
+The free version of ChatGPT is available to everyone. Paid plans (Plus, Team, and Enterprise) are priced per user per month. We offer monthly plans for Plus and Team and annual plans for Team and Enterprise.
+Is ChatGPT free to use?
+The free version of ChatGPT is available to everyone. Upgrading to Plus, Team, or Enterprise offers a more powerful experience through additional features and access to GPT-4.
+Does OpenAI offer a ChatGPT plan for educational institutions?
+Yes, ChatGPT Edu is an affordable plan built for universities to deploy AI more broadly across their campus communities. Powered by GPT-4o, ChatGPT Edu offers advanced capabilities, robust security and data privacy, and administrative controls.
+Contact our team
+to learn more.
+Does OpenAI offer a discount for nonprofits?
+Yes. Through OpenAI for Nonprofits, eligible nonprofits can receive a 20% discount on subscriptions to ChatGPT Team and a 50% discount to ChatGPT Enterprise.
+To apply for the ChatGPT Team discount,
+click here
+⁠
+(opens in a new window)
+. To apply for a nonprofit discount on ChatGPT Enterprise, please
+contact sales
+.
+How many users are supported on each subscription plan?
+Free and Plus plans are designed to be used by individuals. Team and Enterprise are for businesses. Team plans are available starting at 2 users. Please
+contact sales
+to learn more about our Enterprise plan.
+What are my payment options?
+You can purchase ChatGPT Plus or Team with any major credit card. For ChatGPT Enterprise, please
+contact sales
+for alternative payment options such as invoicing.
+How secure is ChatGPT?
+All data is encrypted in transit (TLS 1.2). Data at rest is encrypted at rest (AES-256), and strict access controls are used to limit who can access data. Our security team has an on-call rotation that has 24/7/365 coverage and is paged in case of any potential security incident. We offer a
+Bug Bounty Program
+for responsible disclosure of vulnerabilities discovered on our platform and products. Please visit our
+Trust Portal
+⁠
+(opens in a new window)
+for more details.
+How does ChatGPT use my data?
+We give you control over your data. Read more about
+how your data is used
+⁠
+(opens in a new window)
+and our
+Enterprise privacy
+.
+Our research
+Overview
+Index
+Latest advancements
+OpenAI o1
+OpenAI o1-mini
+GPT-4
+GPT-4o mini
+DALL·E 3
+Sora
+ChatGPT
+For Everyone
+For Teams
+For Enterprises
+ChatGPT login
+(opens in a new window)
+Download
+API
+Platform overview
+Pricing
+Documentation
+(opens in a new window)
+API login
+(opens in a new window)
+Explore more
+OpenAI for business
+Stories
+Safety overview
+Safety overview
+Company
+About us
+News
+Our Charter
+Security
+Residency
+Careers
+Terms & policies
+Terms of use
+Privacy policy
+Brand guidelines
+Other policies
+OpenAI © 2015–2025
+(opens in a new window)
+(opens in a new window)
+(opens in a new window)
+(opens in a new window)
+(opens in a new window)
+(opens in a new window)
+(opens in a new window)

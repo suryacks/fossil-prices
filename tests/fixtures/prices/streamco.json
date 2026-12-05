@@ -1,0 +1,101 @@
+{
+ "product": "StreamCo",
+ "category": "streaming",
+ "aliases": [
+  "Stream Co"
+ ],
+ "domains": [
+  "streamco.example"
+ ],
+ "pricing_url": "https://streamco.example/pricing",
+ "current": {
+  "plans": [
+   {
+    "plan": "Basic with Ads",
+    "plan_aliases": [
+     "Basic"
+    ],
+    "period": "month",
+    "price_usd": 7.99,
+    "seats": 1,
+    "with_ads": true,
+    "verified": true,
+    "evidence": "$7.99"
+   },
+   {
+    "plan": "Standard",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 17.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$17.99"
+   },
+   {
+    "plan": "Premium",
+    "plan_aliases": [],
+    "period": "month",
+    "price_usd": 24.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$24.99"
+   },
+   {
+    "plan": "Standard",
+    "plan_aliases": [],
+    "period": "year",
+    "price_usd": 179.99,
+    "seats": 1,
+    "with_ads": false,
+    "verified": true,
+    "evidence": "$179.99"
+   }
+  ],
+  "snapshot_txt": "tests/fixtures/snapshots/streamco.txt",
+  "source_url": "https://streamco.example/pricing"
+ },
+ "history": [
+  {
+   "plan": "Standard",
+   "period": "month",
+   "price_usd": 15.49,
+   "first_seen": "2023-01-10",
+   "last_seen": "2024-12-20",
+   "wayback_urls": [
+    "https://web.archive.org/web/20230110000000/https://example.com/"
+   ],
+   "evidence": "$15.49",
+   "verified": true
+  },
+  {
+   "plan": "Standard",
+   "period": "month",
+   "price_usd": 13.99,
+   "first_seen": "2022-01-05",
+   "last_seen": "2022-12-30",
+   "wayback_urls": [
+    "https://web.archive.org/web/20220105000000/https://example.com/"
+   ],
+   "evidence": "$13.99",
+   "verified": true
+  },
+  {
+   "plan": "Basic with Ads",
+   "period": "month",
+   "price_usd": 6.99,
+   "first_seen": "2022-11-01",
+   "last_seen": "2024-12-20",
+   "wayback_urls": [
+    "https://web.archive.org/web/20221101000000/https://example.com/"
+   ],
+   "evidence": "$6.99",
+   "verified": true
+  }
+ ],
+ "slug": "streamco",
+ "as_of": "2026-12-05",
+ "notes": "FICTIONAL test fixture, not real prices",
+ "service": "video"
+}

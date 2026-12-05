@@ -1,0 +1,152 @@
+Title: Grammarly Prices and Plans | Grammarly
+
+URL Source: https://www.grammarly.com/plans
+
+Markdown Content:
+Trusted by over 40 million people and 50,000 organizations
+
+![Image 1: Atlassian](https://static.grammarly.com/assets/files/2b97f9efa62a960ee19457c686f53bc6/atlassian.svg)
+
+![Image 2: Zoom](https://static.grammarly.com/assets/files/66539cce5181f699b4b95b0063ea3a0d/zoom.svg)
+
+![Image 3: Databricks](https://static.grammarly.com/assets/files/38d22e6293898d266212a971f531857b/databricks.svg)
+
+![Image 4: Atlassian](https://static.grammarly.com/assets/files/577f4e47edffb92b0cdf514bc46eb347/atlassian_small.svg)
+
+![Image 5: Zoom](https://static.grammarly.com/assets/files/318dc3983725d279196bbe21b6f3e12e/zoom_small.svg)
+
+For individuals
+
+## Free
+
+Write without spelling and grammar mistakes.
+
+### $0
+
+### USD
+
+/ month
+
+Write without mistakes
+
+See your writing tone
+
+Generate text with 100 AI prompts
+
+For eligible individuals and teams
+
+## Pro
+
+Achieve your goals with clear and confident writing.
+
+### $12
+
+### USD
+
+Try for free
+
+Email reminder 2 days before trial ends.
+
+$0 payment today
+
+Everything in Free, plus:
+
+Rewrite full sentences with a click
+
+Adjust your writing tone with ease
+
+Write fluently in English
+
+Unlimited personalized suggestions
+
+Detect plagiarism and AI generated text
+
+Generate text with 2,000 AI prompts
+
+For larger organizations
+
+## Enterprise
+
+Drive results across your organization with Grammarly, available through Superhuman Go.
+
+Everything in Pro, plus:
+
+Proactive AI that works everywhere
+
+Dedicated support
+
+BYOK encryption
+
+Custom roles and permissions
+
+Data loss prevention
+
+Cost center visibility
+
+## Compare Plans
+
+| Writing features | Free | Pro | Enterprise |
+| --- | --- | --- | --- |
+| Write without mistakes |  |  |  |
+| See your writing tone |  |  |  |
+| Adjust your writing tone |  |  |  |
+| Rewrite full sentences |  |  |  |
+| Write fluently in English |  |  |  |
+| Use inclusive language |  |  |  |
+| Keep your citations consistent |  |  |  |
+| Detect AI generated text |  |  |  |
+| Catch accidental plagiarism |  |  |  |
+| Generate text with AI prompts | 100 prompts / month | 2,000 prompts / member / month | Unlimited prompts / member / month |
+
+| Security features |  |  |  |
+| --- | --- | --- | --- |
+| Enterprise-grade privacy and security |  |  |  |
+| Account roles and permissions |  |  |  |
+| SAML single sign-on |  |  |  |
+| Feature Management Hub |  |  |  |
+| SCIM |  |  |  |
+| Managed mode |  |  |  |
+| Invite and domain capture |  |  |  |
+| User groups |  | 2 | Unlimited |
+| Custom roles |  |  |  |
+| Application and domain controls |  |  |  |
+| Client control |  |  |  |
+| Confidential mode |  |  |  |
+| Data loss prevention |  |  |  |
+| Audit Logs API |  |  |  |
+| Enterprise key management (BYOK) |  |  |  |
+| Session timeout |  |  |  |
+| Group-level security controls |  |  |  |
+| Cost center visibility |  |  |  |
+
+| Team features |  |  |  |
+| --- | --- | --- | --- |
+| ROI Report |  |  |  |
+| Effective Communication Score |  |  |  |
+| Style guide |  | 1 | Unlimited |
+| Brand tones |  | 1 | Unlimited |
+| Knowledge Share |  |  |  |
+| Snippets |  |  |  |
+| Analytics dashboard |  | Team Analytics | Team and Individual Analytics |
+
+| Customer support |  |  |  |
+| --- | --- | --- | --- |
+| Help center |  |  |  |
+| Priority support |  |  |  |
+| Dedicated support |  |  |  |
+
+## Frequently Asked Questions
+
+If you are currently a Premium subscriber, switching to Pro will cancel your Premium subscription, and you will receive a refund prorated to the remainder of your subscription.
+
+The Pro plan includes all of the advanced writing features included in Premium, such as tone suggestions and full-sentence rewrites, plus team features that were previously available only in the Business plan.
+
+Grammarly keeps security at the heart of our product, infrastructure, and company operations. [Learn more](https://www.grammarly.com/security) about our security practices. Grammarly’s SOC 2 (Type 2) report attests to our enterprise-grade system and organization controls regarding security, privacy, availability, and confidentiality.
+
+We accept major credit cards (Visa, American Express, Mastercard, Discover) or PayPal. If you are purchasing Grammarly Business for 10 or more members on an annual plan, you can request an invoice. Invoices can be paid by bank transfer (ACH/Wire), major credit cards, Apple Pay, and Google Pay. Note: PayPal cannot be used to pay invoices.
+
+Yes! [Learn more](https://www.grammarly.com/edu) about our discounts for educational institutions.
+
+## Ready to Achieve Your Goals?
+
+Looking for Enterprise? [Contact Sales](https://www.grammarly.com/contact/sales)

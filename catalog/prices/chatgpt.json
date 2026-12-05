@@ -1,0 +1,107 @@
+{
+  "product": "ChatGPT",
+  "slug": "chatgpt",
+  "category": "software_tools",
+  "aliases": [
+    "ChatGPT",
+    "ChatGPT Plus",
+    "ChatGPT Pro",
+    "ChatGPT Go",
+    "OpenAI ChatGPT"
+  ],
+  "domains": [
+    "chatgpt.com",
+    "openai.com",
+    "help.openai.com"
+  ],
+  "pricing_url": "https://chatgpt.com/pricing/",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/chatgpt/current.html",
+    "snapshot_txt": "catalog/snapshots/chatgpt/current.txt",
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://openai.com/chatgpt/pricing/ (redirects to https://chatgpt.com/pricing/); Pro tier prices from https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+    "plans": [
+      {
+        "plan": "ChatGPT Free",
+        "plan_aliases": [
+          "Free"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "### Free\n\nBest for trying out ChatGPT\n\n$0",
+        "verified": true
+      },
+      {
+        "plan": "ChatGPT Go",
+        "plan_aliases": [
+          "Go"
+        ],
+        "period": "month",
+        "price_usd": 8.0,
+        "seats": 1,
+        "with_ads": null,
+        "evidence": "### Go\n\nBest for longer conversations\n\n$8",
+        "verified": true
+      },
+      {
+        "plan": "ChatGPT Plus",
+        "plan_aliases": [
+          "Plus"
+        ],
+        "period": "month",
+        "price_usd": 20.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "### Plus\n\nBest for advanced work and productivity\n\n$20",
+        "verified": true
+      },
+      {
+        "plan": "ChatGPT Pro 100",
+        "plan_aliases": [
+          "Pro",
+          "Pro 100"
+        ],
+        "period": "month",
+        "price_usd": 100.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "| Pro 100 | $100 |",
+        "evidence_txt": "catalog/snapshots/chatgpt/help_pro_tiers.txt",
+        "verified": true
+      },
+      {
+        "plan": "ChatGPT Pro 200",
+        "plan_aliases": [
+          "Pro 200",
+          "Pro"
+        ],
+        "period": "month",
+        "price_usd": 200.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "| Pro 200 | $200 |",
+        "evidence_txt": "catalog/snapshots/chatgpt/help_pro_tiers.txt",
+        "verified": true
+      },
+      {
+        "plan": "ChatGPT Pro 500",
+        "plan_aliases": [
+          "Pro 500"
+        ],
+        "period": "month",
+        "price_usd": 500.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "| Pro 500 | $500 |",
+        "evidence_txt": "catalog/snapshots/chatgpt/help_pro_tiers.txt",
+        "verified": true
+      }
+    ]
+  },
+  "history": [],
+  "notes": "The pricing page shows Pro as 'From $100 / month'; the three Pro tier prices come from the official help article (saved as help_pro_tiers.txt; evidence_txt marks this). The page says paid consumer plans are monthly only; annual billing exists only for Business and Enterprise. with_ads is null for Free and Go because the saved page says nothing about ads. HISTORY: no consumer price that differs from today's was found. Wayback checks: Plus showed $20/month in every sampled snapshot (2024-01-10, 2024-07-01, 2025-01-02, 2025-07-02, 2025-09-06). Pro showed $200/month as a single tier on 2025-01-02, 2025-07-02 and 2025-09-06; per the help page that tier continues as Pro 200 at the same price ('The monthly price remains $200'), so there is no price-change row. Pro 100 and Pro 500 are newer tiers, and Go ($8) is newer. Snapshots from 2025-12 onward render prices client-side (numbers are not in the raw HTML text), so when Go and the Pro tiers first appeared could not be bracketed from saved snapshots. Business plans (Team/Business $25 per user/mo annual, $30 monthly in 2024-2025 snapshots) are excluded as non-consumer."
+}

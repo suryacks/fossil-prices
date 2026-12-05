@@ -1,0 +1,74 @@
+{
+  "product": "Spotify",
+  "slug": "spotify",
+  "category": "streaming",
+  "aliases": [
+    "Spotify",
+    "Spotify Premium"
+  ],
+  "domains": [
+    "spotify.com"
+  ],
+  "pricing_url": "https://www.spotify.com/us/premium/",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:06:00Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.spotify.com/us/premium/",
+    "plans": [
+      {
+        "plan": "Premium Individual",
+        "plan_aliases": [
+          "Individual",
+          "Spotify Premium"
+        ],
+        "period": "month",
+        "price_usd": 12.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Individual\n$0 for 3 months\n$12.99 / month after",
+        "verified": true
+      },
+      {
+        "plan": "Premium Student",
+        "plan_aliases": [
+          "Student"
+        ],
+        "period": "month",
+        "price_usd": 6.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Student\n$0 for 1 month\n$6.99 / month after",
+        "verified": true
+      },
+      {
+        "plan": "Premium Duo",
+        "plan_aliases": [
+          "Duo"
+        ],
+        "period": "month",
+        "price_usd": 18.99,
+        "seats": 2,
+        "with_ads": false,
+        "evidence": "Duo\n$18.99 / month\n2 Premium accounts",
+        "verified": true
+      },
+      {
+        "plan": "Premium Family",
+        "plan_aliases": [
+          "Family"
+        ],
+        "period": "month",
+        "price_usd": 21.99,
+        "seats": 6,
+        "with_ads": false,
+        "evidence": "Family\n$21.99 / month\nUp to 6 Premium accounts",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/spotify/current.html",
+    "snapshot_txt": "catalog/snapshots/spotify/current.txt"
+  },
+  "history": [],
+  "notes": "Intro offers: Individual $0 for 3 months, Student $0 for 1 month (new Premium users only; offer ends Dec 31, 2026). Audiobooks Access plan listed without a price in the snapshot (omitted). Free ad-supported tier exists (no price). History pending (Wayback Machine refusing connections from this IP)."
+}
