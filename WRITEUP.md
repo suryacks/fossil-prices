@@ -48,7 +48,7 @@ marketing problem with a measurable fix: dated, clearly labeled official pricing
 
 ## Limitations
 US prices only; JavaScript-rendered pages limit how many prices we could re-verify live; promo prices are not counted as
-current; we ran Opus with search on the budget questions only (cost); Gemini ran on the free tier with 1 trial, no search, and direct
+current; we ran Opus with search on the budget questions only: Sonnet with search was already at 1% on direct questions, so we spent the budget where models still fail; Gemini ran on the free tier with 1 trial, no search, and direct
 questions only (it hit the daily quota before finishing the stress test); 38 of Haiku's 594 search answers (6%) still
 report a failed search after retries; module B's outdated pages are synthetic (written by us with real old prices, on
 `.example` domains); the recommendation judge has not yet been checked against human labels; the price grader's

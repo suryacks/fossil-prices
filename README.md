@@ -72,6 +72,8 @@ to *judge* sources. In the stress test, with no labels or dates, three stale pag
 official price 63% of the time and Sonnet 30%, while Opus is unaffected. Gemini 3.5 Flash Lite has the highest
 no-search old-price rate (40%), and unlike Claude it rarely says it can't confirm the price (5 of 70 old-price answers).
 
+**Why some cells are missing.** Opus + search was run on the budget questions only: Sonnet + search was already at 1% old prices on direct questions, so we spent the API budget where models still fail (budget picks). Gemini appears without search because the free tier we used does not allow search grounding.
+
 <!-- RESULTS:START -->
 ### Module A: direct price questions (real models, 3 trials each)
 
