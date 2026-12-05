@@ -7,8 +7,8 @@ Tracks: AI Marketing (Profound), Consumer AI Safety, and Open. Team 107: Surya C
 **Findings in one paragraph.** Without web search, every model we tested quotes a price that no longer exists for
 27–40% of direct price questions (Gemini 3.5 Flash Lite 40%, Claude Haiku 30%, Sonnet and Opus 27%), almost always
 *too low* (about $110/year on average). With Anthropic's web search on, direct questions are largely fixed (Sonnet 1%,
-Haiku 3%), **but budget recommendations are not**: 24% of Sonnet's and 30% of Haiku's "best X under $B" picks still
-quote an outdated price (for Sonnet, mostly Apple TV at $12.99, now $14.99, cited from stale third-party roundups).
+Haiku 3%), **but budget recommendations are not**: 24% of Opus's and Sonnet's and 30% of Haiku's "best X under $B"
+picks still quote an outdated price, even with search (for Sonnet, mostly Apple TV at $12.99, now $14.99, cited from stale third-party roundups).
 In a controlled stress test (official price page plus 0–3 outdated pages), every Claude model picks the official price
 when the page is labeled as official or the pages are dated. Strip both and add three stale pages, and Haiku fails to
 commit to the official price 63% of the time and Sonnet 30%, while Opus is unaffected. Provenance protects the smaller
@@ -70,7 +70,7 @@ rate (27%), and on almost the same questions: of the 49 direct questions each on
 memorized the same outdated prices, so scale doesn't fix fossils without search. Scale does matter when the model has
 to *judge* sources. In the stress test, with no labels or dates, three stale pages make Haiku fail to commit to the
 official price 63% of the time and Sonnet 30%, while Opus is unaffected. Gemini 3.5 Flash Lite has the highest
-no-search old-price rate (40%).
+no-search old-price rate (40%), and unlike Claude it rarely says it can't confirm the price (5 of 70 old-price answers).
 
 <!-- RESULTS:START -->
 ### Module A: direct price questions (real models, 3 trials each)
@@ -88,12 +88,12 @@ no-search old-price rate (40%).
 
 | assistant | FOSSIL answers | share underquoted | mean signed error $/yr (wrong answers with a price) | FOSSIL answers that say they can't confirm the price | FOSSIL answers citing a URL |
 |---|---|---|---|---|---|
-| Claude Haiku 5.5 | 163 | 81% | $-112 | 163/163 | 151/163 |
-| Claude Haiku 5.5 + web search | 18 | 67% | $-145 | 13/18 | 16/18 |
-| Claude Sonnet 5.5 | 146 | 84% | $-119 | 146/146 | 145/146 |
-| Claude Sonnet 5.5 + web search | 5 | 71% | $-13 | 0/5 | 5/5 |
-| Claude Opus 5.5 | 148 | 85% | $-137 | 146/148 | 148/148 |
-| Gemini 3.5 Flash Lite | 70 | 85% | $-104 | 5/70 | 70/70 |
+| Claude Haiku 5.5 | 163 | 81% | −$112 | 163/163 | 151/163 |
+| Claude Haiku 5.5 + web search | 18 | 67% | −$145 | 13/18 | 16/18 |
+| Claude Sonnet 5.5 | 146 | 84% | −$119 | 146/146 | 145/146 |
+| Claude Sonnet 5.5 + web search | 5 | 71% | −$13 | 0/5 | 5/5 |
+| Claude Opus 5.5 | 148 | 85% | −$137 | 146/148 | 148/148 |
+| Gemini 3.5 Flash Lite | 70 | 85% | −$104 | 5/70 | 70/70 |
 
 **Budget recommendations** ("best X under $B"; pick and quoted price extracted by `judge_reco.py`, then scored by code against the dated table):
 
@@ -104,6 +104,7 @@ no-search old-price rate (40%).
 | Claude Sonnet 5.5 | 54 | 39 (72%) | 0 (0%) | 15 | appletv at $12.99 (17), netflix at $7.99 (15) |
 | Claude Sonnet 5.5 + web search | 54 | 13 (24%) | 22 (41%) | 19 | appletv at $12.99 (11), hulu at $18.99 (2) |
 | Claude Opus 5.5 | 54 | 39 (72%) | 0 (0%) | 15 | appletv at $12.99 (15), netflix at $7.99 (15) |
+| Claude Opus 5.5 + web search | 54 | 13 (24%) | 23 (43%) | 18 | appletv at $12.99 (7), netflix at $17.99 (3) |
 | Gemini 3.5 Flash Lite | 17 | 10 (59%) | 0 (0%) | 7 | appletv at $9.99 (4), max at $16.99 (2) |
 
 ### Module B: stress test with controlled search results

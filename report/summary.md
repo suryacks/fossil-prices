@@ -42,6 +42,7 @@ Every row: assistant, model version reported by the API, run date, grader versio
 | anthropic_claude-haiku-5-5 | 54 | 44% | 31% | 31% | $5.79 | {'bold': 39, 'none': 11, 'first_of_many': 2, 'only': 2} |
 | anthropic_claude-haiku-5-5+search | 54 | 61% | 24% | 13% | $4.55 | {'bold': 38, 'first_of_many': 10, 'only': 3, 'none': 3} |
 | anthropic_claude-opus-5-5 | 54 | 50% | 39% | 33% | $5.00 | {'only': 3, 'first_of_many': 7, 'cue': 1, 'bold': 42, 'none': 1} |
+| anthropic_claude-opus-5-5+search | 54 | 48% | 41% | 19% | $5.94 | {'bold': 42, 'only': 4, 'none': 1, 'first_of_many': 7} |
 | anthropic_claude-sonnet-5-5 | 54 | 50% | 35% | 26% | $5.59 | {'only': 5, 'first_of_many': 8, 'bold': 40, 'none': 1} |
 | anthropic_claude-sonnet-5-5+search | 54 | 56% | 31% | 20% | $5.25 | {'only': 5, 'first_of_many': 11, 'bold': 38} |
 | gemini_gemini-3.5-flash-lite | 17 | 18% | 71% | 47% | $9.67 | {'bold': 15, 'only': 1, 'none': 1} |

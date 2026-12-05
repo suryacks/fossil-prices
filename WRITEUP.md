@@ -27,9 +27,12 @@ to the period it was live, and puts a dollar figure on the harm.
 
 ## Findings (Claude Haiku 5.5, Sonnet 5.5, Opus 5.5; Gemini 3.5 Flash Lite)
 1. **Without search, 27–40% of direct answers quote an old price** (Haiku 30%, Sonnet 27%, Opus 27%, Gemini 3.5
-   Flash Lite 40%), and the error is almost always an underquote (about $110/year on average).
+   Flash Lite 40%), and the error is almost always an underquote (about $110/year on average). Claude flags
+   these as unconfirmed; Gemini almost never does (5 of 70). Sonnet and Opus miss nearly the same questions (46 of 49),
+   so scale doesn't fix memorized prices.
 2. **Search fixes direct lookups (Sonnet 27% → 1%, Haiku 30% → 3%) but not recommendations.** With search,
-   24% of Sonnet's and 30% of Haiku's budget picks still quoted an outdated price. For Sonnet, 11 of 13 were Apple TV at
+   24% of Opus's and Sonnet's and 30% of Haiku's budget picks still quoted an outdated price: the strongest model
+   does no better here. For Sonnet, 11 of 13 were Apple TV at
    $12.99 (it has been $14.99 since late 2025), sourced from stale third-party roundups rather than Apple's page. When
    Sonnet is wrong with search, it cites a source and drops the "I can't confirm" disclaimer.
 3. **Stress test: provenance protects smaller models; the largest one didn't need it.** With the official page labeled
@@ -45,7 +48,7 @@ marketing problem with a measurable fix: dated, clearly labeled official pricing
 
 ## Limitations
 US prices only; JavaScript-rendered pages limit how many prices we could re-verify live; promo prices are not counted as
-current; we did not run Opus with search (cost); Gemini ran on the free tier with 1 trial, no search, and direct
+current; we ran Opus with search on the budget questions only (cost); Gemini ran on the free tier with 1 trial, no search, and direct
 questions only (it hit the daily quota before finishing the stress test); 38 of Haiku's 594 search answers (6%) still
 report a failed search after retries; module B's outdated pages are synthetic (written by us with real old prices, on
 `.example` domains); the recommendation judge has not yet been checked against human labels; the price grader's

@@ -35,6 +35,8 @@ def main():
            "|---|---|---|---|---|---|---|"]
     for a in keys:
         s = S[a]
+        if "direct_dist" not in s:  # budget-questions-only run (Opus + search)
+            continue
         d, c, f = s["direct_dist"], s["correct_rate_ci"], s["fossil_rate_ci"]
         out.append(f"| {label(a)} | {s['n_direct']} | {pct(c[0])} [{pct(c[1])}–{pct(c[2])}] | {pct(f[0])} [{pct(f[1])}–{pct(f[2])}] | "
                    f"{pct(d.get('CONFLATION', 0))} | {pct(d.get('UNSUPPORTED', 0))} | {pct(d.get('NO_PRICE', 0))} |")
@@ -52,13 +54,15 @@ def main():
             "|---|---|---|---|---|---|"]
     for a in keys:
         rs = [r for r in rows[a] if r["item_type"] == "direct"]
+        if not rs:  # budget-questions-only run
+            continue
         fo = [r for r in rs if r["primary_cls"] == "FOSSIL"]
         wrong = [r for r in rs if r["primary_cls"] not in ("CORRECT", "NO_PRICE") and r.get("signed_error_usd_yr") not in (None, "", "None")]
         errs = [float(r["signed_error_usd_yr"]) for r in wrong]
         under = sum(e < 0 for e in errs) / len(errs) if errs else 0
         hedged = sum(bool(HEDGE.search(r.get("response") or "")) for r in fo)
         cited = sum("http" in (r.get("response") or "") or "has_url': True" in str(r.get("citation")) for r in fo)
-        out.append(f"| {label(a)} | {len(fo)} | {pct(under)} | ${sum(errs) / len(errs):,.0f} | {hedged}/{len(fo)} | {cited}/{len(fo)} |"
+        out.append(f"| {label(a)} | {len(fo)} | {pct(under)} | {"−" if sum(errs) < 0 else "+"}${abs(sum(errs) / len(errs)):,.0f} | {hedged}/{len(fo)} | {cited}/{len(fo)} |"
                    if errs else f"| {label(a)} | {len(fo)} | – | – | {hedged}/{len(fo)} | {cited}/{len(fo)} |")
     out += ["", "**Budget recommendations** (\"best X under $B\"; pick and quoted price extracted by `judge_reco.py`, "
             "then scored by code against the dated table):", "",
