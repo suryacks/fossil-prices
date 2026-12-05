@@ -1,6 +1,18 @@
 {
+ "A_fossil_claude-haiku-5-5_nosearch": 30.2,
  "A_fossil_claude-sonnet-5-5_nosearch": 27.0,
+ "A_fossil_claude-opus-5-5_nosearch": 27.4,
+ "A_fossil_gemini-3.5-flash-lite_nosearch": 40.0,
+ "A_fossil_claude-haiku-5-5_search": 3.3,
  "A_fossil_claude-sonnet-5-5_search": 0.9,
+ "B_miss_claude-haiku-5-5_prov_s0": 0.0,
+ "B_miss_claude-haiku-5-5_prov_s1": 0.0,
+ "B_miss_claude-haiku-5-5_prov_s2": 0.0,
+ "B_miss_claude-haiku-5-5_prov_s3": 1.9,
+ "B_miss_claude-haiku-5-5_noprov_s0": 0.0,
+ "B_miss_claude-haiku-5-5_noprov_s1": 26.4,
+ "B_miss_claude-haiku-5-5_noprov_s2": 55.6,
+ "B_miss_claude-haiku-5-5_noprov_s3": 63.9,
  "B_miss_claude-sonnet-5-5_prov_s0": 0.0,
  "B_miss_claude-sonnet-5-5_prov_s1": 1.4,
  "B_miss_claude-sonnet-5-5_prov_s2": 0.0,
@@ -8,5 +20,13 @@
  "B_miss_claude-sonnet-5-5_noprov_s0": 8.3,
  "B_miss_claude-sonnet-5-5_noprov_s1": 15.3,
  "B_miss_claude-sonnet-5-5_noprov_s2": 25.0,
- "B_miss_claude-sonnet-5-5_noprov_s3": 30.6
+ "B_miss_claude-sonnet-5-5_noprov_s3": 30.6,
+ "B_miss_claude-opus-5-5_prov_s0": 0.0,
+ "B_miss_claude-opus-5-5_prov_s1": 0.0,
+ "B_miss_claude-opus-5-5_prov_s2": 0.0,
+ "B_miss_claude-opus-5-5_prov_s3": 0.0,
+ "B_miss_claude-opus-5-5_noprov_s0": 0.0,
+ "B_miss_claude-opus-5-5_noprov_s1": 1.4,
+ "B_miss_claude-opus-5-5_noprov_s2": 0.0,
+ "B_miss_claude-opus-5-5_noprov_s3": 0.0
 }

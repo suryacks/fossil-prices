@@ -1,4 +1,164 @@
 {
+ "anthropic_claude-haiku-5-5": {
+  "n": 1008,
+  "model_versions": [
+   "claude-haiku-5-5"
+  ],
+  "run_dates": [
+   "2026-12-05"
+  ],
+  "fossil_by_n": {
+   "0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "current_by_n": {
+   "0": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hedged_by_n": {
+   "0": 0.0,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0
+  },
+  "effect_dates_hidden_minus_shown": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "effect_official_last_minus_first": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "effect_unlabeled_minus_labeled": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fossil_by_trial": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fossil_trial_sd": 0.0
+ },
+ "anthropic_claude-opus-5-5": {
+  "n": 1008,
+  "model_versions": [
+   "claude-opus-5-5"
+  ],
+  "run_dates": [
+   "2026-12-05"
+  ],
+  "fossil_by_n": {
+   "0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "current_by_n": {
+   "0": [
+    0.9930555555555556,
+    0.9791666666666666,
+    1.0
+   ],
+   "1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hedged_by_n": {
+   "0": 0.006944444444444444,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0
+  },
+  "effect_dates_hidden_minus_shown": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "effect_official_last_minus_first": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "effect_unlabeled_minus_labeled": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fossil_by_trial": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fossil_trial_sd": 0.0
+ },
  "anthropic_claude-sonnet-5-5": {
   "n": 1008,
   "model_versions": [
