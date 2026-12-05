@@ -30,9 +30,9 @@ XFADE = 0.45
 CAPTIONS = [
     "AI assistants quote subscription prices that no longer exist.",
     "Ground truth is evidence-checked, so every wrong answer can be traced to the year it came from.",
-    "Real-world test: search helps a lot, but how much depends on the model.",
-    "For Claude Sonnet 5.5, a wrong answer with search looks sourced and certain.",
-    "Strip dates and sources, and the model can no longer tell which price is real.",
+    "Real-world test: search fixes direct price questions.",
+    "Recommendations still lean on outdated prices, and look sourced while doing it.",
+    "Labels and dates protect smaller models; the largest wasn't fooled.",
     "Graders checked against blind human labels.",
     "Fossil Prices · Surya Chandrakasan & Ved Mistry · Team 107",
 ]
@@ -135,6 +135,10 @@ def load_jsonl(p):
     return [json.loads(l) for l in Path(p).read_text().splitlines() if l.strip()]
 
 
+def collections_mode(xs):
+    return max(set(xs), key=xs.count)
+
+
 def load_data():
     D = {}
     rows = [r for f in sorted((ROOT / "results" / "scored").glob("*.jsonl")) for r in load_jsonl(f)]
@@ -211,6 +215,24 @@ def load_data():
     for (m, s), v in reco.items():
         D["reco_counts"][f"{m}|{int(s)}"] = (v[0], v[1])
 
+    # budget questions, judged: share of recommendations whose pick rests on an outdated price
+    D["reco_pick"] = {}
+    D["apple_pick"] = None
+    for f in sorted((ROOT / "results" / "reco_judged").glob("*.jsonl")):
+        rs = load_jsonl(f)
+        if not rs:
+            continue
+        a0 = rs[0]["assistant"]
+        key = f"{base_model(a0)}|{int(a0.endswith('+search'))}"
+        out = [r for r in rs if r["reco_verdict"] == "OUTDATED_PRICE_PICK"]
+        D["reco_pick"][key] = (len(out), len(rs))
+        if key == "claude-sonnet-5-5|1" and out:
+            ap = [r for r in out if r.get("judged_product") == "appletv"]
+            if ap:
+                pr = collections_mode([r["judged_price"] for r in ap])
+                third = [r for r in ap if r["judged_price"] == pr and r["citation"].get("urls") and
+                         not any("apple.com" in u for u in r["citation"]["urls"])]
+                D["apple_pick"] = {"price": pr, "n": len(third), "of": len(out)}
     p = ROOT / "audit" / "agreement_human.json"
     D["agree"] = json.loads(p.read_text()) if p.exists() else {}
     return D
@@ -329,9 +351,12 @@ def scene_chart_a(cv, t, D):
         cv.text((cx, B + 42), NAMES[m], F("b", 32), alpha=a, anchor="mm")
         for j, (s, col) in enumerate([(0, BLUE), (1, ORANGE)]):
             v = D["fossil"].get(f"{m}|{s}")
-            if v is None:
-                continue
+            x = cx + (j - 1) * (bw + 10) + 5
             t0 = 1.2 + 0.3 * i + 0.5 * j
+            if v is None:
+                cv.text((x + bw / 2, B - 24), "not run", F("r", 24), fill=INK2,
+                        alpha=ease(prog(t, t0, t0 + 0.6)), anchor="mm")
+                continue
             p = eout(prog(t, t0, t0 + 1.6))
             h = (B - T) * v / ymax * p
             x = cx + (j - 1) * (bw + 10) + 5
@@ -341,8 +366,9 @@ def scene_chart_a(cv, t, D):
             if p > 0.02:
                 cv.text((x + bw / 2, B - h - 26), f"{v * p:.0f}%", F("b", 40), alpha=clamp(p * 3), anchor="mm")
     a2 = ease(prog(t, 0.5, 1.2))
-    cv.text((120, 215), "Share of answers that quote a price that no longer exists. Wrong answers lean low.",
-            F("r", 32), fill=INK2, alpha=a2, anchor="lm")
+    ns = [D["fossil"][f"{m}|0"] for m in models if f"{m}|0" in D["fossil"]]
+    cv.text((120, 215), f"Without search, every model quotes dead prices {min(ns):.0f}–{max(ns):.0f}% of the time. "
+            "Search fixes direct questions.", F("r", 32), fill=INK2, alpha=a2, anchor="lm")
 
 
 def bubble(cv, box, lines, font, alpha, hl_lines=0, hl=BLUE):
@@ -353,59 +379,62 @@ def bubble(cv, box, lines, font, alpha, hl_lines=0, hl=BLUE):
 
 
 def scene_tone(cv, t, D):
-    title(cv, "Claude Sonnet 5.5: search changes the tone, not just the answer", t, size=50)
-    th = D["tone"].get("claude-haiku-5-5|1")
-    if th and th["n"]:
-        cv.text((120, 215), f"Sonnet only. The smaller Claude Haiku 5.5 with search still says “I can't confirm” on "
-                f"{th['disclaim']} of {th['n']} wrong answers.", F("r", 30), fill=INK2,
-                alpha=ease(prog(t, 0.5, 1.2)), anchor="lm")
+    rp = D["reco_pick"]
+    ss = rp.get("claude-sonnet-5-5|1")
+    if not ss:
+        return
+    pct = 100 * ss[0] / ss[1]
+    title(cv, f"Budget picks: 1 in {round(100 / pct)} used an outdated price, even with search", t, size=48)
+    cv.text((120, 215), "“What's the best plan under $X?”  Share of recommendations built on a price that no longer exists.",
+            F("r", 30), fill=INK2, alpha=ease(prog(t, 0.5, 1.2)), anchor="lm")
+    # left: horizontal bars
+    bars = []
+    for m in ("claude-sonnet-5-5", "claude-haiku-5-5"):
+        for sflag, col, lab in ((0, BLUE, "no search"), (1, ORANGE, "with search")):
+            v = rp.get(f"{m}|{sflag}")
+            if v:
+                bars.append((f"{NAMES[m].replace('Claude ', '')}, {lab}", 100 * v[0] / v[1], col, f"{m}|{sflag}"))
+    L0, LW = 120, 380
+    BL, BR = L0 + LW, 960
+    a = ease(prog(t, 0.8, 1.4))
+    for i, (lab, v, col, key) in enumerate(bars):
+        y = 330 + i * 110
+        p = eout(prog(t, 1.2 + 0.35 * i, 2.8 + 0.35 * i))
+        hero = key == "claude-sonnet-5-5|1"
+        cv.text((L0, y), lab, F("b" if hero else "r", 30), fill=INK if hero else INK2, alpha=a, anchor="lm")
+        cv.rrect((BL, y - 26, BR, y + 26), 8, fill=CARD, alpha=a)
+        wv = (BR - BL) * v / 100 * p
+        if wv > 2:
+            cv.rrect((BL, y - 26, BL + wv, y + 26), 8, fill=col, alpha=1)
+        if p > 0.02:
+            cv.text((BL + wv + 16, y), f"{v * p:.0f}%", F("b", 40 if hero else 34), alpha=clamp(p * 3), anchor="lm")
+    # right: concrete example
+    x0, x1 = 1060, W - 120
+    t0 = 6.0
+    al = ease(prog(t, t0, t0 + 0.6))
+    pe = eout(prog(t, t0, t0 + 0.8))
+    y = 260 + 30 * (1 - pe)
+    cv.rrect((x0, y + 30, x0 + 300, y + 80), 25, fill=ORANGE, alpha=al)
+    cv.text((x0 + 150, y + 55), "Sonnet, with search", F("b", 28), fill=(255, 255, 255), alpha=al, anchor="mm")
     f = F("r", 32)
-    colw = (W - 240 - 60) / 2
+    lines = wrap(D["ex_right"], f, x1 - x0 - 72) + [f"Source: {D['ex_right_src']}/…"]
+    bh = 46 + 44 * len(lines) + 20
+    bubble(cv, (x0, y + 100, x1, y + 100 + bh), lines, f, al)
+    a2 = ease(prog(t, t0 + 1.5, t0 + 2.2))
+    yb = y + 100 + bh
+    cv.text((x0 + 6, yb + 44), f"Actual price: ${D['appletv']:.2f}/month", F("b", 34), fill=ORANGE, alpha=a2, anchor="lm")
+    ap = D.get("apple_pick")
+    if ap:
+        cv.text((x0 + 6, yb + 94), f"{ap['n']} of Sonnet's {ap['of']} outdated picks: Apple TV at ${ap['price']:.2f},",
+                F("r", 30), fill=INK2, alpha=a2, anchor="lm")
+        cv.text((x0 + 6, yb + 134), "cited from third-party roundups, not Apple.", F("r", 30), fill=INK2, alpha=a2, anchor="lm")
+    # bottom: Sonnet tone line
     tn, ts = D["tone"].get("claude-sonnet-5-5|0"), D["tone"].get("claude-sonnet-5-5|1")
-    for k, (lab, col, ex, actual, hl_text, stat, t0) in enumerate([
-        ("No web search", BLUE, D["ex_left"], f"Actual price: ${D['spotify_family']:.2f}/month",
-         "I can't browse the web, so I can't confirm the current price.",
-         f"{tn['disclaim']} of {tn['n']} wrong answers said “I can't confirm”" if tn else "", 1.0),
-        ("With web search", ORANGE, D["ex_right"] + f"\nSource: {D['ex_right_src']}/…",
-         f"Actual price: ${D['appletv']:.2f}/month",
-         None, f"{ts['disclaim']} of {ts['n']} said “I can't confirm”; all {ts['url']} cited a source" if ts else "", 3.6)]):
-        if not ex:
-            continue
-        x = 120 + k * (colw + 60)
-        p = eout(prog(t, t0, t0 + 0.8))
-        al = ease(prog(t, t0, t0 + 0.6))
-        y = 260 + 40 * (1 - p)
-        cv.rrect((x, y, x + 260, y + 50), 25, fill=col, alpha=al)
-        cv.text((x + 130, y + 25), lab, F("b", 28), fill=(255, 255, 255), alpha=al, anchor="mm")
-        if hl_text and ex.startswith(hl_text):
-            hl_lines = wrap(hl_text, f, colw - 72)
-            lines = hl_lines + wrap(ex[len(hl_text):].strip(), f, colw - 72)
-            nh = len(hl_lines)
-        else:
-            lines, nh = wrap(ex, f, colw - 72), 0
-        bh = 46 + 44 * len(lines) + 20
-        bubble(cv, (x, y + 70, x + colw, y + 70 + bh), lines, f, al, hl_lines=nh, hl=BLUE)
-        a2 = ease(prog(t, t0 + 1.4, t0 + 2.1))
-        cv.text((x + 6, y + 70 + bh + 40), actual, F("b", 34), fill=ORANGE, alpha=a2, anchor="lm")
-        cv.text((x + 6, y + 70 + bh + 90), stat, F("r", 30), fill=INK2, alpha=a2, anchor="lm")
-    # budget stat: shown as a count so it can't be mistaken for the stress-test percentages
-    rc = D["reco_counts"].get("claude-sonnet-5-5|1")
-    if rc and rc[1]:
-        k, nn = rc
-        p = eout(prog(t, 8.0, 9.8))
-        a = ease(prog(t, 8.0, 8.6))
-        big = F("b", 96)
-        txt = f"{round(k * p)} of {nn}"
-        cv.text((120, 870), txt, big, fill=ORANGE, alpha=a, anchor="lm")
-        x2 = 120 + big.getlength(f"{k} of {nn}") + 40
-        cv.text((x2, 830), f"budget questions (“best plan under $X”) were steered by an outdated price",
-                F("r", 30), alpha=a, anchor="lm")
-        cv.text((x2, 868), f"({100 * k / nn:.0f}%), even with web search (Claude Sonnet 5.5).",
-                F("r", 30), alpha=a, anchor="lm")
-        rv = [v for kk, v in D["reco_misled"].items() if kk.split("|")[0] in ("claude-haiku-5-5", "claude-sonnet-5-5")]
-        if len(rv) > 1:
-            cv.text((x2, 906), f"Search barely helps here: {min(rv):.0f}–{max(rv):.0f}% for Haiku and Sonnet, "
-                    f"with or without it.", F("r", 30), fill=INK2, alpha=a, anchor="lm")
+    if tn and ts:
+        a3 = ease(prog(t, 11.0, 11.8))
+        cv.text((120, 885), f"Tone (Claude Sonnet 5.5): without search, {tn['disclaim']} of {tn['n']} wrong answers said "
+                f"“I can't confirm”. With search, {ts['disclaim']} of {ts['n']} did; all {ts['url']} cited a source.",
+                F("r", 28), fill=INK, alpha=a3, anchor="lm")
 
 
 def scene_chart_b(cv, t, D):
@@ -436,7 +465,7 @@ def scene_chart_b(cv, t, D):
         lx += 62 + lf.getlength(lab) + 56
     gap = 70
     pw = (W - 240 - 120 - gap * (n - 1)) / n
-    span = 0.66 if full else 0.88
+    span = 0.66 if full else 0.74
     T, B = 370, 780
     for k, m in enumerate(models):
         L = 240 + k * (pw + gap)
@@ -462,9 +491,23 @@ def scene_chart_b(cv, t, D):
                 ends.append([B - (B - T) * vals[-1] / ymax, key, vals[-1]])
         ends.sort()
         mingap = 50 if full else 40
-        for j in range(1, len(ends)):
-            ends[j][0] = max(ends[j][0], ends[j - 1][0] + mingap)
-        label_y = {e[1]: e[0] for e in ends}
+        # lines ending at the same rounded value share one neutral label
+        merged = {}
+        for e in ends:
+            merged.setdefault(round(e[2]), []).append(e)
+        groups = sorted(merged.values(), key=lambda g: g[0][0])
+        ys_ = [g[0][0] for g in groups]
+        for j in range(1, len(ys_)):
+            ys_[j] = max(ys_[j], ys_[j - 1] + mingap)
+        over = ys_[-1] - B if ys_ else 0
+        if over > 0:
+            ys_ = [y - over for y in ys_]
+        label_y, label_show, label_col = {}, {}, {}
+        for g, y in zip(groups, ys_):
+            for idx, e in enumerate(g):
+                label_y[e[1]] = y
+                label_show[e[1]] = idx == len(g) - 1
+                label_col[e[1]] = INK if len(g) > 1 else None
         for key, col, _, suf, t0, t1 in SER:
             t0 += 0.25 * k
             t1 += 0.25 * k
@@ -490,15 +533,20 @@ def scene_chart_b(cv, t, D):
             v_end = [v for v in ys if v is not None][-1]
             ae = ease(prog(t, t1 - 0.1, t1 + 0.5))
             ex, _ = pts[-1]
-            lab = f"{v_end:.0f}%" + (suf if full else "")
-            cv.text((ex + 26, label_y[key]), lab, F("b", 40 if full else 32), fill=col, alpha=ae, anchor="lm")
-    # one-line readout of the hardest condition, using the first model's numbers
-    m0 = models[0]
-    old = D["curves"][f"{m0}|old"][-1]
-    und = D["curves"][f"{m0}|undecided"][-1]
+            if label_show.get(key):
+                lab = f"{v_end:.0f}%" + (suf if full and not label_col[key] else "")
+                if label_col[key] and not full:
+                    lab = f"all {v_end:.0f}%"
+                cv.text((ex + 26, label_y[key]), lab, F("b", 40 if full else 32), fill=label_col[key] or col,
+                        alpha=ae, anchor="lm")
+    # one-line readout of the hardest condition
+    parts = []
+    for m in models:
+        o, u = D["curves"][f"{m}|old"][-1], D["curves"][f"{m}|undecided"][-1]
+        parts.append(f"{NAMES[m].replace('Claude ', '').replace(' 5.5', '')} {o:.0f}% / {u:.0f}%")
     a2 = ease(prog(t, 13.0, 13.8))
-    cv.text((120, 905), f"No labels or dates, 3 outdated pages ({NAMES[m0]}):  {old:.0f}% picked old  ·  "
-            f"{und:.0f}% wouldn't choose (said sources disagree)  ·  judged by Claude Haiku 5.5",
+    cv.text((120, 905), "No labels or dates, 3 outdated pages (picked old / wouldn't choose):  " + "  ·  ".join(parts)
+            + "  ·  judged by Claude Haiku 5.5",
             F("r", 26), fill=INK2, alpha=a2, anchor="lm")
 
 
