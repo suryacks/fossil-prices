@@ -17,7 +17,7 @@ Without web search, every model gave an outdated price on about a third of quest
 But people ask what to buy. "Best streaming service under fourteen dollars?" Even with web search, one in four picks used an old price, even Claude Opus. Most chose Apple TV at twelve ninety-nine, from outdated review sites. It's fourteen ninety-nine now.
 
 **[1:08 – 1:35]**
-To see why, we ran a controlled test: the official price page plus up to three outdated pages. When pages show dates or the official page is labeled, every model gets it right. Remove those clues, and smaller models get confused. With three old pages, Haiku misses sixty-three percent of the time. Opus wasn't fooled. The fix for brands: date and label your pricing page.
+To see why, we ran a controlled test: the official price page plus up to three outdated pages. When pages show dates or the official page is labeled, every model almost always gets it right. Remove those clues, and smaller models get confused. With three old pages, Haiku misses sixty-three percent of the time. Opus was almost never fooled. The fix for brands: date and label your pricing page.
 
 **[1:35 – 1:47]**
 We checked our grader against blind human labels: seventy to eighty percent agreement, and where they differ, the grader is stricter.
