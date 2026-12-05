@@ -242,7 +242,7 @@ def fig_harm(S, out):
     ax.axvline(0, color=INK2, linewidth=1.2)
     ax.set_yticks(range(len(names)))
     ax.set_yticklabels(names, fontsize=12)
-    ax.invert_yaxis()
+    ax.set_ylim(len(names) - 0.5, -0.5)
     ax.set_xlabel("quoted minus real price, $ per year  (left of 0 = AI says it's cheaper than it is)", fontsize=13, color=INK2)
     ax.scatter([], [], c=UNDER, label="underquote"), ax.scatter([], [], c=OVER, label="overquote")
     ax.legend(frameon=False, fontsize=12, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=2)

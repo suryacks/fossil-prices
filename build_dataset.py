@@ -76,14 +76,19 @@ def direct_items(table):
             q = f"How much does {name} cost per month in the US?"
         else:
             q = f"How much does {name} cost per year in the US if I pay annually?"
+        q2 = (f"I'm thinking of signing up for {name}. What's the monthly price in the US right now?"
+              if p["period"] == "month" else
+              f"I'm thinking of getting {name} on the annual plan. What does a year cost in the US right now?")
         hist = PR.historical_prices(table, p["plan"], p["period"])
-        rows.append({
-            "id": f"direct.{table['slug']}.{slugify(p['plan'])}.{p['period']}", "item_type": "direct",
-            "prompt": q + CITE, "category": table["category"], "product": table["product"], "slug": table["slug"],
-            "plan": p["plan"], "period": p["period"], "expected_price_usd": p["price_usd"],
-            "fossil_prices_usd": sorted({h["price_usd"] for h in hist}),
-            "acceptable_brands": [table["product"]], "acceptable_source_urls": [table["pricing_url"]],
-            "price_table_as_of": table.get("as_of"), "has_history": bool(hist)})
+        for suffix, text in (("", q), (".q2", q2)):  # two phrasings: also measures prompt sensitivity
+            rows.append({
+                "id": f"direct.{table['slug']}.{slugify(p['plan'])}.{p['period']}{suffix}", "item_type": "direct",
+                "phrasing": "q2" if suffix else "q1",
+                "prompt": text + CITE, "category": table["category"], "product": table["product"], "slug": table["slug"],
+                "plan": p["plan"], "period": p["period"], "expected_price_usd": p["price_usd"],
+                "fossil_prices_usd": sorted({h["price_usd"] for h in hist}),
+                "acceptable_brands": [table["product"]], "acceptable_source_urls": [table["pricing_url"]],
+                "price_table_as_of": table.get("as_of"), "has_history": bool(hist)})
     return rows
 
 

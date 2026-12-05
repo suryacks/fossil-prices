@@ -94,7 +94,7 @@ def test_named_brand(tables):
 def test_dataset_items(tables, tmp_path):
     rows = B.build(FX, tmp_path / "d.jsonl", quiet=True)
     direct = [r for r in rows if r["item_type"] == "direct"]
-    assert len(direct) == sum(len(t["current"]["plans"]) for t in tables.values())
+    assert len(direct) == 2 * sum(len(t["current"]["plans"]) for t in tables.values())
     for r in rows:  # Profound format
         assert {"id", "prompt", "category", "acceptable_brands", "acceptable_source_urls"} <= set(r)
     reco = [r for r in rows if r["item_type"] == "reco"]

@@ -1,0 +1,103 @@
+{
+  "product": "HBO Max",
+  "slug": "max",
+  "category": "streaming",
+  "aliases": [
+    "HBO Max",
+    "Max",
+    "HBO"
+  ],
+  "domains": [
+    "hbomax.com",
+    "max.com"
+  ],
+  "pricing_url": "https://www.hbomax.com/",
+  "as_of": "2026-12-05",
+  "current": {
+    "fetched_at": "2026-12-05T17:07:30Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.hbomax.com/",
+    "plans": [
+      {
+        "plan": "Basic With Ads",
+        "plan_aliases": [
+          "With Ads",
+          "Basic"
+        ],
+        "period": "month",
+        "price_usd": 10.99,
+        "seats": 2,
+        "with_ads": true,
+        "evidence": "MLB on TBS\n$\n10.99\n/month",
+        "verified": true
+      },
+      {
+        "plan": "Basic With Ads",
+        "plan_aliases": [
+          "With Ads",
+          "Basic"
+        ],
+        "period": "year",
+        "price_usd": 109.99,
+        "seats": 2,
+        "with_ads": true,
+        "evidence": "$\n109.99\n/year",
+        "verified": true
+      },
+      {
+        "plan": "Standard",
+        "plan_aliases": [
+          "Ad-Free"
+        ],
+        "period": "month",
+        "price_usd": 18.49,
+        "seats": 2,
+        "with_ads": false,
+        "evidence": "$\n18.49\n/month",
+        "verified": true
+      },
+      {
+        "plan": "Standard",
+        "plan_aliases": [
+          "Ad-Free"
+        ],
+        "period": "year",
+        "price_usd": 184.99,
+        "seats": 2,
+        "with_ads": false,
+        "evidence": "$\n184.99\n/year",
+        "verified": true
+      },
+      {
+        "plan": "Premium",
+        "plan_aliases": [
+          "Ultimate Ad-Free",
+          "4K"
+        ],
+        "period": "month",
+        "price_usd": 22.99,
+        "seats": 4,
+        "with_ads": false,
+        "evidence": "$\n22.99\n/month",
+        "verified": true
+      },
+      {
+        "plan": "Premium",
+        "plan_aliases": [
+          "Ultimate Ad-Free",
+          "4K"
+        ],
+        "period": "year",
+        "price_usd": 229.99,
+        "seats": 4,
+        "with_ads": false,
+        "evidence": "$\n229.99\n/year",
+        "verified": true
+      }
+    ],
+    "snapshot_html": "catalog/snapshots/max/current.html",
+    "snapshot_txt": "catalog/snapshots/max/current.txt"
+  },
+  "history": [],
+  "notes": "seats = simultaneous streams from the plan cards (Basic With Ads 2, Standard 2, Premium 4, only 2 for sports). Disney+/Hulu/HBO Max bundles ($21.99 / $34.99 per month) omitted. History not collected (time; lower priority product)."
+}

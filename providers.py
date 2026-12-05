@@ -247,7 +247,7 @@ def mock_reply(model, messages, system=None):
     else:
         t = best[0]
     plans = t["current"]["plans"]
-    want = "year" if "per year" in q else "month"
+    want = "year" if ("per year" in q or "annual" in q) else "month"
     named = [p for p in sorted(plans, key=lambda p: -len(p["plan"])) if p["plan"].lower() in q.lower()]
     plan = next((p for p in named if p["period"] == want), named[0] if named else plans[0])
     hist = [x for x in t.get("history", []) if x["plan"] == plan["plan"] and x["period"] == plan["period"]]

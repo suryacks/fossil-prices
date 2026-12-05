@@ -56,7 +56,7 @@ def main():
     ap.add_argument("--products")
     ap.add_argument("--n", type=int)
     ap.add_argument("--trials", type=int, default=3)
-    ap.add_argument("--concurrency", type=int, default=8)
+    ap.add_argument("--concurrency", type=int, default=12)
     ap.add_argument("--offline", action="store_true", help="skip live URL checks when scoring")
     ap.add_argument("--module", default="both", choices=["a", "b", "both"])
     ap.add_argument("--dry-run", action="store_true")
@@ -84,7 +84,7 @@ def main():
         have = {key(i.get("slug")): i.get("slug") for i in items if i.get("slug")}
         prods = [have[key(p)] for p in pilot_products if key(p) in have]
         prods += [s for s in sorted(have.values()) if s not in prods][: max(0, 8 - len(prods))]
-        items = R.select(items, "direct", prods)
+        items = [i for i in R.select(items, "direct", prods) if i.get("phrasing") == "q1"]
         b_items = [i for i in b_items if i["slug"] in prods and i["authority"] == "labeled"]
         a.trials = 1 if a.trials == 3 else a.trials
         models = a.models.split(",") if a.models else (["mock:shopper", "mock:shopper+search"] if a.mock

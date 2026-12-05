@@ -1,0 +1,189 @@
+{
+  "product": "Dropbox",
+  "slug": "dropbox",
+  "category": "productivity_storage",
+  "aliases": [
+    "Dropbox",
+    "Dropbox Plus",
+    "Dropbox Basic",
+    "Dropbox Family",
+    "Dropbox Essentials"
+  ],
+  "domains": [
+    "dropbox.com"
+  ],
+  "pricing_url": "https://www.dropbox.com/plans",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/dropbox/current.html",
+    "snapshot_txt": "catalog/snapshots/dropbox/current.txt",
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.dropbox.com/plans",
+    "plans": [
+      {
+        "plan": "Dropbox Basic",
+        "plan_aliases": [
+          "Basic",
+          "Free"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Basic\nFree\n2 GB to store and share your files",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Plus",
+        "plan_aliases": [
+          "Plus"
+        ],
+        "period": "month",
+        "price_usd": 11.99,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "$11.99 / month",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Plus",
+        "plan_aliases": [
+          "Plus"
+        ],
+        "period": "year",
+        "price_usd": 119.88,
+        "seats": 1,
+        "with_ads": false,
+        "displayed_price": "$9.99 / month billed yearly (regular); promo shows $7.99 / month = annual price over 15 months",
+        "evidence": "$9.99\n$7.99 / month",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Standard",
+        "plan_aliases": [
+          "Standard"
+        ],
+        "period": "month",
+        "price_usd": 18.0,
+        "seats": 1,
+        "with_ads": false,
+        "per_user": true,
+        "evidence": "$18 / user / month",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Standard",
+        "plan_aliases": [
+          "Standard"
+        ],
+        "period": "year",
+        "price_usd": 180.0,
+        "seats": 1,
+        "with_ads": false,
+        "per_user": true,
+        "displayed_price": "$15 / user / month billed yearly",
+        "evidence": "$15\n$12 / user / month",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Advanced",
+        "plan_aliases": [
+          "Advanced"
+        ],
+        "period": "month",
+        "price_usd": 30.0,
+        "seats": 3,
+        "with_ads": false,
+        "per_user": true,
+        "evidence": "$30 / user / month",
+        "verified": true
+      },
+      {
+        "plan": "Dropbox Advanced",
+        "plan_aliases": [
+          "Advanced"
+        ],
+        "period": "year",
+        "price_usd": 288.0,
+        "seats": 3,
+        "with_ads": false,
+        "per_user": true,
+        "displayed_price": "$24 / user / month billed yearly",
+        "evidence": "$24\n$19.20 / user / month",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Dropbox Family",
+      "period": "year",
+      "price_usd": 203.88,
+      "displayed_price": "$16.99 / month, billed yearly (yearly view of the plans page)",
+      "first_seen": "2023-02-03",
+      "last_seen": "2023-08-01",
+      "wayback_urls": [
+        "https://web.archive.org/web/20230203133218/https://www.dropbox.com/plans",
+        "https://web.archive.org/web/20230801184243/https://www.dropbox.com/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/dropbox/wayback_20230203133218.txt",
+      "evidence": "Family\n$16.99 / month",
+      "verified": true,
+      "retired": true,
+      "snapshots_seen": 5
+    },
+    {
+      "plan": "Dropbox Professional",
+      "period": "year",
+      "price_usd": 198.96,
+      "displayed_price": "$16.58 / month, billed yearly (yearly view of the plans page)",
+      "first_seen": "2023-02-03",
+      "last_seen": "2026-06-06",
+      "wayback_urls": [
+        "https://web.archive.org/web/20230203133218/https://www.dropbox.com/plans",
+        "https://web.archive.org/web/20260606114456/https://www.dropbox.com/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/dropbox/wayback_20230203133218.txt",
+      "evidence": "Professional\nProfessional\n$16.58 / month",
+      "verified": true,
+      "retired": true,
+      "snapshots_seen": 16
+    },
+    {
+      "plan": "Dropbox Essentials",
+      "period": "year",
+      "price_usd": 216.0,
+      "displayed_price": "$18 / month, billed yearly (yearly view of the plans page)",
+      "first_seen": "2024-01-08",
+      "last_seen": "2024-03-10",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240108071224/https://www.dropbox.com/plans",
+        "https://web.archive.org/web/20240310065913/https://www.dropbox.com/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/dropbox/wayback_20240108071224.txt",
+      "evidence": "Essentials\nBusiness Plus\n$18 / month",
+      "verified": true,
+      "retired": true,
+      "snapshots_seen": 3
+    },
+    {
+      "plan": "Dropbox Essentials",
+      "period": "year",
+      "price_usd": 198.96,
+      "displayed_price": "$16.58 / month, billed yearly (yearly view of the plans page)",
+      "first_seen": "2024-04-02",
+      "last_seen": "2025-04-02",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240402043217/https://www.dropbox.com/plans",
+        "https://web.archive.org/web/20250402175600/https://www.dropbox.com/plans"
+      ],
+      "snapshot_txt": "catalog/snapshots/dropbox/wayback_20240402043217.txt",
+      "evidence": "Essentials\nBusiness Plus\n$16.58 / month",
+      "verified": true,
+      "retired": true,
+      "snapshots_seen": 9
+    }
+  ],
+  "notes": "IMPORTANT: Dropbox shows yearly plans only as a per-month figure. Every period=year price here is DERIVED as 12 x the displayed per-month yearly price (see displayed_price); the yearly total itself is not printed on the page, so verified=true only means the displayed per-month evidence string is verbatim in the snapshot. Current page (default Billed yearly view) runs a promo through Dec 8 2026: 3 free months on annual Plus/Standard/Advanced; struck-through prices ($9.99, $15, $24) are the regular yearly-billed per-month prices and the $7.99/$12/$19.20 figures are annual price / 15 months. Monthly prices come from https://www.dropbox.com/plans?billing=monthly, appended to current.txt (raw HTML current_monthly.html). Standard and Advanced are per-user team plans (Advanced minimum 3 users). Dropbox Family and Essentials are NOT on the current /plans page (Family has its own page https://www.dropbox.com/family with no price; saved as current_family.*), so they appear only as retired history entries. History: monthly Wayback snapshots of https://www.dropbox.com/plans 2022-01..2026-12; 2022 and some later snapshots are JS shells with no prices, the 2024-10 snapshot was served in CAD (ignored). Archived snapshots render the Billed-yearly view, so no monthly-billing history could be extracted. Plus stayed at $9.99/month billed yearly in every priced snapshot 2023-02..2026-12 (no change). The Professional label at $16.58 appears 2023 and again 2025-2026 (likely the Essentials plan relabelled); entries are grouped by the label shown."
+}
