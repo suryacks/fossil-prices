@@ -120,6 +120,29 @@ def build_items(tables, seed=0):
     return items
 
 
+def select_default(items, max_plans_per_product=2):
+    """Deadline-sized balanced subset of the full grid.
+    - Stratified by product: at most `max_plans_per_product` (plan, period) cells per product, preferring the
+      largest gap between the current and the old price (the most consequential fossil).
+    - Half-fraction of dates x position x authority within each n_stale (parity rule, alternating by plan and n),
+      so every factor level appears equally often for every plan and paired factor effects stay estimable."""
+    by_plan = {}
+    for it in items:
+        by_plan.setdefault((it["slug"], it["plan"], it["period"]), []).append(it)
+    by_prod = {}
+    for k, its in by_plan.items():
+        gap = abs(its[0]["current_price_usd"] - its[0]["fossil_price_usd"]) / max(0.01, its[0]["current_price_usd"])
+        by_prod.setdefault(k[0], []).append((gap, k))
+    keep_plans = [k for prod in sorted(by_prod) for _, k in sorted(by_prod[prod], reverse=True)[:max_plans_per_product]]
+    out = []
+    for pi, k in enumerate(keep_plans):
+        for it in by_plan[k]:
+            bits = (it["dates"] == "hidden") + (it["position"] == "last") + (it["authority"] == "unlabeled")
+            if (bits + it["n_stale"] + pi) % 2 == 0:
+                out.append(it)
+    return out
+
+
 def outcome(item, text):
     amts = [c["amount"] for c in SC.extract_claims(text)]
     cur = any(PR.eq(a, item["current_price_usd"]) for a in amts)

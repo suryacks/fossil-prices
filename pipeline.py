@@ -59,6 +59,7 @@ def main():
     ap.add_argument("--concurrency", type=int, default=12)
     ap.add_argument("--offline", action="store_true", help="skip live URL checks when scoring")
     ap.add_argument("--module", default="both", choices=["a", "b", "both"])
+    ap.add_argument("--all-b", action="store_true", help="module B: full factorial grid instead of the balanced subset")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if not (a.all or a.pilot):
@@ -93,6 +94,8 @@ def main():
         items = R.select(items, a.items, a.products.split(",") if a.products else None, a.n)
         if a.products:
             b_items = [i for i in b_items if i["slug"] in a.products.split(",")]
+        if not a.all_b:  # default: balanced, product-stratified subset (~300 items); --all-b runs the full grid
+            b_items = conflict.select_default(b_items)
         b_items = b_items[: a.n] if a.n else b_items
         models = a.models.split(",") if a.models else (["mock:shopper", "mock:shopper+search"] if a.mock
                                                       else default_models())

@@ -110,6 +110,10 @@ make all                        # = python pipeline.py --all : dataset -> runs (
 * `make pilot`: 8 products, direct questions, parametric vs search-grounded Gemini, plus the module B grid (about 5 minutes).
 * `python pipeline.py --all --dry-run`: prints item and call counts.
 * `python pipeline.py --all --module b --models gemini:auto`: only module B.
+* Module B runs a **balanced subset** by default (currently 266 items). It keeps at most 2 (plan, period) cells per
+  product, preferring the largest price change. Within each stale-page count it uses a half-fraction of dates ×
+  position × authority, so every factor level appears equally often for each plan and the paired effects stay
+  estimable. `--all-b` runs the full grid (currently 924 items).
 * `make test`: offline unit tests (classifier, extraction, dataset, caching/resume, providers with mocked HTTP, metrics).
 * Models come from `models.txt`. Lines whose key is missing from `.env` are skipped. `gemini:auto` resolves to the
   newest stable `gemini-X-flash` your key can see, and the resolved id is recorded on every row.

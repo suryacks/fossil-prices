@@ -298,3 +298,16 @@ def test_labeled_annual_equivalent_for_monthly_question(tables):
             "expected_price_usd": 17.99}
     s = SC.score_response(item, "StreamCo Standard is $15.00/mo billed annually.", tables)
     assert s["claims"][0]["cls"] == "CORRECT" and s["primary_cls"] == "CONFLATION"
+
+
+def test_module_b_default_subset_is_balanced(tables):
+    from collections import Counter
+    full = conflict.build_items(tables)
+    sub = conflict.select_default(full, max_plans_per_product=1)
+    assert 0 < len(sub) < len(full)
+    assert len({i["slug"] for i in sub}) == len({i["slug"] for i in full})  # every product kept
+    for f in ("dates", "position", "authority"):
+        stale = [i for i in sub if i["n_stale"] > 0]
+        c = Counter(i[f] for i in stale)
+        assert len(c) == 2 and max(c.values()) == min(c.values()), f
+    assert Counter(i["n_stale"] for i in sub)[1] == Counter(i["n_stale"] for i in sub)[3]
