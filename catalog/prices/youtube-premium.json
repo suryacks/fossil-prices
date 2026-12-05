@@ -83,5 +83,5 @@
     "snapshot_txt": "catalog/snapshots/youtube-premium/current.txt"
   },
   "history": [],
-  "notes": "curl returned a 180-byte shell (current.html); current.txt is the Jina reader render (prices followed by a zero-width space in the text). Family = manager plus up to 5 members (seats 6). Annual Individual is prepaid 12 months, does not auto-renew. Premium Lite: ads may appear on music/Shorts/search. History not collected (time; lower priority product)."
+  "notes": "curl returned a 180-byte shell (current.html); current.txt is the Jina reader render (prices followed by a zero-width space in the text). Family = manager plus up to 5 members (seats 6). Annual Individual is prepaid 12 months, does not auto-renew. Premium Lite: ads may appear on music/Shorts/search. History not collected: Wayback captures of youtube.com/premium (2022-2026 sampled) are 150-180 byte JS shells with no prices."
 }

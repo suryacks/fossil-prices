@@ -248,11 +248,13 @@
         "https://web.archive.org/web/20260201000755/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260301032522/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260401001219/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260801012444/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260901051952/https://www.hulu.com/welcome"
       ],
       "snapshot_txt": "catalog/snapshots/hulu/wayback_20251101002555.txt",
       "first_seen": "2025-11-01",
-      "last_seen": "2026-07-01",
+      "last_seen": "2026-09-01",
       "verified": true
     },
     {
@@ -300,13 +302,14 @@
         "https://web.archive.org/web/20260201000755/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260301032522/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260401001219/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260801012444/https://www.hulu.com/welcome"
       ],
       "snapshot_txt": "catalog/snapshots/hulu/wayback_20241101011358.txt",
       "first_seen": "2024-11-01",
-      "last_seen": "2026-07-01",
+      "last_seen": "2026-08-01",
       "verified": true
     }
   ],
-  "notes": "Current hulu.com/welcome sells Hulu only via Disney+, Hulu bundles plus Hulu + Live TV; the standalone Hulu (With Ads)/(No Ads) cards rotate in and out of the welcome-page picker (last seen 2024-12) and are absent today, so their entries are marked retired (they may still be purchasable elsewhere). Bundle Basic was called Disney Bundle Duo Basic in 2024-2025. seats=2 from Watch on 2 different screens at the same time (Hulu side). Student bundle $6.49/month; add-ons Entertainment $7.99, Sports $9.99, Espanol $4.99. Brackets (monthly captures): Hulu 6.99/12.99 -> 7.99/14.99 between 2022-10-01 and 2022-11-01; No Ads 14.99 -> 17.99 between 2023-10-01 and 2023-11-01; standalone 9.99/18.99 seen 2024-12 (with a 99 cent Black Friday promo); Live TV 76.99 -> 82.99 between 2024-10-01 and 2024-11-01, 82.99 -> 89.99 between 2025-10-01 and 2025-11-01, 89.99 -> 99.99 between 2026-07-01 and 2026-10-01; Bundle Basic 9.99 -> 10.99 between 2024-10-01 and 2024-11-01, 10.99 -> 12.99 between 2025-10-01 and 2025-11-01; Bundle Premium 19.99 -> 21.99 between 2026-07-01 and 2026-10-01. Live TV prices 2022-10..2023-10 not captured in the picker (not recorded); 2023-10 showed a 49.99 promo. Empty-shell captures: 2022-07, 2025-07, 2026-01. help.hulu.com plans-and-prices article is JS-rendered and did not render (curl, Jina, Chrome)."
+  "notes": "Current hulu.com/welcome sells Hulu only via Disney+, Hulu bundles plus Hulu + Live TV; the standalone Hulu (With Ads)/(No Ads) cards rotate in and out of the welcome-page picker (last seen 2024-12) and are absent today, so their entries are marked retired (they may still be purchasable elsewhere). Bundle Basic was called Disney Bundle Duo Basic in 2024-2025. seats=2 from Watch on 2 different screens at the same time (Hulu side). Student bundle $6.49/month; add-ons Entertainment $7.99, Sports $9.99, Espanol $4.99. Brackets (monthly captures): Hulu 6.99/12.99 -> 7.99/14.99 between 2022-10-01 and 2022-11-01; No Ads 14.99 -> 17.99 between 2023-10-01 and 2023-11-01; standalone 9.99/18.99 seen 2024-12 (with a 99 cent Black Friday promo); Live TV 76.99 -> 82.99 between 2024-10-01 and 2024-11-01, 82.99 -> 89.99 between 2025-10-01 and 2025-11-01, 89.99 -> 99.99 between 2026-09-01 and 2026-10-01; Bundle Basic 9.99 -> 10.99 between 2024-10-01 and 2024-11-01, 10.99 -> 12.99 between 2025-10-01 and 2025-11-01; Bundle Premium 19.99 -> 21.99 between 2026-08-01 and 2026-09-01. Live TV prices 2022-10..2023-10 not captured in the picker (not recorded); 2023-10 showed a 49.99 promo. Empty-shell captures: 2022-07, 2025-07, 2026-01. help.hulu.com plans-and-prices article is JS-rendered and did not render (curl, Jina, Chrome)."
 }

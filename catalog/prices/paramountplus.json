@@ -47,6 +47,87 @@
     "snapshot_html": "catalog/snapshots/paramountplus/current.html",
     "snapshot_txt": "catalog/snapshots/paramountplus/current.txt"
   },
-  "history": [],
-  "notes": "Annual prices sit behind a MONTHLY/ANNUAL toggle that is not in the server HTML or the Jina render, so annual plans are omitted. seats=3 from 'Stream on up to 3 devices at the same time' (page FAQ, not plan-specific). Premium is ad free except Live TV. History not collected (time; lower priority product)."
+  "history": [
+    {
+      "plan": "Paramount+ Essential",
+      "period": "month",
+      "price_usd": 4.99,
+      "evidence": "Plans start at $4.99/month.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101005915/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20220501001510/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20220901022541/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20230101022918/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20230501014242/https://www.paramountplus.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/paramountplus/wayback_20220101005915.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-05-01",
+      "verified": true
+    },
+    {
+      "plan": "Paramount+ Essential",
+      "period": "month",
+      "price_usd": 5.99,
+      "evidence": "Paramount+ Essential is $5.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20230901033737/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20240101030956/https://www.paramountplus.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/paramountplus/wayback_20230901033737.txt",
+      "first_seen": "2023-09-01",
+      "last_seen": "2024-01-01",
+      "verified": true
+    },
+    {
+      "plan": "Paramount+ Essential",
+      "period": "month",
+      "price_usd": 7.99,
+      "evidence": "Paramount+ Essential is $7.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240901000658/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250101033927/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250501005335/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250901023851/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20260101015432/https://www.paramountplus.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/paramountplus/wayback_20240901000658.txt",
+      "first_seen": "2024-09-01",
+      "last_seen": "2026-01-01",
+      "verified": true
+    },
+    {
+      "plan": "Paramount+ Premium",
+      "period": "month",
+      "price_usd": 11.99,
+      "evidence": "Get Paramount+ Premium with SHOWTIME\u00ae at the new low price of $11.99/month.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20230501014242/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20230901033737/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20240101030956/https://www.paramountplus.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/paramountplus/wayback_20230501014242.txt",
+      "first_seen": "2023-05-01",
+      "last_seen": "2024-01-01",
+      "verified": true
+    },
+    {
+      "plan": "Paramount+ Premium",
+      "period": "month",
+      "price_usd": 12.99,
+      "evidence": "Paramount+ with SHOWTIME is $12.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240901000658/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250101033927/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250501005335/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20250901023851/https://www.paramountplus.com/",
+        "https://web.archive.org/web/20260101015432/https://www.paramountplus.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/paramountplus/wayback_20240901000658.txt",
+      "first_seen": "2024-09-01",
+      "last_seen": "2026-01-01",
+      "verified": true
+    }
+  ],
+  "notes": "Annual prices sit behind a MONTHLY/ANNUAL toggle not present in server HTML or the Jina render, so annual plans are omitted (current and history). seats=3 from Stream on up to 3 devices at the same time (page FAQ, not plan-specific). Premium was branded Paramount+ with SHOWTIME in 2023-2025. History from Wayback captures of the homepage sampled every 4 months (no bisection): Essential 4.99 is the Plans start at price (cheapest plan) 2022-01..2023-05; 2022 captures mention $9.99 and $11.99 premium/SHOWTIME bundle prices without a clear plan label, so Premium history before 2023-05 is not recorded. Brackets: Essential 4.99->5.99 and Premium ->11.99 by 2023-09; 5.99->7.99 and 11.99->12.99 between 2024-01 and 2024-09; 7.99->8.99 and 12.99->13.99 between 2026-01-01 and 2026-05-01."
 }

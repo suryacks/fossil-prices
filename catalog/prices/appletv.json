@@ -35,6 +35,77 @@
     "snapshot_html": "catalog/snapshots/appletv/current.html",
     "snapshot_txt": "catalog/snapshots/appletv/current.txt"
   },
-  "history": [],
-  "notes": "apple.com/apple-tv-plus redirects to apple.com/apple-tv/ (service renamed Apple TV). seats=6 assumes Family Sharing (up to six people; page refers to Family Sharing but count not verified here). Apple TV and Peacock bundle from $17.99/month and Apple One from $21.95/month omitted. History not collected (time; lower priority product)."
+  "history": [
+    {
+      "plan": "Apple TV",
+      "period": "month",
+      "price_usd": 4.99,
+      "evidence": "$4.99/month after free trial.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101134650/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20220501002344/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20220901231946/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20221001082039/https://www.apple.com/apple-tv-plus/"
+      ],
+      "snapshot_txt": "catalog/snapshots/appletv/wayback_20220101134650.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2022-10-01",
+      "verified": true
+    },
+    {
+      "plan": "Apple TV",
+      "period": "month",
+      "price_usd": 6.99,
+      "evidence": "$6.99/month after free trial.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20221101063704/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20221201103410/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20230501145749/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20230901032853/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20231001151018/https://www.apple.com/apple-tv-plus/"
+      ],
+      "snapshot_txt": "catalog/snapshots/appletv/wayback_20221101063704.txt",
+      "first_seen": "2022-11-01",
+      "last_seen": "2023-10-01",
+      "verified": true
+    },
+    {
+      "plan": "Apple TV",
+      "period": "month",
+      "price_usd": 9.99,
+      "evidence": "$9.99/month after free trial.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231101033656/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20231201073206/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20240101031700/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20240502050838/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20240901084415/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20250101123148/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20250501010512/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20250601052257/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20250703130839/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20250802142401/https://www.apple.com/apple-tv-plus/"
+      ],
+      "snapshot_txt": "catalog/snapshots/appletv/wayback_20231101033656.txt",
+      "first_seen": "2023-11-01",
+      "last_seen": "2025-08-02",
+      "verified": true
+    },
+    {
+      "plan": "Apple TV",
+      "period": "month",
+      "price_usd": 12.99,
+      "evidence": "$12.99/month after free trial.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250904233917/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20251001042108/https://www.apple.com/apple-tv-plus/",
+        "https://web.archive.org/web/20251101064704/https://www.apple.com/apple-tv-plus/"
+      ],
+      "snapshot_txt": "catalog/snapshots/appletv/wayback_20250904233917.txt",
+      "first_seen": "2025-09-04",
+      "last_seen": "2025-11-01",
+      "verified": true
+    }
+  ],
+  "notes": "apple.com/apple-tv-plus redirects to apple.com/apple-tv/ (service renamed Apple TV); history from Wayback captures of the old /apple-tv-plus/ URL (captures end 2025-11). seats=6 assumes Family Sharing (one subscription per Family Sharing group; count not verified here). Apple TV and Peacock bundle from $17.99/month and Apple One from $21.95/month omitted. Brackets (monthly captures): 4.99->6.99 between 2022-10-01 and 2022-11-01; 6.99->9.99 between 2023-10-01 and 2023-11-01; 9.99->12.99 between 2025-08-02 and 2025-09-04; 12.99->14.99 after 2025-11-01 (old URL captures end there; not bisected on the new /apple-tv/ URL)."
 }

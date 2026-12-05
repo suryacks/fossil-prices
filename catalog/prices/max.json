@@ -98,6 +98,139 @@
     "snapshot_html": "catalog/snapshots/max/current.html",
     "snapshot_txt": "catalog/snapshots/max/current.txt"
   },
-  "history": [],
-  "notes": "seats = simultaneous streams from the plan cards (Basic With Ads 2, Standard 2, Premium 4, only 2 for sports). Disney+/Hulu/HBO Max bundles ($21.99 / $34.99 per month) omitted. History not collected (time; lower priority product)."
+  "history": [
+    {
+      "plan": "Basic With Ads",
+      "period": "month",
+      "price_usd": 9.99,
+      "evidence": "- $9.99/month or $99.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101004941/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220501064751/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220901031616/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230101022943/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230501024909/https://www.hbomax.com/",
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20220101004941.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2025-07-09",
+      "verified": true
+    },
+    {
+      "plan": "Basic With Ads",
+      "period": "year",
+      "price_usd": 99.99,
+      "evidence": "- $9.99/month or $99.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101004941/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220901031616/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230101022943/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230501024909/https://www.hbomax.com/",
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20220101004941.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2025-07-09",
+      "verified": true
+    },
+    {
+      "plan": "Standard",
+      "period": "month",
+      "price_usd": 14.99,
+      "evidence": "- $14.99/month or $149.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101004941/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220501064751/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220901031616/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230101022943/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20220101004941.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-01-01",
+      "verified": true
+    },
+    {
+      "plan": "Standard",
+      "period": "year",
+      "price_usd": 149.99,
+      "evidence": "- $14.99/month or $149.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101004941/https://www.hbomax.com/",
+        "https://web.archive.org/web/20220901031616/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230101022943/https://www.hbomax.com/",
+        "https://web.archive.org/web/20230501024909/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20220101004941.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-05-01",
+      "verified": true
+    },
+    {
+      "plan": "Standard",
+      "period": "month",
+      "price_usd": 15.99,
+      "evidence": "- $15.99/month or $149.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20230501024909/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20230501024909.txt",
+      "first_seen": "2023-05-01",
+      "last_seen": "2023-05-01",
+      "verified": true
+    },
+    {
+      "plan": "Standard",
+      "period": "month",
+      "price_usd": 16.99,
+      "evidence": "- $16.99/month or $169.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20250709075726.txt",
+      "first_seen": "2025-07-09",
+      "last_seen": "2025-07-09",
+      "verified": true
+    },
+    {
+      "plan": "Standard",
+      "period": "year",
+      "price_usd": 169.99,
+      "evidence": "- $16.99/month or $169.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20250709075726.txt",
+      "first_seen": "2025-07-09",
+      "last_seen": "2025-07-09",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "month",
+      "price_usd": 20.99,
+      "evidence": "- $20.99/month or $209.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20250709075726.txt",
+      "first_seen": "2025-07-09",
+      "last_seen": "2025-07-09",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "year",
+      "price_usd": 209.99,
+      "evidence": "- $20.99/month or $209.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250709075726/https://www.hbomax.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/max/wayback_20250709075726.txt",
+      "first_seen": "2025-07-09",
+      "last_seen": "2025-07-09",
+      "verified": true
+    }
+  ],
+  "notes": "seats = simultaneous streams from the plan cards (Basic With Ads 2, Standard 2, Premium 4, only 2 for sports). Disney+/Hulu/HBO Max bundles omitted. History from Wayback captures of https://www.hbomax.com/ (2023-05..2025-07 the brand was Max at max.com; the hbomax.com CDX has a gap 2024-05..2025-06). Older tier names: With Ads = Basic With Ads, Ad-Free = Standard, Ultimate Ad-Free = Premium (mapped by position/price; treat mapping as an assumption). Brackets (sparse sampling): Ad-Free 14.99->15.99 between 2023-01 and 2023-05; 15.99->16.99 and Premium 20.99 seen by 2025-07; 2025 rise to current between 2025-07-09 and 2025-11-01. Annual 149.99 unchanged 2022-01..2023-05."
 }
