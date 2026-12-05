@@ -1,0 +1,211 @@
+Grammarly Prices and Plans | Grammarly
+Free
+Create Account
+Premium
+Get Started
+Business
+Get Started
+Log in
+Elevate Your Writing
+Go beyond grammar. Choose a plan to ensure that everything you write is clear, engaging, and polished.
+For Individuals
+Free
+Basic writing suggestions.
+Create Account
+Spelling
+Eliminate spelling errors.
+Grammar
+Eliminate grammatical errors.
+Punctuation
+Eliminate punctuation errors.
+For Individuals
+Premium
+Style, tone, and clarity improvements for writing at work and school.
+Get Started
+Everything in Free
+Clarity-focused sentence rewrites
+Automatically rewrite hard-to-read sentences.
+Tone adjustments
+Eliminate hedging language or unnecessary qualifiers to sound more confident.
+Plagiarism detection
+Ensure your work is fresh and original by checking it against 16 billion web pages.
+Word choice
+Find vivid words to enliven each and every message.
+Formality level
+Write with the appropriate tone, even when you're in a hurry.
+Fluency
+Ensure your word choices sound natural and fluent.
+Additional advanced suggestions
+Fix inconsistencies in spelling and punctuation, adjust the tone of your writing, and get additional advanced feedback.
+For Teams
+Business
+Professional and clear communication for teams of 3 to 149.
+Get Started
+Everything in Premium
+Style guide
+Create a company style guide to help team members stay clear, consistent, and on-brand as they write.
+Snippets
+Create and insert reusable phrases, sentences, or paragraphs to help team members save time while writing.
+Brand tones
+Turn your brand voice into a tone profile that gives team members guidance on which tones to use and avoid.
+Analytics dashboard
+Identify team writing trends to drive continuous improvement and consistency.
+Priority email support
+Bypass the support queue for individual subscribers.
+Account roles and permissions
+Control who can manage specific administration and feature tools by assigning roles and permissions.
+SAML SSO
+Authenticate logins with your single sign-on provider.
+Invoicing available for annual plans of 10 seats or more
+Payable with ACH, wire transfer, or any credit card.
+See complete feature list
+All Features
+Free
+Premium
+Business
+Correctness
+Grammar, spelling, and punctuation
+Eliminate grammar, spelling, and punctuation errors.
+Consistency in spelling and punctuation
+Fix inconsistencies in punctuation, formatting, and spelling throughout your document.
+Fluency
+Ensure your word choices sound natural and fluent.
+Clarity
+Conciseness
+Make every sentence concise and easy to follow.
+Clarity-focused sentence rewrites
+Automatically rewrite hard-to-read sentences.
+Formatting
+Convert long lists to reader-friendly bullet points.
+Engagement
+Compelling vocabulary
+Find vivid words to enliven each and every message.
+Lively sentence variety
+Identify repetitive, monotonous passages and rewrite sentences to add flavor and variety.
+Delivery
+Tone detection
+Make sure your message sounds the way you want it to.
+Confident writing
+Eliminate hedging language or unnecessary qualifiers to sound more confident.
+Politeness
+Choose alternative phrases that come across less harsh or hurtful in writing.
+Formality level
+Write with the appropriate tone, even when you're in a hurry.
+Inclusive language
+Ensure that the words you use are respectful and current.
+Plagiarism detection
+Ensure your work is fresh and original by checking it against 16 billion web pages.
+Works where you do
+Apps on your desktop
+Websites on your browser
+iPhone and iPad
+Android devices
+Powerful Team Management
+Number of licenses
+1 user
+1 user
+3+ users
+Individual accounts
+Separate login credentials for each user, plus a personal dictionary and document dashboard.
+Style guide
+Create a company style guide to help team members stay clear, consistent, and on-brand as they write.
+Snippets
+Create and insert reusable phrases, sentences, or paragraphs to help team members save time while writing.
+Brand tones
+Turn your brand voice into a tone profile that gives team members guidance on which tones to use and avoid.
+Analytics dashboard
+Identify team writing trends to drive continuous improvement and consistency.
+Priority email support
+Bypass the support queue for individual subscribers.
+Account roles and permissions
+Control who can manage specific administration and feature tools by assigning roles and permissions.
+SAML SSO
+Authenticate logins with your single sign-on provider.
+Free
+Basic writing suggestions.
+Create Account
+Premium
+Style, tone, and clarity improvements for writing at work and school.
+Starting at
+$12.00
+/ month
+Get Started
+Business
+Professional and clear communication for teams of 3 to 149.
+Starting at
+$15.00
+/ member / month
+Get Started
+You're in good company
+Frequently Asked Questions
+What’s the difference between Grammarly Premium and Grammarly Business?
+Grammarly Premium is built for individuals to improve their writing through our advanced writing feedback.
+Grammarly Business is built for teams to ensure their communication and writing is professional and clear.
+How secure is Grammarly?
+Grammarly keeps security at the heart of our product, infrastructure, and company operations.
+Learn more about our security practices
+. Grammarly’s SOC 2 (Type 2) report attests to our enterprise-grade system and organization controls regarding security, privacy, availability, and confidentiality.
+Do you have any volume discounts?
+Yes! We offer volume discounts on annual plans for more than 10 members. The discount will be automatically applied if you use our self-checkout process. Please
+contact sales
+if you’re buying a plan for more than 149 members.
+What does an enterprise plan include?
+Grammarly’s enterprise plans offer all the benefits of Grammarly Business plus advanced security and control, enhanced customer support, and bulk user management to suit your large organization’s needs.
+What forms of payment do you accept?
+You can request an invoice if you're purchasing Grammarly Business for 10 or more members on an annual plan. Invoices can be paid by bank transfer (ACH/Wire), all major cards, Apple Pay and Google Pay. Note: PayPal cannot be used to pay for invoices
+Do you offer any discounts for educational institutions?
+Yes! Learn more about our discounts for educational institutions
+here.
+Get Grammarly
+Grammarly for Your Desktop
+Grammarly for Windows
+Grammarly for Mac
+Grammarly Browser Extension
+Grammarly for Chrome
+Grammarly for Safari
+Grammarly for Firefox
+Grammarly for Edge
+Grammarly for MS Office
+Grammarly for Google Docs
+Grammarly for iPhone
+Grammarly for iPad
+The Grammarly Keyboard
+Learn More
+Plans
+Grammarly Premium
+Grammarly Business
+Grammarly for Education
+Blog
+Tech Blog
+Business Blog
+Grammarly API
+Features
+Grammar Checker
+Plagiarism Checker
+Essay Checker
+Tone Detector
+Style Guide
+Snippets
+Analytics
+Brand Tones
+Company
+About
+Careers & Culture
+Press
+Affiliates
+User Trust Guidelines
+Privacy Policy
+Terms of Service
+CA Privacy Notice
+Security
+Connect
+Help Center
+Contact Us
+Facebook
+Instagram
+Twitter
+LinkedIn
+2022 © Grammarly Inc.
+
+=== JSON BLOBS ===
+[0,1,7,3,206]

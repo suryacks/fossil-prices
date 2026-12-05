@@ -1,0 +1,209 @@
+{
+  "product": "Notion",
+  "slug": "notion",
+  "category": "software_tools",
+  "aliases": [
+    "Notion",
+    "Notion Plus",
+    "Notion Business",
+    "Notion Free",
+    "Notion Personal Pro",
+    "Notion Team"
+  ],
+  "domains": [
+    "notion.com",
+    "notion.so"
+  ],
+  "pricing_url": "https://www.notion.com/pricing",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/notion/current.html",
+    "snapshot_txt": "catalog/snapshots/notion/current.txt",
+    "fetched_at": "2026-12-05T17:15:00Z",
+    "fetch_method": "curl",
+    "source_url": "https://www.notion.com/pricing (yearly view is the default in the curl HTML; monthly view captured with Claude in Chrome after selecting Pay monthly: current_monthly.txt)",
+    "plans": [
+      {
+        "plan": "Notion Free",
+        "plan_aliases": [
+          "Free"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "Free\n$0\nper seat / month",
+        "verified": true
+      },
+      {
+        "plan": "Notion Plus",
+        "plan_aliases": [
+          "Plus",
+          "Team (former name)"
+        ],
+        "period": "year",
+        "price_usd": 120.0,
+        "display_price": "$10 per seat / month, billed yearly",
+        "seats": 1,
+        "price_basis": "per seat",
+        "with_ads": false,
+        "evidence": "Plus*\n$10\nper seat / month",
+        "verified": true
+      },
+      {
+        "plan": "Notion Plus",
+        "plan_aliases": [
+          "Plus"
+        ],
+        "period": "month",
+        "price_usd": 12.0,
+        "seats": 1,
+        "price_basis": "per seat",
+        "with_ads": false,
+        "evidence": "Plus* $12 per seat / month",
+        "evidence_txt": "catalog/snapshots/notion/current_monthly.txt",
+        "verified": true
+      },
+      {
+        "plan": "Notion Business",
+        "plan_aliases": [
+          "Business"
+        ],
+        "period": "year",
+        "price_usd": 240.0,
+        "display_price": "$20 per seat / month, billed yearly",
+        "seats": 1,
+        "price_basis": "per seat",
+        "with_ads": false,
+        "evidence": "Business\nRecommended\n$20\nper seat / month",
+        "verified": true
+      },
+      {
+        "plan": "Notion Business",
+        "plan_aliases": [
+          "Business"
+        ],
+        "period": "month",
+        "price_usd": 24.0,
+        "seats": 1,
+        "price_basis": "per seat",
+        "with_ads": false,
+        "evidence": "Business Recommended $24 per seat / month",
+        "evidence_txt": "catalog/snapshots/notion/current_monthly.txt",
+        "verified": true
+      }
+    ]
+  },
+  "history": [
+    {
+      "plan": "Notion Personal Pro",
+      "period": "year",
+      "price_usd": 48.0,
+      "display_price": "$4 per month billed annually",
+      "retired": true,
+      "first_seen": "2022-01-11",
+      "last_seen": "2022-07-01",
+      "evidence": "$4\nper month\nbilled annually\n$5\nbilled monthly",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220701163325/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220111091610/https://www.notion.so/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20220701163325.txt",
+      "verified": true
+    },
+    {
+      "plan": "Notion Personal Pro",
+      "period": "month",
+      "price_usd": 5.0,
+      "retired": true,
+      "first_seen": "2022-01-11",
+      "last_seen": "2022-07-01",
+      "evidence": "$4\nper month\nbilled annually\n$5\nbilled monthly",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220701163325/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220111091610/https://www.notion.so/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20220701163325.txt",
+      "verified": true
+    },
+    {
+      "plan": "Notion Plus",
+      "period": "year",
+      "price_usd": 96.0,
+      "display_price": "$8 per user/month billed annually",
+      "price_basis": "per seat",
+      "first_seen": "2022-01-11",
+      "last_seen": "2024-06-01",
+      "evidence": "$8\nper user/month\nbilled annually\n$10\nbilled monthly",
+      "note": "Called 'Team' in 2022 (the 2023-07 page says 'Plus, Formerly Team'). The 2024-06-01 snapshot shows $8 with the yearly toggle checked.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240501115210/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220111091610/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220701163325/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20230714130442/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240109023505/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240601045209/https://www.notion.so/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20240501115210.txt",
+      "verified": true
+    },
+    {
+      "plan": "Notion Plus",
+      "period": "month",
+      "price_usd": 10.0,
+      "price_basis": "per seat",
+      "first_seen": "2022-01-11",
+      "last_seen": "2024-05-01",
+      "evidence": "$8\nper user/month\nbilled annually\n$10\nbilled monthly",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240501115210/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220111091610/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20220701163325/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20230714130442/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240109023505/https://www.notion.so/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20240501115210.txt",
+      "verified": true
+    },
+    {
+      "plan": "Notion Business",
+      "period": "year",
+      "price_usd": 180.0,
+      "display_price": "$15 per user/month billed annually",
+      "price_basis": "per seat",
+      "first_seen": "2023-07-14",
+      "last_seen": "2025-05-04",
+      "evidence": "Business\n$15\nper seat/month",
+      "note": "From 2024-06 the page shows only the selected interval; the saved HTML has the yearly radio checked (value=year).",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250504061555/https://www.notion.com/pricing",
+        "https://web.archive.org/web/20230714130442/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240109023505/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240501115210/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240601045209/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240701063039/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240804202622/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20250302215358/https://www.notion.com/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20250504061555.txt",
+      "verified": true
+    },
+    {
+      "plan": "Notion Business",
+      "period": "month",
+      "price_usd": 18.0,
+      "price_basis": "per seat",
+      "first_seen": "2023-07-14",
+      "last_seen": "2024-05-01",
+      "evidence": "$15\nper user/month\nbilled annually\n$18\nbilled monthly",
+      "wayback_urls": [
+        "https://web.archive.org/web/20240501115210/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20230714130442/https://www.notion.so/pricing",
+        "https://web.archive.org/web/20240109023505/https://www.notion.so/pricing"
+      ],
+      "snapshot_txt": "catalog/snapshots/notion/wayback_20240501115210.txt",
+      "verified": true
+    }
+  ],
+  "notes": "Prices are per seat. Yearly plans are shown as a per-seat monthly price billed yearly; price_usd for period=year is 12 x that price (display_price keeps the shown string). Changes: Plus yearly went from $8 to $10 per seat/month between 2024-06-01 and 2024-07-01. Business yearly went from $15 to $20 between 2025-05-04 and 2025-06-03 (it first appeared on the 2023-07 snapshot; it is not on the 2022 pages). Monthly-billing prices are visible in snapshots only up to 2024-05-01 (Plus $10, Business $18). After that the page shows only the default yearly view, so when the monthly prices moved to today's $12 and $24 is not bracketed. Personal Pro ($4/mo yearly, $5 monthly) is on the 2022 pages and gone by 2023-07 (retired). Notion AI add-on prices ($8/$10 per member, 2023-2025) are not recorded as plans. Enterprise is custom-priced and excluded. The 2023-01-07 capture is a 'please update your browser' shell with no prices."
+}

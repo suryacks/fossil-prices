@@ -1,0 +1,55 @@
+{
+  "product": "Grammarly",
+  "slug": "grammarly",
+  "category": "software_tools",
+  "aliases": [
+    "Grammarly",
+    "Grammarly Pro",
+    "Grammarly Premium",
+    "Grammarly Free"
+  ],
+  "domains": [
+    "grammarly.com"
+  ],
+  "pricing_url": "https://www.grammarly.com/plans",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/grammarly/current.html",
+    "snapshot_txt": "catalog/snapshots/grammarly/current.txt",
+    "fetched_at": "2026-12-05T17:20:00Z",
+    "fetch_method": "jina-reader",
+    "source_url": "https://www.grammarly.com/plans (curl HTML saved as current.html; its visible text lacked plan prices, so current.txt is the r.jina.ai rendering)",
+    "plans": [
+      {
+        "plan": "Grammarly Free",
+        "plan_aliases": [
+          "Free",
+          "Basic"
+        ],
+        "period": "month",
+        "price_usd": 0.0,
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "### $0\n\n### USD\n\n/ month",
+        "verified": true
+      },
+      {
+        "plan": "Grammarly Pro",
+        "plan_aliases": [
+          "Pro",
+          "Premium (former name)"
+        ],
+        "period": "month",
+        "price_usd": 12.0,
+        "display_price": "$12 USD (billing interval not stated)",
+        "seats": 1,
+        "with_ads": false,
+        "evidence": "## Pro\n\nAchieve your goals with clear and confident writing.\n\n### $12\n\n### USD",
+        "note": "The current page shows only '$12 USD' plus a 14-day trial, with no billing interval. The 2025-07-01 snapshot labels the same $12 as '/ member / month, billed annually' and gives '$30 when billed monthly'. Today's month-to-month price was not shown, so it is not recorded.",
+        "verified": true
+      }
+    ]
+  },
+  "history": [],
+  "notes": "No price that differs from today's could be verified. Wayback: Premium was 'Starting at $12.00 / month' on 2022-01-02, 2022-07-02, 2023-01-05 and 2023-07-10 (the same $12 headline as today's Pro). On 2025-07-01 Pro was $12 per member/month billed annually, or $30 when billed monthly. Premium was renamed Pro between 2023-07 and 2025-07 at the same headline price, so there is no retired-price row. Captures from 2024-07-04, 2025-01-06, 2026-01-12 and 2026-07-05 are 'please update your browser' shells with no prices. Business/Enterprise tiers are excluded (Business was 'starting at $12.50 / member / month' on 2022-01-02 and $15.00 from 2022-07-02). Caveat: the live page in a logged-in Chrome session showed a student-targeted variant ('Good Grades...'), so the anonymous jina rendering is used."
+}

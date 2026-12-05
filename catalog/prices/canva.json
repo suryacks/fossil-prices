@@ -94,11 +94,12 @@
       "period": "year",
       "price_usd": 120.0,
       "seats": 1,
-      "first_seen": "2024-08-13",
+      "first_seen": "2024-06-10",
       "last_seen": "2025-10-31",
       "evidence": "US$\n120\n/year for one person",
       "wayback_urls": [
         "https://web.archive.org/web/20251031054541/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20240610233157/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20240813033126/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20241113193439/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20250328080713/https://www.canva.com/pricing/",
@@ -144,12 +145,13 @@
       "seats": 1,
       "price_basis": "per person, minimum 3 people (US$300/year)",
       "retired": true,
-      "first_seen": "2024-08-13",
+      "first_seen": "2024-06-10",
       "last_seen": "2025-07-09",
       "evidence": "US$100\n/year per person",
       "note": "Renamed or replaced by Canva Business, which appears in the 2025-10-31 snapshot.",
       "wayback_urls": [
         "https://web.archive.org/web/20250709185954/https://www.canva.com/pricing/",
+        "https://web.archive.org/web/20240610233157/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20240813033126/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20241113193439/https://www.canva.com/pricing/",
         "https://web.archive.org/web/20250328080713/https://www.canva.com/pricing/",
@@ -174,5 +176,5 @@
       "verified": true
     }
   ],
-  "notes": "Price increases: Pro went from US$120/yr to US$144/yr, and Business from US$200/yr to US$250/yr, after 2025-10-31 (the last US-dollar Wayback snapshot). Every Wayback capture of /pricing/ after that date is either a non-US currency (EUR, BDT) or an empty JS shell, so the change date cannot be narrowed further (sometime between 2025-10-31 and 2026-12-05). Canva Teams (US$100/yr per person, minimum 3) was replaced by Canva Business between 2025-07-09 and 2025-10-31. Many Wayback captures from 2022-07 to 2024-04 are 'Please update your browser' shells with no prices, so the change from Pro $119.99/yr for 5 people (2022-01) to $120/yr for one person (by 2024-08) is not bracketed. Historical monthly prices for 2024-2025 are not in the saved snapshots (default yearly view), so there is no monthly history for those years. The Free plan has no ads statement on the page, so with_ads is null. Prices exclude tax."
+  "notes": "Price increases: Pro went from US$120/yr to US$144/yr, and Business from US$200/yr to US$250/yr, after 2025-10-31 (the last US-dollar Wayback snapshot). Every Wayback capture of /pricing/ after that date is either a non-US currency (EUR, BDT) or an empty JS shell, so the change date cannot be narrowed further (sometime between 2025-10-31 and 2026-12-05). Canva Teams (US$100/yr per person, minimum 3) was replaced by Canva Business between 2025-07-09 and 2025-10-31. Many Wayback captures from 2022-07 to 2024-04 are 'Please update your browser' shells with no prices, so the change from Pro $119.99/yr for 5 people (2022-01) to $120/yr for one person (by 2024-06-10; a 2023-11 capture shows Brazilian BRL pricing) is not bracketed. Historical monthly prices for 2024-2025 are not in the saved snapshots (default yearly view), so there is no monthly history for those years. The Free plan has no ads statement on the page, so with_ads is null. Prices exclude tax."
 }

@@ -6,7 +6,8 @@
     "Peacock",
     "Peacock TV",
     "Peacock Premium",
-    "Peacock Premium Plus"
+    "Peacock Premium Plus",
+    "Peacock Select"
   ],
   "domains": [
     "peacocktv.com"
@@ -69,7 +70,8 @@
       {
         "plan": "Premium Plus",
         "plan_aliases": [
-          "Peacock Premium Plus"
+          "Peacock Premium Plus",
+          "Plus"
         ],
         "period": "month",
         "price_usd": 19.99,
@@ -81,7 +83,8 @@
       {
         "plan": "Premium Plus",
         "plan_aliases": [
-          "Peacock Premium Plus"
+          "Peacock Premium Plus",
+          "Plus"
         ],
         "period": "year",
         "price_usd": 199.99,
@@ -94,6 +97,216 @@
     "snapshot_html": "catalog/snapshots/peacock/current.html",
     "snapshot_txt": "catalog/snapshots/peacock/current.txt"
   },
-  "history": [],
-  "notes": "Plans read from the homepage plan picker (peacocktv.com/plans 404s; /plans/all-monthly redirects to /plans/base without prices). Premium Plus is no ads with limited exceptions. Student offer: Premium $6.99/mo for 12 months. Bundles at $17.99/month and $22.99/month appear in page JSON (omitted). seats null: simultaneous-stream counts not stated on the page. History pending (Wayback Machine refusing connections)."
+  "history": [
+    {
+      "plan": "Premium",
+      "period": "month",
+      "price_usd": 4.99,
+      "evidence": "Premium\nLimited Ads\n$4.99/mo.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101000706/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20220401001140/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20220701002219/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20221001050243/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230101030408/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230401015342/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230701031742/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20220101000706.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Plus",
+      "period": "month",
+      "price_usd": 9.99,
+      "evidence": "Plus\nAd-Free*\n$9.99/mo.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20220101000706/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20220401001140/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20220701002219/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20221001050243/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230101030408/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230401015342/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20230701031742/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20220101000706.txt",
+      "first_seen": "2022-01-01",
+      "last_seen": "2023-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "month",
+      "price_usd": 5.99,
+      "evidence": "Plans start at $5.99/month.",
+      "wayback_urls": [
+        "https://web.archive.org/web/20231001030250/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20240101001605/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20240701002745/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20231001030250.txt",
+      "first_seen": "2023-10-01",
+      "last_seen": "2024-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "month",
+      "price_usd": 7.99,
+      "evidence": "50+ Always-On Channels\nMonthly\n$7.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250101000927/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250401135645/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250701094001/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20250101000927.txt",
+      "first_seen": "2025-01-01",
+      "last_seen": "2025-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "year",
+      "price_usd": 79.99,
+      "evidence": "Get 12 Months for the Price of 10\n$79.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250101000927/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250401135645/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250701094001/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20250101000927.txt",
+      "first_seen": "2025-01-01",
+      "last_seen": "2025-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Plus",
+      "period": "month",
+      "price_usd": 13.99,
+      "evidence": "Monthly\n$13.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250101000927/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250401135645/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250701094001/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20250101000927.txt",
+      "first_seen": "2025-01-01",
+      "last_seen": "2025-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Plus",
+      "period": "year",
+      "price_usd": 139.99,
+      "evidence": "$139.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20250101000927/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250401135645/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20250701094001/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20250101000927.txt",
+      "first_seen": "2025-01-01",
+      "last_seen": "2025-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Select",
+      "period": "month",
+      "price_usd": 7.99,
+      "evidence": "Watch TV, with ads.\nTV Favorites from NBC, Bravo, & More*\nMONTHLY\n$7.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Select",
+      "period": "year",
+      "price_usd": 79.99,
+      "evidence": "$79.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "month",
+      "price_usd": 10.99,
+      "evidence": "Hit Films & Peacock Originals\nMONTHLY\n$10.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium",
+      "period": "year",
+      "price_usd": 109.99,
+      "evidence": "$109.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Plus",
+      "period": "month",
+      "price_usd": 16.99,
+      "evidence": "MONTHLY\n$16.99/month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    },
+    {
+      "plan": "Premium Plus",
+      "period": "year",
+      "price_usd": 169.99,
+      "evidence": "$169.99/year",
+      "wayback_urls": [
+        "https://web.archive.org/web/20251001083156/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260101035253/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260407140638/https://www.peacocktv.com/",
+        "https://web.archive.org/web/20260701160544/https://www.peacocktv.com/"
+      ],
+      "snapshot_txt": "catalog/snapshots/peacock/wayback_20251001083156.txt",
+      "first_seen": "2025-10-01",
+      "last_seen": "2026-07-01",
+      "verified": true
+    }
+  ],
+  "notes": "Current plans from the homepage plan picker (peacocktv.com/plans 404s). History from Wayback captures of the homepage: 2022-2023 homepage listed Premium and Premium Plus (then labelled Plus) monthly prices only; 2023-10..2024-07 homepage showed only the Premium starting price ($5.99/month), so Premium Plus prices for that period (and all annual prices before 2025) are not recorded. Select tier first appears in the 2025-10 capture. Brackets: 4.99->5.99 between 2023-07-01 and 2023-10-01; 5.99->7.99 between 2024-07-01 and 2025-01-01; 2025 rise (Select introduced) between 2025-07-01 and 2025-10-01; 2026 rise between 2026-07-01 and 2026-10-02 (bisection queued; may not be reflected). 2024-04 and 2024-10 captures were empty shells. Student offer today $6.99/mo for 12 months. seats null: stream counts not stated."
 }

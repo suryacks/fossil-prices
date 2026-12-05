@@ -1,0 +1,54 @@
+[Source: Chrome page text (get_page_text, <main>) of https://nordvpn.com/pricing/ captured 2026-12-05; curl and r.jina.ai both received a 403 bot-check page, which is saved as nordvpn.html. Default view only (2-year plans); 1-year and 1-month tabs not captured.]
+Title: Buy a VPN with card, crypto, or PayPal: Monthly and yearly plans
+Choose a VPN price and plan that fits you
+Select plan duration:
+2-year plans
+Basic
+Save 74%
+$2.99
+per month
+/mo
++ 3 EXTRA months
+$312.93 $80.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $139.08/year. Offer terms1
+Get Basic
+30-day money-back guarantee
+Secure, fast VPN
+Most popular
+Complete
+Save 78%
+$3.99
+per month
+/mo
++ 3 EXTRA months
+$493.83 $107.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $219.48/year. Offer terms1
+Get Complete
+Next-gen antivirus
+Scam and spam protection
+Ad and tracker blocking
+Phishing detection
+Malware defense
+Secure, fast VPN
+Password manager
+1 TB cloud storage
+Prime
+Save 71%
+$6.99
+per month
+/mo
++ 3 EXTRA months
+$666.63 $188.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $296.28/year. Offer terms1
+Get Prime
+Compare plans
+Secure, high-speed VPN
+Included Included Included
+10 devices secured at once
+Included Included Included
+Dedicated IP
+Add at checkout Add at checkout Add at checkout
+Ad and tracker blocker
+Not included Included Included
+Cyber Monday: Big savings on premium cybersecurity
+Get 78% off + 3 extra months
+Up to 10 devices
+Protect up to 10 devices at once with a single account.
+All plans include a 30-day money-back guarantee, so you can try it risk-free.

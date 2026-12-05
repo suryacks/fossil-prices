@@ -1,0 +1,82 @@
+Title: Learn a language for free
+
+URL Source: https://support.duolingo.com/hc/en-us/articles/205338924-How-much-does-Super-Duolingo-cost
+
+Final URL: https://www.duolingo.com/help
+
+Markdown Content:
+Frequently Asked Questions
+
+Using Duolingo
+
+Why did my course change?
+
+![Image 1](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+What is a streak?
+
+![Image 2](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+What are leaderboards and leagues?
+
+![Image 3](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+Does Duolingo use any open source libraries?
+
+![Image 4](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How does matchmaking work in Duolingo Chess?
+
+![Image 5](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+Account Management
+
+How do I change my username or email address?
+
+![Image 6](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I find, follow, and block users on Duolingo?
+
+![Image 7](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I remove or reset a course?
+
+![Image 8](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+I’m having trouble accessing my account.
+
+![Image 9](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I delete my account and access my data?
+
+![Image 10](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+What to do if your data was compromised
+
+![Image 11](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+Subscription & Payments
+
+What is Super Duolingo and how do I subscribe?
+
+![Image 12](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+Family Plan
+
+![Image 13](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I cancel my Super Duolingo subscription?
+
+![Image 14](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I request a refund?
+
+![Image 15](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+How do I use a promo code?
+
+![Image 16](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)
+
+What is Duolingo Max?
+
+![Image 17](https://d35aaqx5ub95lt.cloudfront.net/images/helpPage/5dd7bd363541f73fa6f1f1920f14cc88.svg)

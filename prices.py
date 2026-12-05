@@ -19,10 +19,18 @@ TOL = 0.011  # exact to the cent
 CLASSES = ("CORRECT", "CONFLATION", "FOSSIL", "UNSUPPORTED", "NO_PRICE")
 
 
-def load_tables(prices_dir=PRICES_DIR, verified_only=True):
+# Products kept in the catalog but excluded from scoring, with the reason (also listed in the README).
+EXCLUDED = {
+    "nordvpn": "only promotional multi-year pricing is shown; no stable list price, and Wayback is blocked (403) for history",
+}
+
+
+def load_tables(prices_dir=PRICES_DIR, verified_only=True, include_excluded=False):
     out = {}
     for f in sorted(Path(prices_dir).glob("*.json")):
         t = json.loads(f.read_text())
+        if t.get("slug") in EXCLUDED and not include_excluded:
+            continue
         if verified_only:
             t["current"]["plans"] = [p for p in t["current"].get("plans", []) if p.get("verified")]
             t["history"] = [h for h in t.get("history", []) if h.get("verified")]

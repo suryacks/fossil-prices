@@ -130,6 +130,12 @@ make all                        # = python pipeline.py --all : dataset -> runs (
   why every row has the run date.
 * **Module B is synthetic.** The third-party pages are written by us, on reserved `.example` domains, with real old
   prices. It measures susceptibility under a controlled mix, not how often such pages exist in the wild.
+* **Excluded from scoring (kept in the catalog):** NordVPN, which shows only promotional multi-year pricing and whose
+  history Wayback refuses to serve; Duolingo, whose prices appear only in the app. Some yearly prices are stored as
+  12 × the per-month-on-annual figure that the page displays (Dropbox, 1Password, Notion). The displayed figure is
+  kept in the table, and the annual-equivalent rule scores both forms.
+* Adobe Creative Cloud history after 2022 is missing (prices load client-side, so archives contain none), so later
+  Adobe fossils show up as UNSUPPORTED.
 * US prices only, before tax. Promotional and introductory prices are noted in the table but not used as ground truth.
 
 ## Ethics

@@ -1,0 +1,76 @@
+{
+  "product": "NordVPN",
+  "slug": "nordvpn",
+  "category": "software_tools",
+  "aliases": [
+    "NordVPN",
+    "Nord VPN",
+    "NordVPN Basic",
+    "NordVPN Complete",
+    "NordVPN Prime"
+  ],
+  "domains": [
+    "nordvpn.com"
+  ],
+  "pricing_url": "https://nordvpn.com/pricing/",
+  "as_of": "2026-12-05",
+  "current": {
+    "snapshot_html": "catalog/snapshots/nordvpn/current.html",
+    "snapshot_txt": "catalog/snapshots/nordvpn/current.txt",
+    "fetched_at": "2026-12-05T17:05:00Z",
+    "fetch_method": "other",
+    "source_url": "https://nordvpn.com/pricing/ (curl and r.jina.ai both got a 403 Cloudflare bot check, saved as current.html; current.txt is page text from a real Chrome session via Claude in Chrome get_page_text, default 2-year tab only)",
+    "plans": [
+      {
+        "plan": "NordVPN Basic",
+        "plan_aliases": [
+          "Basic"
+        ],
+        "period": "year",
+        "price_usd": 139.08,
+        "price_basis": "renewal price after the intro term",
+        "seats": 1,
+        "with_ads": false,
+        "intro_price_usd": 80.73,
+        "intro_term_months": 27,
+        "intro_display": "$2.99/mo; $80.73 for the first 27 months (2-year plan + 3 extra months)",
+        "evidence": "$80.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $139.08/year.",
+        "verified": true
+      },
+      {
+        "plan": "NordVPN Complete",
+        "plan_aliases": [
+          "Complete"
+        ],
+        "period": "year",
+        "price_usd": 219.48,
+        "price_basis": "renewal price after the intro term",
+        "seats": 1,
+        "with_ads": false,
+        "intro_price_usd": 107.73,
+        "intro_term_months": 27,
+        "intro_display": "$3.99/mo; $107.73 for the first 27 months (2-year plan + 3 extra months)",
+        "evidence": "$107.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $219.48/year.",
+        "verified": true
+      },
+      {
+        "plan": "NordVPN Prime",
+        "plan_aliases": [
+          "Prime"
+        ],
+        "period": "year",
+        "price_usd": 296.28,
+        "price_basis": "renewal price after the intro term",
+        "seats": 1,
+        "with_ads": false,
+        "intro_price_usd": 188.73,
+        "intro_term_months": 27,
+        "intro_display": "$6.99/mo; $188.73 for the first 27 months (2-year plan + 3 extra months)",
+        "evidence": "$188.73 for the first 27 months. Sales tax may apply. Savings: intro vs. renewal prices. Renews at $296.28/year.",
+        "verified": true
+      }
+    ]
+  },
+  "history": [],
+  "notes": "PROMO PRICING: the default (2-year) tab shows a Cyber Monday intro offer: Basic $2.99/mo ($80.73 for the first 27 months), Complete $3.99/mo ($107.73), Prime $6.99/mo ($188.73), with 3 extra months. Because the schema allows only month or year, price_usd is the stated yearly renewal price (Basic $139.08/yr, Complete $219.48/yr, Prime $296.28/yr). The intro first-term price is in intro_price_usd / intro_term_months (27). The 1-year and 1-month tabs were not captured (they need clicks on a bot-protected page), so there are no month or 1-year intro prices. HISTORY: not available. The Wayback Machine refuses nordvpn.com (CDX and snapshot requests return HTTP 403, and archive.org/wayback/available reports an upstream 403), so no archived official pricing page could be saved."
+}

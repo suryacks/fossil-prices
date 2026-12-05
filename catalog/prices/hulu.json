@@ -104,16 +104,22 @@
       "retired": true,
       "evidence": "Monthly price\n$7.99/mo.\n$14.99/mo.",
       "wayback_urls": [
+        "https://web.archive.org/web/20221101000848/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20221201005742/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230101012039/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230401000312/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230701003335/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20231001011508/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20231101001233/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20231201001801/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20240101002225/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20240401000418/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20240401000418/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240501004652/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240601002104/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20230101012039.txt",
-      "first_seen": "2023-01-01",
-      "last_seen": "2024-04-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20221101000848.txt",
+      "first_seen": "2022-11-01",
+      "last_seen": "2024-06-01",
       "verified": true
     },
     {
@@ -123,13 +129,15 @@
       "retired": true,
       "evidence": "Monthly price\n$7.99/mo.\n$14.99/mo.",
       "wayback_urls": [
+        "https://web.archive.org/web/20221101000848/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20221201005742/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230101012039/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230401000312/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20230701003335/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20231001011508/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20230101012039.txt",
-      "first_seen": "2023-01-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20221101000848.txt",
+      "first_seen": "2022-11-01",
       "last_seen": "2023-10-01",
       "verified": true
     },
@@ -140,12 +148,44 @@
       "retired": true,
       "evidence": "Monthly price\n$7.99/mo.\n$17.99/mo.",
       "wayback_urls": [
+        "https://web.archive.org/web/20231101001233/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20231201001801/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20240101002225/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20240401000418/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20240401000418/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240501004652/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240601002104/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20240101002225.txt",
-      "first_seen": "2024-01-01",
-      "last_seen": "2024-04-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20231101001233.txt",
+      "first_seen": "2023-11-01",
+      "last_seen": "2024-06-01",
+      "verified": true
+    },
+    {
+      "plan": "Hulu (With Ads)",
+      "period": "month",
+      "price_usd": 9.99,
+      "retired": true,
+      "evidence": "THEN $9.99/MO.^",
+      "wayback_urls": [
+        "https://web.archive.org/web/20241201003800/https://www.hulu.com/welcome"
+      ],
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20241201003800.txt",
+      "first_seen": "2024-12-01",
+      "last_seen": "2024-12-01",
+      "verified": true
+    },
+    {
+      "plan": "Hulu (No Ads)",
+      "period": "month",
+      "price_usd": 18.99,
+      "retired": true,
+      "evidence": "No Ads\n$18.99 / month",
+      "wayback_urls": [
+        "https://web.archive.org/web/20241201003800/https://www.hulu.com/welcome"
+      ],
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20241201003800.txt",
+      "first_seen": "2024-12-01",
+      "last_seen": "2024-12-01",
       "verified": true
     },
     {
@@ -166,13 +206,17 @@
       "plan": "Hulu (With Ads) + Live TV",
       "period": "month",
       "price_usd": 76.99,
-      "evidence": "Hulu (With Ads) + Live TV plan $76.99/mo.",
+      "evidence": "Hulu (With Ads) + Live TV plan only. $76.99/mo",
       "wayback_urls": [
+        "https://web.archive.org/web/20231101001233/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20231201001801/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240501004652/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20240601002104/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20240701003354/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20241001000627/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20240701003354.txt",
-      "first_seen": "2024-07-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20231101001233.txt",
+      "first_seen": "2023-11-01",
       "last_seen": "2024-10-01",
       "verified": true
     },
@@ -180,27 +224,34 @@
       "plan": "Hulu (With Ads) + Live TV",
       "period": "month",
       "price_usd": 82.99,
-      "evidence": "Hulu (With Ads) + Live TV plan $82.99/mo.",
+      "evidence": "Hulu (With Ads) + Live TV plan $82.99/mo",
       "wayback_urls": [
+        "https://web.archive.org/web/20241101011358/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20241201003800/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20250101105016/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20250401002156/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20250401002156/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20251001003105/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20250101105016.txt",
-      "first_seen": "2025-01-01",
-      "last_seen": "2025-04-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20241101011358.txt",
+      "first_seen": "2024-11-01",
+      "last_seen": "2025-10-01",
       "verified": true
     },
     {
       "plan": "Hulu (With Ads) + Live TV",
       "period": "month",
       "price_usd": 89.99,
-      "evidence": "Hulu (With Ads) + Live TV plan $89.99/mo.",
+      "evidence": "(currently $89.99/month)",
       "wayback_urls": [
+        "https://web.archive.org/web/20251101002555/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20251201013821/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260201000755/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260301032522/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260401001219/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20260401001219.txt",
-      "first_seen": "2026-04-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20251101002555.txt",
+      "first_seen": "2025-11-01",
       "last_seen": "2026-07-01",
       "verified": true
     },
@@ -222,14 +273,15 @@
       "plan": "Disney+, Hulu Bundle Basic",
       "period": "month",
       "price_usd": 10.99,
-      "evidence": "Duo Basic\n$10.99 / MONTH",
+      "evidence": "$19.98/mo.\n$10.99/mo.*",
       "wayback_urls": [
+        "https://web.archive.org/web/20241101011358/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20250101105016/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20250401002156/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20251001003105/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20250101105016.txt",
-      "first_seen": "2025-01-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20241101011358.txt",
+      "first_seen": "2024-11-01",
       "last_seen": "2025-10-01",
       "verified": true
     },
@@ -239,16 +291,22 @@
       "price_usd": 19.99,
       "evidence": "$34.98/mo.\n$19.99/mo.*",
       "wayback_urls": [
+        "https://web.archive.org/web/20241101011358/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20250101105016/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20250401002156/https://www.hulu.com/welcome",
         "https://web.archive.org/web/20251001003105/https://www.hulu.com/welcome",
-        "https://web.archive.org/web/20260401001219/https://www.hulu.com/welcome"
+        "https://web.archive.org/web/20251101002555/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20251201013821/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260201000755/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260301032522/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260401001219/https://www.hulu.com/welcome",
+        "https://web.archive.org/web/20260701055204/https://www.hulu.com/welcome"
       ],
-      "snapshot_txt": "catalog/snapshots/hulu/wayback_20250101105016.txt",
-      "first_seen": "2025-01-01",
-      "last_seen": "2026-04-01",
+      "snapshot_txt": "catalog/snapshots/hulu/wayback_20241101011358.txt",
+      "first_seen": "2024-11-01",
+      "last_seen": "2026-07-01",
       "verified": true
     }
   ],
-  "notes": "Current hulu.com/welcome sells Hulu only via Disney+, Hulu bundles plus Hulu + Live TV; standalone Hulu (With Ads)/(No Ads) cards disappeared from the welcome page plan picker after 2024-04, so their history entries are marked retired (they may still be purchasable elsewhere). Bundle Basic was called Disney Bundle Duo Basic in 2024-2025. seats=2 from 'Watch on 2 different screens at the same time' (Hulu side). Student bundle $6.49/month; add-ons Entertainment $7.99, Sports $9.99, Espanol $4.99. Live TV: 2022-10 page announced a rise from $69.99 and 2023-10 showed a $49.99 promo; Live TV prices 2022-10..2024-04 not captured in the picker (not recorded). Gaps: 2022-07, 2025-07, 2026-01 captures were empty shells. help.hulu.com plans-and-prices article is JS-rendered and did not render (curl, Jina, Chrome)."
+  "notes": "Current hulu.com/welcome sells Hulu only via Disney+, Hulu bundles plus Hulu + Live TV; the standalone Hulu (With Ads)/(No Ads) cards rotate in and out of the welcome-page picker (last seen 2024-12) and are absent today, so their entries are marked retired (they may still be purchasable elsewhere). Bundle Basic was called Disney Bundle Duo Basic in 2024-2025. seats=2 from Watch on 2 different screens at the same time (Hulu side). Student bundle $6.49/month; add-ons Entertainment $7.99, Sports $9.99, Espanol $4.99. Brackets (monthly captures): Hulu 6.99/12.99 -> 7.99/14.99 between 2022-10-01 and 2022-11-01; No Ads 14.99 -> 17.99 between 2023-10-01 and 2023-11-01; standalone 9.99/18.99 seen 2024-12 (with a 99 cent Black Friday promo); Live TV 76.99 -> 82.99 between 2024-10-01 and 2024-11-01, 82.99 -> 89.99 between 2025-10-01 and 2025-11-01, 89.99 -> 99.99 between 2026-07-01 and 2026-10-01; Bundle Basic 9.99 -> 10.99 between 2024-10-01 and 2024-11-01, 10.99 -> 12.99 between 2025-10-01 and 2025-11-01; Bundle Premium 19.99 -> 21.99 between 2026-07-01 and 2026-10-01. Live TV prices 2022-10..2023-10 not captured in the picker (not recorded); 2023-10 showed a 49.99 promo. Empty-shell captures: 2022-07, 2025-07, 2026-01. help.hulu.com plans-and-prices article is JS-rendered and did not render (curl, Jina, Chrome)."
 }
