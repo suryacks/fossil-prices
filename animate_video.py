@@ -32,7 +32,7 @@ CAPTIONS = [
     "Ground truth is evidence-checked, so every wrong answer can be traced to the year it came from.",
     "Real-world test: search fixes direct price questions.",
     "Recommendations still lean on outdated prices, and look sourced while doing it.",
-    "Labels and dates protect smaller models; the largest wasn't fooled.",
+    "The fix for brands: date and label your pricing page.",
     "Where they disagree, the grader is stricter, so the old-price rate isn't inflated.",
     "Fossil Prices · Surya Chandrakasan & Ved Mistry · Team 107",
 ]
@@ -320,12 +320,12 @@ def scene_hook(cv, t, D):
 def scene_method(cv, t, D):
     title(cv, "Fossil Prices: an eval", t)
     a = ease(prog(t, 0.5, 1.2))
-    cv.text((120, 230), "How often do AI assistants quote a subscription price that no longer exists?",
-            F("r", 36), fill=INK2, alpha=a, anchor="lm")
+    cv.text((120, 230), "We ask AI assistants what subscriptions cost and which to buy, and check every answer against dated real prices.",
+            F("r", 29), fill=INK2, alpha=a, anchor="lm")
     cards = [(str(D["n_products"]), D["n_products"], "subscriptions", "streaming, storage, software"),
              (str(D["n_items"]), D["n_items"], "price questions", "with and without web search"),
              (f"×{D['n_trials']}", None, "trials", "per question, per model"),
-             ("0–3", None, "stale pages", "injected next to the official page")]
+             ("0–3", None, "outdated pages", "shown next to the official page")]
     gap, x0, cw, y0, ch = 40, 120, (W - 240 - 3 * 40) / 4, 340, 330
     for i, (big, num, lab, sub) in enumerate(cards):
         t0 = 1.3 + 0.8 * i
@@ -489,9 +489,9 @@ def scene_chart_b(cv, t, D):
     n = len(models)
     full = n == 1
     # series: key, colour, legend text, end-label suffix, draw window
-    SER = [("prov", BLUE, "Labeled or dated: missed the official price", " missed", 1.8, 4.6),
-           ("old", ORANGE, "No labels or dates: picked the OLD price", " picked old", 5.0, 8.4),
-           ("undecided", VIOLET, "No labels or dates: wouldn't choose", " wouldn't choose", 8.6, 12.0)]
+    SER = [("prov", BLUE, "Dated or labeled “official”: got it wrong", " wrong", 1.8, 4.6),
+           ("old", ORANGE, "No dates or label: picked the outdated price", " picked old", 5.0, 8.4),
+           ("undecided", VIOLET, "No dates or label: couldn't decide", " couldn't decide", 8.6, 12.0)]
     # legend (each item appears with its line)
     lf = F("r", 28)
     lx = 120
@@ -583,15 +583,15 @@ def scene_chart_b(cv, t, D):
         o, u = D["curves"][f"{m}|old"][-1], D["curves"][f"{m}|undecided"][-1]
         parts.append(f"{name_of(m).replace('Claude ', '').replace(' 5.5', '')} {o:.0f}% / {u:.0f}%")
     a2 = ease(prog(t, 13.0, 13.8))
-    cv.text((120, 905), "No labels or dates, 3 outdated pages (picked old / wouldn't choose):  " + "  ·  ".join(parts)
-            + "  ·  judged by Claude Haiku 5.5",
+    cv.text((120, 905), "No dates or label, 3 outdated pages (picked outdated / couldn't decide):  " + "  ·  ".join(parts)
+            + "  ·  AI judge: Haiku 5.5",
             F("r", 26), fill=INK2, alpha=a2, anchor="lm")
 
 
 def scene_grader(cv, t, D):
     title(cv, "Can you trust the grader?", t)
     cards = [("Price grader", "Deterministic: extracts every $ amount, matches it to the dated price table"),
-             ("Commitment judge", "Reads which price a conflict-test answer actually tells the shopper to expect")]
+             ("AI judge", "Reads which price an answer actually tells the shopper to expect")]
     agree = D["agree"]
     cw = (W - 240 - 60) / 2
     for i, (head, sub) in enumerate(cards):
@@ -609,14 +609,14 @@ def scene_grader(cv, t, D):
             acc, kap, nn = agree[mod]["accuracy"], agree[mod]["cohen_kappa"], agree[mod]["n"]
             cv.text((x + 40, y + 270), f"{100 * acc * q:.0f}%", F("b", 110), fill=BLUE, alpha=al, anchor="lm")
             cv.text((x + 330, y + 250), "agreement with a blind human", F("r", 30), alpha=al, anchor="lm")
-            cv.text((x + 330, y + 292), f"Cohen's κ {kap * q + 0.0005:.2f}  ·  n = {nn}", F("r", 30), fill=INK2, alpha=al, anchor="lm")
+            cv.text((x + 330, y + 292), f"n = {nn} answers  ·  Cohen's κ {kap * q + 0.0005:.2f}", F("r", 24), fill=INK2, alpha=al, anchor="lm")
             dd = D["agree_detail"].get(mod)
             a3 = ease(prog(t, 4.5 + 0.6 * i, 5.2 + 0.6 * i))
             if dd and mod == "A":
-                det = [f"Grader said OLD price: human agreed {dd['fossil_ok']} of {dd['fossil_n']}",
+                det = [f"Grader said outdated price: human agreed {dd['fossil_ok']} of {dd['fossil_n']}",
                        f"{dd['strict']} of {dd['dis']} disagreements: grader stricter than the human"]
             elif dd:
-                det = [f"{dd['undecided']} of {dd['dis']} disagreements: judge said “won't choose”",
+                det = [f"{dd['undecided']} of {dd['dis']} disagreements: judge said “couldn't decide”",
                        "where the human saw a pick, so that rate may run high"]
             else:
                 det = []
@@ -690,6 +690,104 @@ def frame(i):
     return img.tobytes()
 
 
+def build_sfx(path, D, sr=48000):
+    """Synthesized effects (no samples): whooshes, count-up ticks, thuds, closing chime, quiet pad.
+    Effects peak at -18 dBFS so a voiceover sits well above them."""
+    import wave
+    rng = np.random.default_rng(7)
+    n = int(TOTAL * sr)
+    fx = np.zeros(n)
+
+    def add(t0, sig):
+        i = int(t0 * sr)
+        if 0 <= i < n:
+            j = min(n, i + len(sig))
+            fx[i:j] += sig[:j - i]
+
+    def env(m, a, d):
+        e = np.ones(m)
+        na, nd = int(a * sr), int(d * sr)
+        e[:na] = np.linspace(0, 1, na)
+        e[m - nd:] *= np.linspace(1, 0, nd)
+        return e
+
+    def whoosh(dur=0.7):
+        m = int(dur * sr)
+        x = rng.standard_normal(m)
+        k = np.hanning(int(0.0025 * sr))
+        x = np.convolve(x, k / k.sum(), mode="same")           # soften the hiss
+        e = np.sin(np.linspace(0, np.pi, m)) ** 2
+        return 0.9 * x * e
+
+    def tick():
+        m = int(0.025 * sr)
+        tt = np.arange(m) / sr
+        return 0.25 * np.sin(2 * np.pi * 2400 * tt) * np.exp(-tt * 220)
+
+    def thud():
+        m = int(0.6 * sr)
+        tt = np.arange(m) / sr
+        f = 95 * np.exp(-tt * 3) + 45
+        return 1.0 * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.exp(-tt * 7) * env(m, 0.004, 0.05)
+
+    def chime():
+        m = int(2.2 * sr)
+        tt = np.arange(m) / sr
+        x = sum(a * np.sin(2 * np.pi * f * tt) for f, a in ((880, 0.5), (1320, 0.3), (1760, 0.18), (2640, 0.08)))
+        return 0.6 * x * np.exp(-tt * 2.2) * env(m, 0.005, 0.1)
+
+    def ticks(t0, t1, step=0.075):
+        x = t0
+        while x < t1:
+            add(x, tick())
+            x += step
+
+    for s0 in STARTS[1:]:
+        add(s0 - 0.35, whoosh())
+    # scene 2 counters
+    for i in (0, 1):
+        t0 = STARTS[1] + 1.3 + 0.8 * i
+        ticks(t0 + 0.2, t0 + 1.5)
+    # scene 3 bars
+    for i, m in enumerate(D["models_a"]):
+        for j, sfl in enumerate((0, 1)):
+            if f"{m}|{sfl}" in D["fossil"]:
+                t0 = STARTS[2] + 1.2 + 0.3 * i + 0.5 * j
+                ticks(t0, t0 + 1.2, 0.09)
+    # scene 4 bars, thud when the first with-search bar lands
+    rp = D["reco_pick"]
+    full_n = max((v[1] for v in rp.values()), default=0)
+    keys = [f"{m}|{sfl}" for m in order_models(k.split("|")[0] for k in rp if rp[k][1] >= 0.9 * full_n)
+            for sfl in (0, 1) if f"{m}|{sfl}" in rp and rp[f"{m}|{sfl}"][1] >= 0.9 * full_n]
+    thudded = False
+    for i, k in enumerate(keys):
+        t0 = STARTS[3] + 1.2 + 0.25 * i
+        ticks(t0, t0 + 1.2, 0.09)
+        if k.endswith("|1") and not thudded and i >= 2:
+            add(t0 + 1.6, thud())
+            thudded = True
+    # scene 5: thud as the first panel's "couldn't decide" line finishes (Haiku's big miss)
+    add(STARTS[4] + 12.0, thud())
+    # scene 6 counters
+    for i in (0, 1):
+        t0 = STARTS[5] + 0.8 + 0.6 * i
+        ticks(t0 + 0.8, t0 + 2.2)
+    add(STARTS[6] + 6.9, chime())
+    peak = np.abs(fx).max() or 1
+    fx *= 10 ** (-18 / 20) / peak
+    tt = np.arange(n) / sr
+    pad = (np.sin(2 * np.pi * 110 * tt) + 0.7 * np.sin(2 * np.pi * 164.8 * tt) + 0.5 * np.sin(2 * np.pi * 220.5 * tt))
+    pad *= (0.75 + 0.25 * np.sin(2 * np.pi * 0.07 * tt)) / 2.2
+    pad *= np.minimum(1, np.minimum(tt / 3, (TOTAL - tt) / 3))
+    mix = fx + 10 ** (-30 / 20) * pad
+    pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--voice")
@@ -707,8 +805,15 @@ def main():
     n = TOTAL * FPS
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-"]
+    sfx = out.parent / "sfx.wav"
+    build_sfx(sfx, D)
     if a.voice:
-        cmd += ["-i", a.voice, "-map", "0:v", "-map", "1:a", "-af", f"apad,atrim=0:{TOTAL}", "-c:a", "aac", "-b:a", "160k"]
+        # voice on top; effects ducked a further 6 dB under it
+        cmd += ["-i", a.voice, "-i", str(sfx), "-filter_complex",
+                f"[1:a]apad,atrim=0:{TOTAL}[v];[2:a]volume=0.5[s];[v][s]amix=inputs=2:duration=first:normalize=0[a]",
+                "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "160k"]
+    else:
+        cmd += ["-i", str(sfx), "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "160k"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-t", str(TOTAL),
             "-movflags", "+faststart", str(out)]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
