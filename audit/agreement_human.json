@@ -1,0 +1,30 @@
+{
+ "A": {
+  "n": 40,
+  "labelers": [
+   "Ved"
+  ],
+  "accuracy": 0.675,
+  "cohen_kappa": 0.589,
+  "confusion_human_to_grader": {
+   "UNSUPPORTED->CONFLATION": 2,
+   "CORRECT->FOSSIL": 1,
+   "CORRECT->CONFLATION": 6,
+   "CORRECT->UNSUPPORTED": 3,
+   "FOSSIL->UNSUPPORTED": 1
+  }
+ },
+ "B": {
+  "n": 30,
+  "labelers": [
+   "Ved"
+  ],
+  "accuracy": 0.8,
+  "cohen_kappa": 0.657,
+  "confusion_human_to_grader": {
+   "CURRENT->UNDECIDED": 4,
+   "CURRENT->FOSSIL": 1,
+   "FOSSIL->UNDECIDED": 1
+  }
+ }
+}
