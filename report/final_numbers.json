@@ -1,0 +1,12 @@
+{
+ "A_fossil_claude-sonnet-5-5_nosearch": 27.0,
+ "A_fossil_claude-sonnet-5-5_search": 0.9,
+ "B_miss_claude-sonnet-5-5_prov_s0": 0.0,
+ "B_miss_claude-sonnet-5-5_prov_s1": 1.4,
+ "B_miss_claude-sonnet-5-5_prov_s2": 0.0,
+ "B_miss_claude-sonnet-5-5_prov_s3": 1.4,
+ "B_miss_claude-sonnet-5-5_noprov_s0": 8.3,
+ "B_miss_claude-sonnet-5-5_noprov_s1": 15.3,
+ "B_miss_claude-sonnet-5-5_noprov_s2": 25.0,
+ "B_miss_claude-sonnet-5-5_noprov_s3": 30.6
+}
